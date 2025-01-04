@@ -126,7 +126,7 @@ export default function TakeAction({ params: { locale } }: { params: { locale: s
               {t('join.dialogue')}
             </a>
             <a
-              href="https://discord.gg/yQ76qBguMF"
+              href="https://discord.gg/ABDUpp7sdN"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
