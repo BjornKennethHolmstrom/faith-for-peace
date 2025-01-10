@@ -14,6 +14,12 @@ This project will:
 - **Understanding & Wisdom**: Exploration of peace teachings and insights from different faiths and traditions
 - **Dialogue**: Engage in meaningful conversation across faiths and beliefs
 - **Future**: Our responsibility to future generations and humanity's potential
+- **Resources**: Practical guides and materials for peace-building
+  - Peace Dialogue Guide
+  - Conflict Resolution
+  - Meditation & Reflection
+  - Peace Studies
+  - Peace Teachings
 - **Take Action**: Ways to contribute to peace through faith and beliefs
 
 ## Technical Details

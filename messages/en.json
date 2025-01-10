@@ -29,6 +29,7 @@
     "understandingWisdom": "Understanding & Wisdom",
     "dialogue": "Dialogue",
     "future": "Future",
+    "resources": "Resources",
     "takeAction": "Take Action",
     "joinDiscord": "Join Discord"
   },
@@ -79,21 +80,32 @@
     },
     "traditions": {
       "title": "Wisdom of the World's Traditions",
-      
       "abrahamic": {
         "title": "Abrahamic Traditions",
         "description": "Judaism, Christianity, and Islam share deep roots and common values, each offering unique insights into peace and human dignity.",
         "judaism": {
           "title": "Judaism",
-          "insight": "Teaches tikkun olam—the responsibility to heal and repair the world through justice, compassion, and righteous action."
+          "insight": "Teaches tikkun olam—the responsibility to heal and repair the world through justice, compassion, and righteous action.",
+          "quote1": "Seek peace and pursue it.",
+          "source1": "Psalm 34:14",
+          "quote2": "Who is wise? One who sees what is being born.",
+          "source2": "Talmud"
         },
         "christianity": {
           "title": "Christianity",
-          "insight": "Emphasizes universal love, forgiveness, and the transformation of hearts as pathways to lasting peace."
+          "insight": "Emphasizes universal love, forgiveness, and the transformation of hearts as pathways to lasting peace.",
+          "quote1": "Blessed are the peacemakers, for they will be called children of God.",
+          "source1": "Matthew 5:9",
+          "quote2": "Love your enemies and pray for those who persecute you.",
+          "source2": "Matthew 5:44"
         },
         "islam": {
           "title": "Islam",
-          "insight": "Offers profound teachings on inner peace (salaam), social justice, and the unity of human family."
+          "insight": "Offers profound teachings on inner peace (salaam), social justice, and the unity of human family.",
+          "quote1": "The servants of the Most Merciful are those who walk upon the earth in humility, and when the ignorant address them, they say words of peace.",
+          "source1": "Quran 25:63",
+          "quote2": "Make peace between yourselves, for indeed peace is good.",
+          "source2": "Prophet Muhammad"
         }
       },
       "eastern": {
@@ -101,17 +113,25 @@
         "description": "Buddhist, Hindu, and Taoist traditions offer deep insights into the nature of mind, reality, and harmonious living.",
         "buddhism": {
           "title": "Buddhism",
-          "insight": "Reveals how understanding the interconnected nature of reality and cultivating compassion leads to peace."
+          "insight": "Reveals how understanding the interconnected nature of reality and cultivating compassion leads to peace.",
+          "quote1": "Hatred never ceases by hatred, but by love alone is healed. This is the ancient and eternal law.",
+          "source1": "The Dhammapada",
+          "quote2": "Peace comes from within. Do not seek it without.",
+          "source2": "attributed to Buddha"
         },
         "hinduism": {
           "title": "Hinduism",
-          "insight": "Teaches ahimsa (non-violence) and the recognition of divine presence in all beings."
+          "insight": "Teaches ahimsa (non-violence) and the recognition of divine presence in all beings.",
+          "quote1": "There is no higher religion than Truth. There is no dharma higher than Ahimsa (non-violence).",
+          "source1": "Mahatma Gandhi",
+          "quote2": "The world is my family.",
+          "source2": "Upanishads (Vasudhaiva Kutumbakam)"
         },
         "taoism": {
           "title": "Taoism",
           "insight": "Shows how aligning with natural harmony and balance brings peace to individuals and communities."
         }
-      },
+      },    
       "indigenous": {
         "title": "Indigenous Wisdom",
         "description": "Indigenous traditions worldwide offer profound teachings about living in harmony with each other and the natural world.",
@@ -393,6 +413,850 @@
       "description": "Join us in building a peaceful, sustainable future for all generations to come.",
       "join": "Join Our Community",
       "act": "Take Action Now"
+    }
+  },
+  "Resources": {
+    "title": "Resources",
+    "introduction": "Practical guides and wisdom to support your journey in building peace through understanding and dialogue.",
+    
+    "sections": {
+      "dialogueGuide": {
+        "title": "Peace Dialogue Guide",
+        "description": "Learn the principles and practices of meaningful dialogue across faiths and beliefs.",
+        "button": "Start Learning"
+      },
+      "conflictResolution": {
+        "title": "Conflict Resolution",
+        "description": "Tools and techniques for resolving conflicts and building understanding.",
+        "button": "Explore Methods"
+      },
+      "meditationReflection": {
+        "title": "Meditation & Reflection",
+        "description": "Practices for cultivating inner peace and deeper understanding.",
+        "button": "Begin Practice"
+      },
+      "peaceStudies": {
+        "title": "Peace Studies",
+        "description": "Learn from historical and contemporary peace initiatives.",
+        "button": "Study Peace"
+      },
+      "peaceTeachings": {
+        "title": "Peace Teachings",
+        "description": "Explore how different traditions understand and teach peace.",
+        "button": "Discover Wisdom"
+      }
+    },
+
+    "guide": {
+      "title": "Peace Dialogue Guide",
+      "introduction": "Effective dialogue across faiths and beliefs requires skill, patience, and understanding. This guide offers practical steps and wisdom for meaningful conversations.",
+      
+      "basics": {
+        "title": "Dialogue Basics",
+        "description": "Core principles for meaningful dialogue",
+        "principles": {
+          "title": "Key Principles",
+          "listening": {
+            "title": "Deep Listening",
+            "description": "Listen not just to words, but to understand the speaker's perspective and feelings."
+          },
+          "respect": {
+            "title": "Mutual Respect",
+            "description": "Honor each person's beliefs, experiences, and dignity."
+          },
+          "openness": {
+            "title": "Open Mind",
+            "description": "Remain curious and willing to learn from different perspectives."
+          },
+          "authenticity": {
+            "title": "Authenticity",
+            "description": "Speak honestly from your own experience and understanding."
+          }
+        }
+      },
+
+      "skills": {
+        "title": "Essential Skills",
+        "description": "Practical skills for effective dialogue",
+        "list": {
+          "askingQuestions": {
+            "title": "Asking Questions",
+            "description": "Learn to ask questions that deepen understanding and show genuine interest.",
+            "examples": [
+              "Could you tell me more about that?",
+              "What does that mean to you?",
+              "How has that shaped your perspective?"
+            ]
+          },
+          "reflecting": {
+            "title": "Reflecting Back",
+            "description": "Practice summarizing and confirming what you've heard to ensure understanding.",
+            "examples": [
+              "What I hear you saying is...",
+              "Let me see if I understand...",
+              "It sounds like..."
+            ]
+          },
+          "bridging": {
+            "title": "Finding Common Ground",
+            "description": "Identify shared values and experiences while respecting differences.",
+            "examples": [
+              "We both seem to value...",
+              "I can relate to...",
+              "That connects with..."
+            ]
+          }
+        }
+      },
+
+      "challenges": {
+        "title": "Common Challenges",
+        "description": "Understanding and addressing common dialogue challenges",
+        "list": {
+          "disagreement": {
+            "title": "Handling Disagreement",
+            "description": "Ways to maintain respect and connection when views differ."
+          },
+          "emotions": {
+            "title": "Managing Emotions",
+            "description": "Working with strong feelings that arise during dialogue."
+          },
+          "assumptions": {
+            "title": "Addressing Assumptions",
+            "description": "Recognizing and examining our preconceptions."
+          }
+        }
+      },
+
+      "practice": {
+        "title": "Putting It Into Practice",
+        "description": "Ways to implement dialogue skills",
+        "suggestions": {
+          "start": {
+            "title": "Starting Small",
+            "description": "Begin with one-on-one conversations in safe, comfortable settings."
+          },
+          "groups": {
+            "title": "Group Dialogue",
+            "description": "Guidelines for facilitating group discussions across faiths."
+          },
+          "follow": {
+            "title": "Following Through",
+            "description": "Maintaining relationships and continuing the dialogue."
+          }
+        }
+      }
+    },
+    "conflictResolution": {
+      "title": "Conflict Resolution",
+      "introduction": "Learn practical approaches to resolving conflicts through understanding, communication, and collaborative problem-solving.",
+      
+      "understanding": {
+        "title": "Understanding Conflict",
+        "description": "Before we can resolve conflicts, we must understand their nature and dynamics.",
+        "elements": {
+          "title": "Key Elements",
+          "needs": {
+            "title": "Underlying Needs",
+            "description": "Conflicts often arise from unmet needs for security, recognition, fairness, or autonomy."
+          },
+          "perspectives": {
+            "title": "Different Perspectives",
+            "description": "Each party in a conflict has their own valid perspective based on their experiences and understanding."
+          },
+          "emotions": {
+            "title": "Role of Emotions",
+            "description": "Understanding how emotions influence conflict and how to work with them constructively."
+          },
+          "patterns": {
+            "title": "Conflict Patterns",
+            "description": "Recognizing common patterns in how conflicts escalate and de-escalate."
+          }
+        }
+      },
+
+      "approaches": {
+        "title": "Resolution Approaches",
+        "description": "Different methods for addressing and resolving conflicts.",
+        "methods": {
+          "collaborative": {
+            "title": "Collaborative Problem-Solving",
+            "description": "Working together to find solutions that address everyone's core needs.",
+            "steps": [
+              "Identify shared goals",
+              "Generate multiple options",
+              "Evaluate solutions together",
+              "Create action plans"
+            ]
+          },
+          "mediation": {
+            "title": "Mediation",
+            "description": "Using a neutral third party to help facilitate dialogue and resolution.",
+            "steps": [
+              "Create safe space for dialogue",
+              "Help parties express needs",
+              "Identify common ground",
+              "Support solution-finding"
+            ]
+          },
+          "transformation": {
+            "title": "Conflict Transformation",
+            "description": "Moving beyond resolution to transform relationships and systems.",
+            "steps": [
+              "Address root causes",
+              "Build understanding",
+              "Strengthen relationships",
+              "Create positive change"
+            ]
+          }
+        }
+      },
+
+      "skills": {
+        "title": "Essential Skills",
+        "description": "Key skills for resolving conflicts effectively.",
+        "list": {
+          "communication": {
+            "title": "Clear Communication",
+            "description": "Express needs and concerns clearly while maintaining respect.",
+            "tips": [
+              "Use 'I' statements",
+              "Focus on specific behaviors",
+              "Avoid blame and judgment",
+              "Check for understanding"
+            ]
+          },
+          "listening": {
+            "title": "Active Listening",
+            "description": "Listen deeply to understand others' perspectives and needs.",
+            "tips": [
+              "Give full attention",
+              "Show understanding",
+              "Ask clarifying questions",
+              "Acknowledge emotions"
+            ]
+          },
+          "negotiation": {
+            "title": "Principled Negotiation",
+            "description": "Focus on interests rather than positions to find win-win solutions.",
+            "tips": [
+              "Separate people from problems",
+              "Focus on interests",
+              "Generate options",
+              "Use objective criteria"
+            ]
+          }
+        }
+      },
+
+      "practice": {
+        "title": "Putting It Into Practice",
+        "description": "Guidelines for applying conflict resolution skills in real situations.",
+        "steps": {
+          "preparation": {
+            "title": "Preparation",
+            "description": "Steps to take before engaging in conflict resolution.",
+            "list": [
+              "Center yourself emotionally",
+              "Clarify your goals",
+              "Consider others' perspectives",
+              "Choose appropriate timing"
+            ]
+          },
+          "engagement": {
+            "title": "Engagement",
+            "description": "How to engage constructively during conflict resolution.",
+            "list": [
+              "Start with shared goals",
+              "Listen before speaking",
+              "Stay focused on solutions",
+              "Take breaks when needed"
+            ]
+          },
+          "followUp": {
+            "title": "Follow-Up",
+            "description": "Important steps after reaching agreements.",
+            "list": [
+              "Document agreements",
+              "Check in regularly",
+              "Address new issues early",
+              "Celebrate progress"
+            ]
+          }
+        }
+      }
+    },
+    "meditationReflection": {
+      "title": "Meditation & Reflection",
+      "introduction": "Discover practices that cultivate inner peace and deeper understanding through meditation, contemplation, and self-reflection.",
+
+      "beginningPractice": {
+        "title": "Beginning Your Practice",
+        "description": "Simple steps to start your meditation and reflection journey.",
+        "basics": {
+          "title": "Basic Elements",
+          "posture": {
+            "title": "Posture",
+            "description": "Find a comfortable, stable position that allows you to be both relaxed and alert.",
+            "tips": [
+              "Sit with a straight, but not rigid, spine",
+              "Rest your hands comfortably",
+              "Keep your shoulders relaxed",
+              "Gentle awareness of your body"
+            ]
+          },
+          "breath": {
+            "title": "Breath Awareness",
+            "description": "Using the breath as an anchor for attention and awareness.",
+            "tips": [
+              "Notice natural breathing rhythm",
+              "No need to control the breath",
+              "Return attention gently when distracted",
+              "Feel the sensations of breathing"
+            ]
+          },
+          "mind": {
+            "title": "Working with Mind",
+            "description": "Understanding and working with thoughts and mental activity.",
+            "tips": [
+              "Observe thoughts without judgment",
+              "Let thoughts come and go naturally",
+              "Don't try to force the mind empty",
+              "Practice gentle acceptance"
+            ]
+          }
+        }
+      },
+
+      "practices": {
+        "title": "Core Practices",
+        "description": "Different approaches to meditation and reflection.",
+        "types": {
+          "mindfulness": {
+            "title": "Mindfulness Meditation",
+            "description": "Developing present-moment awareness with acceptance.",
+            "steps": [
+              "Find a quiet space",
+              "Set a comfortable time limit",
+              "Notice your body and breath",
+              "Observe experiences as they arise",
+              "Return attention when it wanders"
+            ]
+          },
+          "lovingKindness": {
+            "title": "Loving-Kindness Practice",
+            "description": "Cultivating goodwill and compassion for self and others.",
+            "steps": [
+              "Begin with self-compassion",
+              "Extend to loved ones",
+              "Include neutral people",
+              "Embrace difficult relationships",
+              "Extend to all beings"
+            ]
+          },
+          "contemplation": {
+            "title": "Contemplative Reflection",
+            "description": "Deep consideration of important questions and themes.",
+            "themes": [
+              "What brings true peace?",
+              "How are we all connected?",
+              "What matters most?",
+              "How can I serve?"
+            ]
+          }
+        }
+      },
+
+      "challenges": {
+        "title": "Common Challenges",
+        "description": "Understanding and working with typical meditation challenges.",
+        "list": {
+          "restlessness": {
+            "title": "Restlessness",
+            "description": "Working with physical and mental agitation.",
+            "suggestions": [
+              "Accept restlessness as natural",
+              "Try walking meditation",
+              "Adjust posture as needed",
+              "Use shorter sessions"
+            ]
+          },
+          "sleepiness": {
+            "title": "Sleepiness",
+            "description": "Dealing with drowsiness and dullness.",
+            "suggestions": [
+              "Open eyes slightly",
+              "Straighten posture",
+              "Try standing meditation",
+              "Choose alert times of day"
+            ]
+          },
+          "distractions": {
+            "title": "Distractions",
+            "description": "Managing external and internal distractions.",
+            "suggestions": [
+              "Create a quiet space",
+              "Set clear boundaries",
+              "Use gentle reminders",
+              "Return to breath patiently"
+            ]
+          }
+        }
+      },
+
+      "integration": {
+        "title": "Daily Integration",
+        "description": "Bringing meditation and reflection into daily life.",
+        "aspects": {
+          "routine": {
+            "title": "Creating a Routine",
+            "description": "Establishing a sustainable practice.",
+            "tips": [
+              "Start with small commitments",
+              "Choose consistent times",
+              "Create a dedicated space",
+              "Build gradually"
+            ]
+          },
+          "informal": {
+            "title": "Informal Practice",
+            "description": "Bringing mindfulness into everyday activities.",
+            "suggestions": [
+              "Mindful walking",
+              "Conscious eating",
+              "Aware listening",
+              "Present-moment pauses"
+            ]
+          },
+          "reflection": {
+            "title": "Daily Reflection",
+            "description": "Regular contemplation of experience and learning.",
+            "practices": [
+              "Evening review",
+              "Gratitude practice",
+              "Intention setting",
+              "Learning integration"
+            ]
+          }
+        }
+      }
+    },
+    "peaceStudies": {
+      "title": "Peace Studies",
+      "introduction": "Explore key concepts, historical examples, and contemporary approaches to building and maintaining peace.",
+
+      "foundations": {
+        "title": "Foundations of Peace",
+        "description": "Understanding the core concepts and principles of peace.",
+        "concepts": {
+          "positiveNegative": {
+            "title": "Positive & Negative Peace",
+            "description": "Peace is more than the absence of violence. Positive peace includes justice, harmony, and human flourishing."
+          },
+          "structural": {
+            "title": "Structural Peace",
+            "description": "Creating systems and institutions that support and maintain peaceful societies."
+          },
+          "cultural": {
+            "title": "Cultural Peace",
+            "description": "Building values, beliefs, and practices that promote nonviolence and harmony."
+          },
+          "sustainable": {
+            "title": "Sustainable Peace",
+            "description": "Developing lasting peace through addressing root causes and building resilient systems."
+          }
+        }
+      },
+
+      "historicalExamples": {
+        "title": "Historical Peace Initiatives",
+        "description": "Learning from successful peace-building efforts throughout history.",
+        "cases": {
+          "southAfrica": {
+            "title": "South African Reconciliation",
+            "description": "The Truth and Reconciliation Commission's role in peaceful transition.",
+            "lessons": [
+              "Importance of acknowledging past wrongs",
+              "Power of forgiveness and reconciliation",
+              "Role of inclusive dialogue",
+              "Balance of justice and healing"
+            ]
+          },
+          "northernIreland": {
+            "title": "Northern Ireland Peace Process",
+            "description": "The Good Friday Agreement and community reconciliation.",
+            "lessons": [
+              "Value of inclusive negotiations",
+              "Role of international support",
+              "Importance of power-sharing",
+              "Addressing multiple stakeholders"
+            ]
+          },
+          "costaMoscow": {
+            "title": "Costa Rica's Path to Peace",
+            "description": "Abolition of military and investment in social development.",
+            "lessons": [
+              "Prioritizing education over military",
+              "Environmental protection",
+              "Democratic institutions",
+              "Social investment"
+            ]
+          }
+        }
+      },
+
+      "contemporary": {
+        "title": "Contemporary Approaches",
+        "description": "Modern methods and strategies for building peace.",
+        "approaches": {
+          "communityBased": {
+            "title": "Community-Based Peacebuilding",
+            "description": "Grassroots initiatives and local peace committees.",
+            "methods": [
+              "Local dialogue forums",
+              "Joint community projects",
+              "Cultural exchange programs",
+              "Shared resource management"
+            ]
+          },
+          "technology": {
+            "title": "Technology for Peace",
+            "description": "Using digital tools and platforms for peace initiatives.",
+            "methods": [
+              "Online dialogue platforms",
+              "Early warning systems",
+              "Digital documentation",
+              "Virtual peace education"
+            ]
+          },
+          "environmental": {
+            "title": "Environmental Peacebuilding",
+            "description": "Linking environmental cooperation with peace.",
+            "methods": [
+              "Shared natural resource management",
+              "Environmental cooperation",
+              "Climate action collaboration",
+              "Green peace initiatives"
+            ]
+          }
+        }
+      },
+
+      "research": {
+        "title": "Peace Research",
+        "description": "Current research directions and findings in peace studies.",
+        "areas": {
+          "conflict": {
+            "title": "Conflict Prevention",
+            "description": "Understanding and preventing violent conflicts.",
+            "topics": [
+              "Early warning indicators",
+              "Root cause analysis",
+              "Prevention strategies",
+              "Risk assessment methods"
+            ]
+          },
+          "reconciliation": {
+            "title": "Reconciliation Studies",
+            "description": "Research on healing divided communities.",
+            "topics": [
+              "Trauma healing",
+              "Community dialogue",
+              "Identity and peace",
+              "Social trust building"
+            ]
+          },
+          "systems": {
+            "title": "Peace Systems",
+            "description": "Studying societies that maintain long-term peace.",
+            "topics": [
+              "Cultural factors",
+              "Institutional structures",
+              "Social practices",
+              "Educational approaches"
+            ]
+          }
+        }
+      },
+
+      "application": {
+        "title": "Practical Applications",
+        "description": "Applying peace studies insights in real-world situations.",
+        "contexts": {
+          "education": {
+            "title": "Peace Education",
+            "description": "Teaching peace concepts and skills.",
+            "methods": [
+              "Conflict resolution training",
+              "Cultural understanding programs",
+              "Nonviolence education",
+              "Peace leadership development"
+            ]
+          },
+          "policy": {
+            "title": "Policy Development",
+            "description": "Creating policies that support peace.",
+            "methods": [
+              "Inclusive policymaking",
+              "Peace impact assessment",
+              "Conflict-sensitive planning",
+              "Peace-promoting legislation"
+            ]
+          },
+          "action": {
+            "title": "Peace Action",
+            "description": "Implementing peace initiatives.",
+            "methods": [
+              "Community organizing",
+              "Peace advocacy",
+              "Nonviolent campaigns",
+              "Peace service projects"
+            ]
+          }
+        }
+      }
+    },
+    "peaceTeachings": {
+      "title": "Peace Teachings",
+      "introduction": "Explore universal themes and specific traditions' approaches to peace, offering timeless wisdom for building peace in our world today.",
+
+      "universalThemes": {
+        "title": "Universal Peace Themes",
+        "description": "Core teachings about peace that transcend individual traditions.",
+        "themes": {
+          "title": "Foundational Teachings",
+          "universalLove": {
+            "title": "Universal Love & Compassion",
+            "description": "The foundation of peace through unconditional love and care for all beings.",
+            "insights": [
+              "Love that extends beyond boundaries",
+              "Compassion for all living beings",
+              "Understanding others' suffering",
+              "Active care for others' wellbeing",
+              "Loving presence in conflict"
+            ]
+          },
+          "forgiveness": {
+            "title": "Forgiveness & Reconciliation",
+            "description": "The transformative power of forgiveness and the path to reconciliation.",
+            "insights": [
+              "Healing through forgiveness",
+              "Steps toward reconciliation",
+              "Transforming hurt into understanding",
+              "Building bridges after conflict",
+              "Restoring relationships"
+            ]
+          },
+          "unity": {
+            "title": "Unity in Diversity",
+            "description": "Finding harmony while honoring and celebrating our differences.",
+            "insights": [
+              "Strength through diversity",
+              "Common ground across differences",
+              "Celebrating unique perspectives",
+              "Building inclusive communities",
+              "Unity beyond uniformity"
+            ]
+          },
+          "peace": {
+            "title": "Inner & Outer Peace",
+            "description": "The relationship between personal and social transformation.",
+            "insights": [
+              "Peace begins within",
+              "Connection between personal and collective peace",
+              "Cultivating inner calm",
+              "Creating peaceful environments",
+              "From individual to global peace"
+            ]
+          },
+          "service": {
+            "title": "Service to Humanity",
+            "description": "Active engagement in creating a more peaceful world.",
+            "insights": [
+              "Selfless service as peace practice",
+              "Contributing to collective wellbeing",
+              "Supporting others' growth",
+              "Building peaceful communities",
+              "Working for the common good"
+            ]
+          }
+        }
+      },
+
+      "commonElements": {
+        "title": "Common Elements",
+        "description": "Core aspects of peace found across traditions.",
+        "elements": {
+          "title": "Key Elements",
+          "innerPeace": {
+            "title": "Inner Peace",
+            "description": "The connection between personal and collective peace.",
+            "insights": [
+              "Peace begins within",
+              "Transform yourself to transform the world",
+              "Cultivate peace of mind",
+              "Practice what you teach"
+            ]
+          },
+          "compassion": {
+            "title": "Universal Compassion",
+            "description": "The role of compassion in creating peace.",
+            "insights": [
+              "Extend care to all beings",
+              "Understand others' suffering",
+              "Act with kindness",
+              "Include even those who differ"
+            ]
+          },
+          "interconnection": {
+            "title": "Interconnectedness",
+            "description": "Understanding our shared existence and mutual dependence.",
+            "insights": [
+              "We affect each other",
+              "Peace requires unity",
+              "Care for the whole",
+              "Build bridges of understanding"
+            ]
+          }
+        }
+      },
+
+      "traditions": {
+        "title": "Wisdom Traditions",
+        "description": "Peace teachings from major spiritual and philosophical traditions.",
+        "paths": {
+          "title": "Traditional Teachings",
+          "buddhist": {
+            "title": "Buddhist Teachings",
+            "description": "Understanding the roots of conflict and peace.",
+            "core": "Non-violence and compassion for all beings.",
+            "practices": [
+              "Meditation for peace",
+              "Loving-kindness practice",
+              "Mindful speech",
+              "Ethical conduct"
+            ]
+          },
+          "abrahamic": {
+            "title": "Abrahamic Traditions",
+            "description": "Jewish, Christian, and Islamic perspectives on peace.",
+            "core": "Peace as divine gift and human responsibility.",
+            "practices": [
+              "Prayer for peace",
+              "Acts of mercy",
+              "Reconciliation",
+              "Social justice"
+            ]
+          },
+          "indigenous": {
+            "title": "Indigenous Wisdom",
+            "description": "Traditional teachings about living in harmony.",
+            "core": "Balance with nature and community.",
+            "practices": [
+              "Council circles",
+              "Ceremonial practices",
+              "Story sharing",
+              "Community healing"
+            ]
+          },
+          "secular": {
+            "title": "Secular Humanism",
+            "description": "Non-religious approaches to peace.",
+            "core": "Human dignity and rational ethics.",
+            "practices": [
+              "Critical thinking",
+              "Ethical reasoning",
+              "Scientific understanding",
+              "Universal human rights"
+            ]
+          }
+        }
+      },
+
+      "application": {
+        "title": "Contemporary Application",
+        "description": "Applying traditional teachings to modern challenges.",
+        "areas": {
+          "title": "Areas of Practice",
+          "personal": {
+            "title": "Personal Practice",
+            "description": "Individual application of peace teachings.",
+            "methods": [
+              "Daily meditation or reflection",
+              "Studying wisdom texts",
+              "Practicing compassion",
+              "Ethical living"
+            ]
+          },
+          "relationships": {
+            "title": "Relationships",
+            "description": "Building peaceful connections with others.",
+            "methods": [
+              "Deep listening",
+              "Nonviolent communication",
+              "Forgiveness practice",
+              "Building understanding"
+            ]
+          },
+          "community": {
+            "title": "Community",
+            "description": "Creating peaceful communities.",
+            "methods": [
+              "Group practice",
+              "Service projects",
+              "Interfaith dialogue",
+              "Peace education"
+            ]
+          },
+          "global": {
+            "title": "Global Impact",
+            "description": "Contributing to world peace.",
+            "methods": [
+              "Cross-cultural exchange",
+              "Peace advocacy",
+              "Environmental care",
+              "Social justice work"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "Integration and Practice",
+        "description": "Ways to integrate peace teachings into daily life.",
+        "methods": {
+          "title": "Practice Methods",
+          "study": {
+            "title": "Study and Reflection",
+            "description": "Deepening understanding through learning.",
+            "practices": [
+              "Regular reading of wisdom texts",
+              "Reflection journaling",
+              "Discussion groups",
+              "Learning from teachers"
+            ]
+          },
+          "practice": {
+            "title": "Daily Practice",
+            "description": "Regular activities that cultivate peace.",
+            "practices": [
+              "Morning meditation",
+              "Mindful activities",
+              "Evening review",
+              "Weekly service"
+            ]
+          },
+          "community": {
+            "title": "Community Support",
+            "description": "Learning and practicing with others.",
+            "practices": [
+              "Group meditation",
+              "Study circles",
+              "Service projects",
+              "Peace gatherings"
+            ]
+          }
+        }
+      }
     }
   }
 }

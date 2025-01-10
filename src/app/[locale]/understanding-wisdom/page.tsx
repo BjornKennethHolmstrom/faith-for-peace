@@ -77,50 +77,107 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
           </div>
         </section>
 
-        {/* Wisdom Traditions Section */}
+        {/* Wisdom Traditions */}
         <section className="mb-16">
           <h2 className="text-2xl mb-6">{t('traditions.title')}</h2>
+          
           <div className="space-y-8">
             {/* Abrahamic Traditions */}
-            <div className="p-6 border rounded">
+            <div>
               <h3 className="text-xl mb-4">{t('traditions.abrahamic.title')}</h3>
-              <div className="space-y-4">
-                <p className="text-gray-600">{t('traditions.abrahamic.description')}</p>
-                <div className="grid md:grid-cols-3 gap-4">
+              <p className="text-gray-600 mb-6">{t('traditions.abrahamic.description')}</p>
+              <div className="grid md:grid-cols-3 gap-6">
+                {/* Judaism */}
+                <div className="space-y-4">
                   <div>
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.judaism.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.abrahamic.judaism.insight')}</p>
+                    <p className="text-gray-600 mb-4">{t('traditions.abrahamic.judaism.insight')}</p>
                   </div>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.judaism.quote1')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.judaism.source1')}</cite>
+                  </blockquote>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.judaism.quote2')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.judaism.source2')}</cite>
+                  </blockquote>
+                </div>
+                
+                {/* Christianity */}
+                <div className="space-y-4">
                   <div>
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.christianity.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.abrahamic.christianity.insight')}</p>
+                    <p className="text-gray-600 mb-4">{t('traditions.abrahamic.christianity.insight')}</p>
                   </div>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.christianity.quote1')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.christianity.source1')}</cite>
+                  </blockquote>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.christianity.quote2')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.christianity.source2')}</cite>
+                  </blockquote>
+                </div>
+                
+                {/* Islam */}
+                <div className="space-y-4">
                   <div>
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.islam.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.abrahamic.islam.insight')}</p>
+                    <p className="text-gray-600 mb-4">{t('traditions.abrahamic.islam.insight')}</p>
                   </div>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.islam.quote1')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.islam.source1')}</cite>
+                  </blockquote>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.islam.quote2')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.islam.source2')}</cite>
+                  </blockquote>
                 </div>
               </div>
             </div>
 
             {/* Eastern Traditions */}
-            <div className="p-6 border rounded">
+            <div>
               <h3 className="text-xl mb-4">{t('traditions.eastern.title')}</h3>
-              <div className="space-y-4">
-                <p className="text-gray-600">{t('traditions.eastern.description')}</p>
-                <div className="grid md:grid-cols-3 gap-4">
+              <p className="text-gray-600 mb-6">{t('traditions.eastern.description')}</p>
+              <div className="grid md:grid-cols-3 gap-6">
+                {/* Buddhism */}
+                <div className="space-y-4">
                   <div>
                     <h4 className="font-medium mb-2">{t('traditions.eastern.buddhism.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.eastern.buddhism.insight')}</p>
+                    <p className="text-gray-600 mb-4">{t('traditions.eastern.buddhism.insight')}</p>
                   </div>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.buddhism.quote1')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.eastern.buddhism.source1')}</cite>
+                  </blockquote>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.buddhism.quote2')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.eastern.buddhism.source2')}</cite>
+                  </blockquote>
+                </div>
+
+                {/* Hinduism */}
+                <div className="space-y-4">
                   <div>
                     <h4 className="font-medium mb-2">{t('traditions.eastern.hinduism.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.eastern.hinduism.insight')}</p>
+                    <p className="text-gray-600 mb-4">{t('traditions.eastern.hinduism.insight')}</p>
                   </div>
-                  <div>
-                    <h4 className="font-medium mb-2">{t('traditions.eastern.taoism.title')}</h4>
-                    <p className="text-sm text-gray-600">{t('traditions.eastern.taoism.insight')}</p>
-                  </div>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.hinduism.quote1')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.eastern.hinduism.source1')}</cite>
+                  </blockquote>
+                  <blockquote className="border-l-2 border-gray-300 pl-4">
+                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.hinduism.quote2')}"</p>
+                    <cite className="text-sm text-gray-500">— {t('traditions.eastern.hinduism.source2')}</cite>
+                  </blockquote>
+                </div>
+
+                {/* Taoism */}
+                <div>
+                  <h4 className="font-medium mb-2">{t('traditions.eastern.taoism.title')}</h4>
+                  <p className="text-gray-600">{t('traditions.eastern.taoism.insight')}</p>
                 </div>
               </div>
             </div>

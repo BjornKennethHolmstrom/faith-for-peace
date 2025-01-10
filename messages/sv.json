@@ -29,6 +29,7 @@
     "understandingWisdom": "Förståelse & visdom",
     "dialogue": "Dialog",
     "future": "Framtid",
+    "resources": "Resurser",
     "takeAction": "Agera",
     "joinDiscord": "Gå med i Discord"
   },
@@ -84,33 +85,59 @@
       "title": "Världens Traditioners Visdom",
       
       "abrahamic": {
-        "title": "Abrahamitiska Traditioner",
-        "description": "Judendomen, kristendomen och islam delar djupa rötter och gemensamma värderingar, var och en med unika insikter om fred och mänsklig värdighet.",
+        "title": "Abrahamitiska traditioner",
+        "description": "Judendomen, kristendomen och islam delar djupa rötter och gemensamma värderingar, där var och en erbjuder unika insikter om fred och mänsklig värdighet.",
+        
         "judaism": {
           "title": "Judendom",
-          "insight": "Lär ut tikkun olam—ansvaret att hela och reparera världen genom rättvisa, medkänsla och rättfärdigt handlande."
+          "insight": "Lär ut tikkun olam—ansvaret att hela och reparera världen genom rättvisa, medkänsla och rättfärdigt handlande.",
+          "quote1": "Sök freden och följ den.",
+          "source1": "Psalm 34:14",
+          "quote2": "Vem är vis? Den som ser det som håller på att födas.",
+          "source2": "Talmud"
         },
+        
         "christianity": {
           "title": "Kristendom",
-          "insight": "Betonar universell kärlek, förlåtelse och hjärtats förvandling som vägar till varaktig fred."
+          "insight": "Betonar universell kärlek, förlåtelse och hjärtats förvandling som vägar till varaktig fred.",
+          "quote1": "Saliga är de som skapar fred, de skall kallas Guds barn.",
+          "source1": "Matteus 5:9",
+          "quote2": "Älska era fiender och be för dem som förföljer er.",
+          "source2": "Matteus 5:44"
         },
+        
         "islam": {
           "title": "Islam",
-          "insight": "Erbjuder djupa lärdomar om inre fred (salaam), social rättvisa och den mänskliga familjens enhet."
+          "insight": "Erbjuder djupa lärdomar om inre fred (salaam), social rättvisa och den mänskliga familjens enhet.",
+          "quote1": "Den Barmhärtiges tjänare är de som vandrar ödmjukt på jorden, och när de okunniga tilltalar dem säger de ord av fred.",
+          "source1": "Koranen 25:63",
+          "quote2": "Skapa fred mellan er, för fred är sannerligen gott.",
+          "source2": "Profeten Muhammad"
         }
       },
-
+      
       "eastern": {
-        "title": "Österländska Traditioner",
-        "description": "Buddhistiska, hinduiska och taoistiska traditioner erbjuder djupa insikter om sinnets natur, verkligheten och harmoniskt leverne.",
+        "title": "Österländska traditioner",
+        "description": "Buddhistiska, hinduistiska och taoistiska traditioner erbjuder djupa insikter om sinnets natur, verkligheten och harmoniskt leverne.",
+        
         "buddhism": {
           "title": "Buddhism",
-          "insight": "Visar hur förståelse för verklighetens sammankopplade natur och odlande av medkänsla leder till fred."
+          "insight": "Visar hur förståelse för verklighetens sammankopplade natur och odlande av medkänsla leder till fred.",
+          "quote1": "Hat upphör aldrig genom hat, utan endast genom kärlek helas det. Detta är den urgamla och eviga lagen.",
+          "source1": "Dhammapada",
+          "quote2": "Fred kommer inifrån. Sök den inte utanför.",
+          "source2": "tillskrivet Buddha"
         },
+        
         "hinduism": {
           "title": "Hinduism",
-          "insight": "Lär ut ahimsa (icke-våld) och erkännandet av gudomlig närvaro i alla varelser."
+          "insight": "Lär ut ahimsa (icke-våld) och erkännandet av gudomlig närvaro i alla varelser.",
+          "quote1": "Det finns ingen högre religion än Sanning. Det finns ingen dharma högre än Ahimsa (icke-våld).",
+          "source1": "Mahatma Gandhi",
+          "quote2": "Världen är min familj.",
+          "source2": "Upanishaderna (Vasudhaiva Kutumbakam)"
         },
+        
         "taoism": {
           "title": "Taoism",
           "insight": "Visar hur anpassning till naturlig harmoni och balans bringar fred till individer och samhällen."
@@ -415,6 +442,849 @@
       "description": "Anslut till andra som arbetar för fred genom tro och förståelse. Tillsammans kan vi göra skillnad.",
       "dialogue": "Delta i Dialogen",
       "discord": "Gå Med i Discord-gemenskapen"
+    }
+  },
+  "Resources": {
+    "title": "Resurser",
+    "introduction": "Praktiska guider och visdom för att stödja din resa mot fred genom förståelse och dialog.",
+    
+    "sections": {
+      "dialogueGuide": {
+        "title": "Guide för fredsdialog",
+        "description": "Lär dig principerna och metoderna för meningsfull dialog mellan tro och övertygelser.",
+        "button": "Börja Lära"
+      },
+      "conflictResolution": {
+        "title": "Konfliktlösning",
+        "description": "Verktyg och tekniker för att lösa konflikter och skapa förståelse.",
+        "button": "Utforska Metoder"
+      },
+      "meditationReflection": {
+        "title": "Meditation & Reflektion",
+        "description": "Metoder för att odla inre fred och djupare förståelse.",
+        "button": "Börja Praktisera"
+      },
+      "peaceStudies": {
+        "title": "Fredsstudier",
+        "description": "Lär dig av historiska och samtida fredsinitiativ.",
+        "button": "Studera Fred"
+      },
+      "peaceTeachings": {
+        "title": "Fredsläror",
+        "description": "Utforska hur olika traditioner förstår och lär ut fred.",
+        "button": "Upptäck Visdom"
+      }
+    },
+    "guide": {
+      "title": "Guide för fredsdialog",
+      "introduction": "Effektiva dialoger mellan olika trosuppfattningar och övertygelser kräver skicklighet, tålamod och förståelse. Denna guide erbjuder praktiska steg och visdom för meningsfulla samtal.",
+      
+      "basics": {
+        "title": "Dialogens grunder",
+        "description": "Grundläggande principer för meningsfull dialog",
+        "principles": {
+          "title": "Viktiga principer",
+          "listening": {
+            "title": "Djup lyssnande",
+            "description": "Lyssna inte bara på orden, utan försök förstå talarens perspektiv och känslor."
+          },
+          "respect": {
+            "title": "Ömsesidig respekt",
+            "description": "Visa aktning för varje persons tro, erfarenheter och värdighet."
+          },
+          "openness": {
+            "title": "Öppet sinne",
+            "description": "Var nyfiken och villig att lära dig av olika perspektiv."
+          },
+          "authenticity": {
+            "title": "Äkthet",
+            "description": "Tala ärligt utifrån din egen erfarenhet och förståelse."
+          }
+        }
+      },
+
+      "skills": {
+        "title": "Viktiga färdigheter",
+        "description": "Praktiska färdigheter för effektiv dialog",
+        "list": {
+          "askingQuestions": {
+            "title": "Ställa frågor",
+            "description": "Lär dig att ställa frågor som fördjupar förståelsen och visar genuint intresse.",
+            "examples": [
+              "Kan du berätta mer om det?",
+              "Vad betyder det för dig?",
+              "Hur har det format ditt perspektiv?"
+            ]
+          },
+          "reflecting": {
+            "title": "Reflektera tillbaka",
+            "description": "Öva på att sammanfatta och bekräfta vad du har hört för att säkerställa förståelse.",
+            "examples": [
+              "Vad jag hör dig säga är...",
+              "Låt mig se om jag förstår...",
+              "Det låter som att..."
+            ]
+          },
+          "bridging": {
+            "title": "Hitta gemensam grund",
+            "description": "Identifiera gemensamma värderingar och erfarenheter samtidigt som du respekterar olikheter.",
+            "examples": [
+              "Vi verkar båda värdera...",
+              "Jag kan relatera till...",
+              "Det kopplar till..."
+            ]
+          }
+        }
+      },
+
+      "challenges": {
+        "title": "Vanliga utmaningar",
+        "description": "Förstå och hantera vanliga utmaningar i dialog",
+        "list": {
+          "disagreement": {
+            "title": "Hantera oenighet",
+            "description": "Sätt att upprätthålla respekt och kontakt när åsikter skiljer sig åt."
+          },
+          "emotions": {
+            "title": "Hantera känslor",
+            "description": "Arbeta med starka känslor som uppstår under dialogen."
+          },
+          "assumptions": {
+            "title": "Utmana antaganden",
+            "description": "Känna igen och granska våra förutfattade meningar."
+          }
+        }
+      },
+
+      "practice": {
+        "title": "Sätta det i praktik",
+        "description": "Sätt att använda dialogfärdigheter",
+        "suggestions": {
+          "start": {
+            "title": "Börja smått",
+            "description": "Börja med en-till-en-samtal i trygga och bekväma miljöer."
+          },
+          "groups": {
+            "title": "Gruppdialog",
+            "description": "Riktlinjer för att leda gruppdiskussioner mellan olika trosuppfattningar."
+          },
+          "follow": {
+            "title": "Följa upp",
+            "description": "Bibehålla relationer och fortsätta dialogen."
+          }
+        }
+      }
+    },
+    "conflictResolution": {
+      "title": "Konfliktlösning",
+      "introduction": "Lär dig praktiska metoder för att lösa konflikter genom förståelse, kommunikation och samarbete i problemlösning.",
+      
+      "understanding": {
+        "title": "Förstå konflikt",
+        "description": "Innan vi kan lösa konflikter måste vi förstå deras natur och dynamik.",
+        "elements": {
+          "title": "Viktiga element",
+          "needs": {
+            "title": "Underliggande behov",
+            "description": "Konflikter uppstår ofta från ouppfyllda behov av säkerhet, erkännande, rättvisa eller självständighet."
+          },
+          "perspectives": {
+            "title": "Olika perspektiv",
+            "description": "Varje part i en konflikt har sitt eget giltiga perspektiv baserat på sina erfarenheter och sin förståelse."
+          },
+          "emotions": {
+            "title": "Känslornas roll",
+            "description": "Förstå hur känslor påverkar konflikter och hur man kan hantera dem konstruktivt."
+          },
+          "patterns": {
+            "title": "Konfliktmönster",
+            "description": "Känna igen vanliga mönster i hur konflikter eskalerar och avtrappas."
+          }
+        }
+      },
+
+      "approaches": {
+        "title": "Metoder för lösning",
+        "description": "Olika metoder för att hantera och lösa konflikter.",
+        "methods": {
+          "collaborative": {
+            "title": "Samarbetsinriktad problemlösning",
+            "description": "Arbeta tillsammans för att hitta lösningar som tillgodoser allas grundläggande behov.",
+            "steps": [
+              "Identifiera gemensamma mål",
+              "Generera flera alternativ",
+              "Utvärdera lösningar tillsammans",
+              "Skapa handlingsplaner"
+            ]
+          },
+          "mediation": {
+            "title": "Mediation",
+            "description": "Använda en neutral tredje part för att underlätta dialog och lösning.",
+            "steps": [
+              "Skapa en trygg miljö för dialog",
+              "Hjälpa parterna att uttrycka sina behov",
+              "Identifiera gemensamma nämnare",
+              "Stötta i att hitta lösningar"
+            ]
+          },
+          "transformation": {
+            "title": "Konflikttransformation",
+            "description": "Gå bortom lösning för att omvandla relationer och system.",
+            "steps": [
+              "Hantera grundorsaker",
+              "Bygga förståelse",
+              "Stärka relationer",
+              "Skapa positiv förändring"
+            ]
+          }
+        }
+      },
+
+      "skills": {
+        "title": "Viktiga färdigheter",
+        "description": "Nyckelfärdigheter för att lösa konflikter effektivt.",
+        "list": {
+          "communication": {
+            "title": "Tydlig kommunikation",
+            "description": "Uttryck behov och bekymmer tydligt samtidigt som du behåller respekt.",
+            "tips": [
+              "Använd 'jag'-uttalanden",
+              "Fokusera på specifika beteenden",
+              "Undvik skuld och dömande",
+              "Kontrollera förståelsen"
+            ]
+          },
+          "listening": {
+            "title": "Aktivt lyssnande",
+            "description": "Lyssna noggrant för att förstå andras perspektiv och behov.",
+            "tips": [
+              "Ge full uppmärksamhet",
+              "Visa förståelse",
+              "Ställ klargörande frågor",
+              "Bekräfta känslor"
+            ]
+          },
+          "negotiation": {
+            "title": "Principstyrd förhandling",
+            "description": "Fokusera på intressen snarare än positioner för att hitta win-win-lösningar.",
+            "tips": [
+              "Separera människor från problem",
+              "Fokusera på intressen",
+              "Generera alternativ",
+              "Använd objektiva kriterier"
+            ]
+          }
+        }
+      },
+
+      "practice": {
+        "title": "Sätta det i praktik",
+        "description": "Riktlinjer för att tillämpa färdigheter i konflikthantering i verkliga situationer.",
+        "steps": {
+          "preparation": {
+            "title": "Förberedelse",
+            "description": "Steg att ta innan du engagerar dig i konflikthantering.",
+            "list": [
+              "Centrera dig känslomässigt",
+              "Klargör dina mål",
+              "Överväg andras perspektiv",
+              "Välj lämplig tidpunkt"
+            ]
+          },
+          "engagement": {
+            "title": "Engagemang",
+            "description": "Hur man engagerar sig konstruktivt under konflikthantering.",
+            "list": [
+              "Börja med gemensamma mål",
+              "Lyssna innan du talar",
+              "Fokusera på lösningar",
+              "Ta pauser vid behov"
+            ]
+          },
+          "followUp": {
+            "title": "Uppföljning",
+            "description": "Viktiga steg efter att ha nått överenskommelser.",
+            "list": [
+              "Dokumentera överenskommelser",
+              "Följ upp regelbundet",
+              "Hantera nya frågor tidigt",
+              "Fira framgångar"
+            ]
+          }
+        }
+      }
+    },
+    "meditationReflection": {
+      "title": "Meditation & Reflektion",
+      "introduction": "Upptäck metoder som odlar inre frid och djupare förståelse genom meditation, kontemplation och självreflektion.",
+
+      "beginningPractice": {
+        "title": "Börja din praktik",
+        "description": "Enkla steg för att starta din resa med meditation och reflektion.",
+        "basics": {
+          "title": "Grundläggande element",
+          "posture": {
+            "title": "Hållning",
+            "description": "Hitta en bekväm och stabil position som låter dig vara både avslappnad och uppmärksam.",
+            "tips": [
+              "Sitt med en rak, men inte stel, ryggrad",
+              "Låt händerna vila bekvämt",
+              "Håll axlarna avslappnade",
+              "Ha en mild medvetenhet om din kropp"
+            ]
+          },
+          "breath": {
+            "title": "Andningsmedvetenhet",
+            "description": "Använd andningen som en förankring för uppmärksamhet och medvetenhet.",
+            "tips": [
+              "Observera din naturliga andningsrytm",
+              "Försök inte kontrollera andningen",
+              "Återför uppmärksamheten försiktigt när du distraheras",
+              "Känn andningens sensationer"
+            ]
+          },
+          "mind": {
+            "title": "Arbeta med sinnet",
+            "description": "Förstå och arbeta med tankar och mental aktivitet.",
+            "tips": [
+              "Observera tankar utan att döma",
+              "Låt tankar komma och gå naturligt",
+              "Försök inte tvinga sinnet att bli tomt",
+              "Öva mild acceptans"
+            ]
+          }
+        }
+      },
+
+      "practices": {
+        "title": "Kärnpraktiker",
+        "description": "Olika tillvägagångssätt för meditation och reflektion.",
+        "types": {
+          "mindfulness": {
+            "title": "Mindfulness-meditation",
+            "description": "Utveckla närvaro i nuet med acceptans.",
+            "steps": [
+              "Hitta en tyst plats",
+              "Sätt en bekväm tidsgräns",
+              "Observera din kropp och andning",
+              "Uppmärksamma upplevelser när de uppstår",
+              "Återför uppmärksamheten när den vandrar"
+            ]
+          },
+          "lovingKindness": {
+            "title": "Kärleksfull vänlighet",
+            "description": "Odla välvilja och medkänsla för dig själv och andra.",
+            "steps": [
+              "Börja med självmedkänsla",
+              "Utvidga till nära och kära",
+              "Inkludera neutrala personer",
+              "Omfatta svåra relationer",
+              "Utvidga till alla varelser"
+            ]
+          },
+          "contemplation": {
+            "title": "Kontemplativ reflektion",
+            "description": "Djup eftertanke kring viktiga frågor och teman.",
+            "themes": [
+              "Vad ger sann frid?",
+              "Hur är vi alla sammankopplade?",
+              "Vad är det som betyder mest?",
+              "Hur kan jag tjäna andra?"
+            ]
+          }
+        }
+      },
+
+      "challenges": {
+        "title": "Vanliga utmaningar",
+        "description": "Förstå och hantera vanliga utmaningar i meditation.",
+        "list": {
+          "restlessness": {
+            "title": "Rastlöshet",
+            "description": "Arbeta med fysisk och mental oro.",
+            "suggestions": [
+              "Acceptera rastlöshet som naturlig",
+              "Prova gångmeditation",
+              "Justera hållningen vid behov",
+              "Använd kortare sessioner"
+            ]
+          },
+          "sleepiness": {
+            "title": "Sömnighet",
+            "description": "Hantering av trötthet och slöhet.",
+            "suggestions": [
+              "Öppna ögonen lätt",
+              "Räta upp hållningen",
+              "Prova stående meditation",
+              "Välj tider på dagen när du är mer alert"
+            ]
+          },
+          "distractions": {
+            "title": "Distraktioner",
+            "description": "Hantera yttre och inre distraktioner.",
+            "suggestions": [
+              "Skapa en lugn plats",
+              "Sätt tydliga gränser",
+              "Använd mjuka påminnelser",
+              "Återgå till andningen med tålamod"
+            ]
+          }
+        }
+      },
+
+      "integration": {
+        "title": "Daglig integration",
+        "description": "Integrera meditation och reflektion i vardagen.",
+        "aspects": {
+          "routine": {
+            "title": "Skapa en rutin",
+            "description": "Etablera en hållbar praktik.",
+            "tips": [
+              "Börja med små åtaganden",
+              "Välj konsekventa tider",
+              "Skapa en dedikerad plats",
+              "Bygg gradvis upp din praktik"
+            ]
+          },
+          "informal": {
+            "title": "Informell praktik",
+            "description": "Integrera mindfulness i vardagliga aktiviteter.",
+            "suggestions": [
+              "Medveten gång",
+              "Medvetet ätande",
+              "Närvarande lyssnande",
+              "Pauser i nuet"
+            ]
+          },
+          "reflection": {
+            "title": "Daglig reflektion",
+            "description": "Regelbunden eftertanke kring upplevelser och lärdomar.",
+            "practices": [
+              "Kvällsgenomgång",
+              "Tacksamhetsövning",
+              "Sätta intentioner",
+              "Integrera lärdomar"
+            ]
+          }
+        }
+      }
+    },
+    "peaceStudies": {
+      "title": "Fredsstudier",
+      "introduction": "Utforska centrala koncept, historiska exempel och moderna metoder för att bygga och upprätthålla fred.",
+
+      "foundations": {
+        "title": "Grunderna i fred",
+        "description": "Förstå de grundläggande koncepten och principerna för fred.",
+        "concepts": {
+          "positiveNegative": {
+            "title": "Positiv och negativ fred",
+            "description": "Fred är mer än avsaknaden av våld. Positiv fred innefattar rättvisa, harmoni och mänskligt välmående."
+          },
+          "structural": {
+            "title": "Strukturell fred",
+            "description": "Skapa system och institutioner som stöder och upprätthåller fredliga samhällen."
+          },
+          "cultural": {
+            "title": "Kulturell fred",
+            "description": "Bygga värderingar, övertygelser och metoder som främjar icke-våld och harmoni."
+          },
+          "sustainable": {
+            "title": "Hållbar fred",
+            "description": "Utveckla varaktig fred genom att adressera grundorsaker och bygga motståndskraftiga system."
+          }
+        }
+      },
+
+      "historicalExamples": {
+        "title": "Historiska fredsinitiativ",
+        "description": "Lär av framgångsrika fredsbyggande insatser genom historien.",
+        "cases": {
+          "southAfrica": {
+            "title": "Försoning i Sydafrika",
+            "description": "Sannings- och försoningskommissionens roll i fredlig övergång.",
+            "lessons": [
+              "Betydelsen av att erkänna tidigare orättvisor",
+              "Kraften i förlåtelse och försoning",
+              "Vikten av inkluderande dialog",
+              "Balansen mellan rättvisa och läkande"
+            ]
+          },
+          "northernIreland": {
+            "title": "Fredsprocessen i Nordirland",
+            "description": "Långfredagsavtalet och samhällsförsoning.",
+            "lessons": [
+              "Värdet av inkluderande förhandlingar",
+              "Internationellt stöd",
+              "Vikten av maktdelning",
+              "Hantering av flera intressenter"
+            ]
+          },
+          "costaMoscow": {
+            "title": "Costa Ricas väg till fred",
+            "description": "Avskaffandet av militären och satsningar på social utveckling.",
+            "lessons": [
+              "Prioritera utbildning över militär",
+              "Miljöskydd",
+              "Demokratiska institutioner",
+              "Sociala investeringar"
+            ]
+          }
+        }
+      },
+
+      "contemporary": {
+        "title": "Moderna metoder",
+        "description": "Nutida metoder och strategier för att bygga fred.",
+        "approaches": {
+          "communityBased": {
+            "title": "Samhällsbaserat fredsbyggande",
+            "description": "Gräsrotsinitiativ och lokala fredskommittéer.",
+            "methods": [
+              "Lokala dialogforum",
+              "Gemensamma samhällsprojekt",
+              "Kulturella utbytesprogram",
+              "Delad resursförvaltning"
+            ]
+          },
+          "technology": {
+            "title": "Teknik för fred",
+            "description": "Användning av digitala verktyg och plattformar för fredsinitiativ.",
+            "methods": [
+              "Plattformar för online-dialog",
+              "Tidiga varningssystem",
+              "Digital dokumentation",
+              "Virtuell fredsutbildning"
+            ]
+          },
+          "environmental": {
+            "title": "Miljöfredsbyggande",
+            "description": "Koppla miljösamarbete till fred.",
+            "methods": [
+              "Gemensam förvaltning av naturresurser",
+              "Miljösamarbete",
+              "Klimataktion i samarbete",
+              "Gröna fredsinitiativ"
+            ]
+          }
+        }
+      },
+
+      "research": {
+        "title": "Fredsforskning",
+        "description": "Aktuella forskningsområden och resultat inom fredsstudier.",
+        "areas": {
+          "conflict": {
+            "title": "Konfliktförebyggande",
+            "description": "Förstå och förebygga våldsamma konflikter.",
+            "topics": [
+              "Tidiga varningsindikatorer",
+              "Grundorsaksanalys",
+              "Förebyggande strategier",
+              "Riskbedömningsmetoder"
+            ]
+          },
+          "reconciliation": {
+            "title": "Försoningsstudier",
+            "description": "Forskning om att läka splittrade samhällen.",
+            "topics": [
+              "Traumahantering",
+              "Samhällsdialog",
+              "Identitet och fred",
+              "Bygga socialt förtroende"
+            ]
+          },
+          "systems": {
+            "title": "Fredssystem",
+            "description": "Studera samhällen som upprätthåller långvarig fred.",
+            "topics": [
+              "Kulturella faktorer",
+              "Institutionella strukturer",
+              "Sociala praktiker",
+              "Utbildningsmetoder"
+            ]
+          }
+        }
+      },
+
+      "application": {
+        "title": "Praktiska tillämpningar",
+        "description": "Använda insikter från fredsstudier i verkliga situationer.",
+        "contexts": {
+          "education": {
+            "title": "Fredsutbildning",
+            "description": "Undervisa i fredskoncept och färdigheter.",
+            "methods": [
+              "Träning i konflikthantering",
+              "Kulturella förståelseprogram",
+              "Utbildning i icke-våld",
+              "Utveckling av fredsledarskap"
+            ]
+          },
+          "policy": {
+            "title": "Policyutveckling",
+            "description": "Skapa policys som stödjer fred.",
+            "methods": [
+              "Inkluderande policyskapande",
+              "Bedömning av fredspåverkan",
+              "Konfliktsensitiv planering",
+              "Lagstiftning som främjar fred"
+            ]
+          },
+          "action": {
+            "title": "Fredsaktion",
+            "description": "Genomföra fredsinitiativ.",
+            "methods": [
+              "Samhällsorganisering",
+              "Fredsadvokatur",
+              "Icke-våldskampanjer",
+              "Fredsprojekt i tjänst"
+            ]
+          }
+        }
+      }
+    },
+    "peaceTeachings": {
+      "title": "Fredsläror",
+      "introduction": "Utforska universella teman och olika traditioners syn på fred, som erbjuder tidlös visdom för att bygga fred i vår värld idag.",
+
+      "universalThemes": {
+        "title": "Universella fredsteman",
+        "description": "Centrala läror om fred som går bortom individuella traditioner.",
+        "themes": {
+          "title": "Grundläggande läror",
+          "universalLove": {
+            "title": "Universell kärlek och medkänsla",
+            "description": "Grunden för fred genom ovillkorlig kärlek och omsorg för alla varelser.",
+            "insights": [
+              "Kärlek som överskrider gränser",
+              "Medkänsla för alla levande varelser",
+              "Förståelse för andras lidande",
+              "Aktiv omsorg för andras välbefinnande",
+              "Närvarande kärlek i konflikter"
+            ]
+          },
+          "forgiveness": {
+            "title": "Förlåtelse och försoning",
+            "description": "Den transformerande kraften i förlåtelse och vägen till försoning.",
+            "insights": [
+              "Läkning genom förlåtelse",
+              "Steg mot försoning",
+              "Omvandla smärta till förståelse",
+              "Bygga broar efter konflikt",
+              "Återställa relationer"
+            ]
+          },
+          "unity": {
+            "title": "Enhet i mångfald",
+            "description": "Hitta harmoni samtidigt som man hedrar och firar våra olikheter.",
+            "insights": [
+              "Styrka genom mångfald",
+              "Gemensamma grunder trots skillnader",
+              "Fira unika perspektiv",
+              "Bygga inkluderande samhällen",
+              "Enhet bortom enformighet"
+            ]
+          },
+          "peace": {
+            "title": "Inre och yttre fred",
+            "description": "Relationen mellan personlig och social transformation.",
+            "insights": [
+              "Fred börjar inom oss",
+              "Koppling mellan personlig och kollektiv fred",
+              "Odla inre lugn",
+              "Skapa fredliga miljöer",
+              "Från individ till global fred"
+            ]
+          },
+          "service": {
+            "title": "Tjänst för mänskligheten",
+            "description": "Aktivt engagemang för att skapa en fredligare värld.",
+            "insights": [
+              "Osjälvisk tjänst som fredspraktik",
+              "Bidra till kollektivt välbefinnande",
+              "Stödja andras utveckling",
+              "Bygga fredliga samhällen",
+              "Arbeta för det gemensamma bästa"
+            ]
+          }
+        }
+      },
+
+      "commonElements": {
+        "title": "Gemensamma element",
+        "description": "Centrala aspekter av fred som återfinns i olika traditioner.",
+        "elements": {
+          "title": "Viktiga element",
+          "innerPeace": {
+            "title": "Inre fred",
+            "description": "Kopplingen mellan personlig och kollektiv fred.",
+            "insights": [
+              "Fred börjar inom oss",
+              "Förändra dig själv för att förändra världen",
+              "Odla sinnesro",
+              "Praktisera det du lär ut"
+            ]
+          },
+          "compassion": {
+            "title": "Universell medkänsla",
+            "description": "Medkänslans roll i att skapa fred.",
+            "insights": [
+              "Visa omsorg för alla varelser",
+              "Förstå andras lidande",
+              "Agera med vänlighet",
+              "Inkludera även de som skiljer sig från dig"
+            ]
+          },
+          "interconnection": {
+            "title": "Sammanlänkning",
+            "description": "Förstå vår gemensamma existens och ömsesidiga beroende.",
+            "insights": [
+              "Vi påverkar varandra",
+              "Fred kräver enhet",
+              "Omsorg för helheten",
+              "Bygga broar av förståelse"
+            ]
+          }
+        }
+      },
+
+      "traditions": {
+        "title": "Visdomstraditioner",
+        "description": "Fredsläror från stora andliga och filosofiska traditioner.",
+        "paths": {
+          "title": "Traditionella läror",
+          "buddhist": {
+            "title": "Buddhistiska läror",
+            "description": "Förstå rötterna till konflikt och fred.",
+            "core": "Icke-våld och medkänsla för alla varelser.",
+            "practices": [
+              "Meditation för fred",
+              "Praktisera kärleksfull vänlighet",
+              "Medvetet tal",
+              "Etiskt leverne"
+            ]
+          },
+          "abrahamic": {
+            "title": "Abrahamitiska traditioner",
+            "description": "Judiska, kristna och islamiska perspektiv på fred.",
+            "core": "Fred som en gudomlig gåva och mänskligt ansvar.",
+            "practices": [
+              "Bön för fred",
+              "Barmhärtighetsgärningar",
+              "Försoning",
+              "Social rättvisa"
+            ]
+          },
+          "indigenous": {
+            "title": "Ursprungsbefolkningens visdom",
+            "description": "Traditionella läror om att leva i harmoni.",
+            "core": "Balans med naturen och samhället.",
+            "practices": [
+              "Rådscirklar",
+              "Ceremoniella praktiker",
+              "Berättande",
+              "Samhällsläkning"
+            ]
+          },
+          "secular": {
+            "title": "Sekulär humanism",
+            "description": "Icke-religiösa tillvägagångssätt för fred.",
+            "core": "Mänsklig värdighet och rationell etik.",
+            "practices": [
+              "Kritiskt tänkande",
+              "Etisk resonemang",
+              "Vetenskaplig förståelse",
+              "Universella mänskliga rättigheter"
+            ]
+          }
+        }
+      },
+
+      "application": {
+        "title": "Samtida tillämpning",
+        "description": "Tillämpa traditionella läror på moderna utmaningar.",
+        "areas": {
+          "title": "Praktikområden",
+          "personal": {
+            "title": "Personlig praktik",
+            "description": "Individuell tillämpning av fredsläror.",
+            "methods": [
+              "Daglig meditation eller reflektion",
+              "Studera visdomstexter",
+              "Praktisera medkänsla",
+              "Etiskt leverne"
+            ]
+          },
+          "relationships": {
+            "title": "Relationer",
+            "description": "Bygga fredliga relationer med andra.",
+            "methods": [
+              "Djup lyssnande",
+              "Icke-våldskommunikation",
+              "Förlåtelsepraktik",
+              "Bygga förståelse"
+            ]
+          },
+          "community": {
+            "title": "Samhälle",
+            "description": "Skapa fredliga samhällen.",
+            "methods": [
+              "Grupppraktik",
+              "Tjänsteprojekt",
+              "Interreligiös dialog",
+              "Fredsutbildning"
+            ]
+          },
+          "global": {
+            "title": "Global påverkan",
+            "description": "Bidra till världsfred.",
+            "methods": [
+              "Kulturella utbyten",
+              "Fredsadvokatur",
+              "Omsorg för miljön",
+              "Arbete för social rättvisa"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "Integration och praktik",
+        "description": "Sätt att integrera fredsläror i vardagen.",
+        "methods": {
+          "title": "Praktikmetoder",
+          "study": {
+            "title": "Studier och reflektion",
+            "description": "Fördjupa förståelsen genom lärande.",
+            "practices": [
+              "Regelbundna studier av visdomstexter",
+              "Reflektionsskrivande",
+              "Diskussionsgrupper",
+              "Lärande från lärare"
+            ]
+          },
+          "practice": {
+            "title": "Daglig praktik",
+            "description": "Regelbundna aktiviteter som odlar fred.",
+            "practices": [
+              "Morgontid meditation",
+              "Medvetna aktiviteter",
+              "Kvällsgenomgång",
+              "Veckovis tjänst"
+            ]
+          },
+          "community": {
+            "title": "Samhällsstöd",
+            "description": "Lära och praktisera tillsammans med andra.",
+            "practices": [
+              "Gruppmeditation",
+              "Studiecirklar",
+              "Tjänsteprojekt",
+              "Fredsmöten"
+            ]
+          }
+        }
+      }
     }
   }
 }

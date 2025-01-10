@@ -1,3 +1,4 @@
+// src/components/layout/Header.tsx
 'use client'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl';
@@ -34,6 +35,9 @@ export default function Header() {
                 </Link>
                 <Link href={`/${locale}/future`} className="hover:text-gray-600">
                   {t('future')}
+                </Link>
+                <Link href={`/${locale}/resources`} className="hover:text-gray-600">
+                  {t('resources')}
                 </Link>
                 <Link 
                   href={`/${locale}/take-action`}

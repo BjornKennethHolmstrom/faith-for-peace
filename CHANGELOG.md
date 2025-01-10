@@ -2,6 +2,25 @@
 
 All notable changes to the Faith for Peace project will be documented in this file.
 
+## [0.2.0] - 2025-01-10
+
+### Added
+- Resources section with five main subsections:
+  - Peace Dialogue Guide
+  - Conflict Resolution
+  - Meditation & Reflection
+  - Peace Studies
+  - Peace Teachings
+- Expanded Understanding & Wisdom section with religious quotes and teachings
+- Arabic and Hebrew translations for key sections
+- Additional internationalization support
+- Integration of spiritual and peace-related quotes across traditions
+
+### Fixed
+- Translation structure issues in meditation-reflection page
+- Layout issues in conflict resolution page
+- Missing section titles in various pages
+
 ## [0.1.0] - 2025-01-02
 
 ### Added
