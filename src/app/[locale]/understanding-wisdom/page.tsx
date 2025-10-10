@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { unstable_setRequestLocale } from 'next-intl/server';
+import Link from 'next/link';
 
 export default function UnderstandingWisdom({ params: { locale } }: { params: { locale: string } }) {
   unstable_setRequestLocale(locale);
@@ -264,12 +265,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
           <h2 className="text-2xl mb-4">{t('action.title')}</h2>
           <p className="text-gray-600 mb-6">{t('action.description')}</p>
           <div className="space-x-4">
-            <a href={`/${locale}/dialogue`} className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors">
+            <Link href={`/${locale}/dialogue`} className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors">
               {t('action.dialogue')}
-            </a>
-            <a href={`/${locale}/take-action`} className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors">
+            </Link>
+            <Link href={`/${locale}/take-action`} className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors">
               {t('action.join')}
-            </a>
+            </Link>
           </div>
         </section>
       </div>

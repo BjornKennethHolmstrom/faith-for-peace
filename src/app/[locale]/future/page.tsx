@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { unstable_setRequestLocale } from 'next-intl/server';
+import Link from 'next/link';
 
 export default function FuturePage({ params: { locale } }: { params: { locale: string } }) {
   unstable_setRequestLocale(locale);
@@ -142,12 +143,12 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
             >
               {t('action.join')}
             </a>
-            <a
+            <Link
               href={`/${locale}/take-action`}
               className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
             >
               {t('action.act')}
-            </a>
+            </Link>
           </div>
         </section>
       </div>
