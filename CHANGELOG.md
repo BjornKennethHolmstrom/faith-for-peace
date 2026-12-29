@@ -2,6 +2,19 @@
 
 All notable changes to the Faith for Peace project will be documented in this file.
 
+## [0.4.0] - 2026-12-29
+
+### Added
+- Ukrainian, Russian, Chinese, Spanish, French and German
+- Jainism, Sikhism and the Baháʼí Faith
+- Print layout, and a print button on the dialogue page and the guides
+- Menu button on small screens
+
+### Changed
+- New visual design built around the heart and its rays
+- License: 0BSD for code, CC0 1.0 for texts and symbols
+- Fonts are part of the build instead of being fetched from Google
+
 ## [0.3.0] - 2026-12-29
 
 ### Added

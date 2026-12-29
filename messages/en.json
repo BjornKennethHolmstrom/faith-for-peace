@@ -27,7 +27,7 @@
       "title": "Unity Without Sameness",
       "description": "We can hold our own beliefs deeply without needing others to share them. We can disagree about life's greatest questions and still protect each other's dignity."
     },
-    "tagline": "Many paths. A shared world.",
+    "tagline": "Many paths.\nA shared world.",
     "welcome": "People of all faiths and none are welcome here."
   },
   "Navigation": {
@@ -37,28 +37,41 @@
     "future": "Future",
     "resources": "Resources",
     "takeAction": "Take Action",
-    "about": "About"
+    "about": "About",
+    "menu": "Menu",
+    "print": "Print or save as PDF",
+    "language": "Language"
   },
   "UnderstandingWisdom": {
     "title": "Understanding & Wisdom",
     "introduction": "Religious and philosophical traditions have much to say about peace. They do not all say the same thing, and no tradition speaks with a single voice. Here are some of their teachings, and some of the harder questions.",
     "quotes": {
-      "sagan": "“The cosmos is also within us. We're made of star-stuff. We are a way for the cosmos to know itself.” — Carl Sagan, Cosmos (1980)",
-      "einstein": "“Peace cannot be kept by force. It can only be achieved by understanding.” — Albert Einstein, speech in New York (1930)",
-      "ancient": {
-        "title": "Ancient Wisdom",
-        "buddhist": "Better than a thousand hollow words is one word that brings peace.",
-        "laoTzu": "Weapons are instruments of ill omen, not the instruments of the noble. They use them only when they have no choice, and value calm above all.",
-        "buddhistSource": "Dhammapada 100",
-        "laoTzuSource": "Tao Te Ching 31"
-      },
-      "modern": {
-        "title": "Modern Insights",
-        "schweitzer": "Ethics is nothing else than reverence for life.",
-        "carson": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.",
-        "schweitzerSource": "Albert Schweitzer, Civilization and Ethics",
-        "carsonSource": "Rachel Carson, The Sense of Wonder"
-      },
+      "items": [
+        {
+          "text": "Better than a thousand empty words is one word full of meaning that brings peace to those who hear it.",
+          "source": "Dhammapada 100"
+        },
+        {
+          "text": "Weapons are instruments of ill omen, not the instruments of the noble. They use them only when they have no choice, and value calm above all.",
+          "source": "Tao Te Ching 31"
+        },
+        {
+          "text": "Peace cannot be kept by force. It can only be achieved by understanding.",
+          "source": "Albert Einstein, speech in New York (1930)"
+        },
+        {
+          "text": "Ethics is nothing else than reverence for life.",
+          "source": "Albert Schweitzer, Civilization and Ethics"
+        },
+        {
+          "text": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.",
+          "source": "Rachel Carson, The Sense of Wonder"
+        },
+        {
+          "text": "The cosmos is also within us. We're made of star-stuff. We are a way for the cosmos to know itself.",
+          "source": "Carl Sagan, Cosmos (1980)"
+        }
+      ],
       "note": "Translations of old texts differ. Look up the source to read the words in their context."
     },
     "unity": {
@@ -75,58 +88,131 @@
     },
     "traditions": {
       "title": "Voices from Different Traditions",
-      "abrahamic": {
-        "title": "Abrahamic Traditions",
-        "description": "Judaism, Christianity and Islam share deep roots, and also differ in important ways.",
-        "judaism": {
-          "title": "Judaism",
-          "insight": "Many Jews today speak of tikkun olam, repairing the world through justice, compassion and good deeds.",
-          "quote1": "Seek peace and pursue it.",
-          "source1": "Psalm 34:14 (34:15 in Hebrew Bibles)",
-          "quote2": "Be among the disciples of Aaron, loving peace and pursuing peace, loving people and bringing them close to the Torah.",
-          "source2": "Hillel, Mishnah, Avot 1:12"
+      "note": "These are short introductions, and many traditions are missing. People within each tradition understand it in different ways. <report>Tell me if something is wrong or missing.</report>",
+      "regions": [
+        {
+          "title": "Traditions from West Asia",
+          "description": "Judaism, Christianity, Islam and the Baháʼí Faith all honor Abraham. They also differ in important ways.",
+          "items": [
+            {
+              "title": "Judaism",
+              "insight": "Many Jews today speak of tikkun olam, repairing the world through justice, compassion and good deeds.",
+              "quotes": [
+                {
+                  "text": "Seek peace and pursue it.",
+                  "source": "Psalm 34:14 (34:15 in Hebrew Bibles)"
+                },
+                {
+                  "text": "Be among the disciples of Aaron, loving peace and pursuing peace, loving people and bringing them close to the Torah.",
+                  "source": "Hillel, Mishnah, Avot 1:12"
+                }
+              ]
+            },
+            {
+              "title": "Christianity",
+              "insight": "Emphasizes universal love, forgiveness, and the transformation of hearts as pathways to lasting peace.",
+              "quotes": [
+                {
+                  "text": "Blessed are the peacemakers, for they will be called children of God.",
+                  "source": "Matthew 5:9"
+                },
+                {
+                  "text": "Love your enemies and pray for those who persecute you.",
+                  "source": "Matthew 5:44"
+                }
+              ]
+            },
+            {
+              "title": "Islam",
+              "insight": "Offers profound teachings on inner peace (salaam), social justice, and the unity of human family.",
+              "quotes": [
+                {
+                  "text": "The servants of the Most Merciful are those who walk upon the earth in humility, and when the ignorant address them, they say words of peace.",
+                  "source": "Quran 25:63"
+                },
+                {
+                  "text": "O mankind, We have created you from a male and a female, and made you into peoples and tribes so that you may know one another.",
+                  "source": "Quran 49:13"
+                }
+              ]
+            },
+            {
+              "title": "Baháʼí Faith",
+              "insight": "Teaches that humanity is one family, and that peace needs both justice and an end to prejudice.",
+              "quotes": [
+                {
+                  "text": "The earth is but one country, and mankind its citizens.",
+                  "source": "Baháʼu'lláh, Gleanings CXVII"
+                }
+              ]
+            }
+          ]
         },
-        "christianity": {
-          "title": "Christianity",
-          "insight": "Emphasizes universal love, forgiveness, and the transformation of hearts as pathways to lasting peace.",
-          "quote1": "Blessed are the peacemakers, for they will be called children of God.",
-          "source1": "Matthew 5:9",
-          "quote2": "Love your enemies and pray for those who persecute you.",
-          "source2": "Matthew 5:44"
-        },
-        "islam": {
-          "title": "Islam",
-          "insight": "Offers profound teachings on inner peace (salaam), social justice, and the unity of human family.",
-          "quote1": "The servants of the Most Merciful are those who walk upon the earth in humility, and when the ignorant address them, they say words of peace.",
-          "source1": "Quran 25:63",
-          "quote2": "O mankind, We have created you from a male and a female, and made you into peoples and tribes so that you may know one another.",
-          "source2": "Quran 49:13"
+        {
+          "title": "Traditions from South and East Asia",
+          "description": "Many of these traditions grew up side by side and shaped each other. They often answer the same questions in different ways.",
+          "items": [
+            {
+              "title": "Hinduism",
+              "insight": "Teaches ahimsa (non-violence) and the recognition of divine presence in all beings.",
+              "quotes": [
+                {
+                  "text": "Non-violence is the highest dharma.",
+                  "source": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)"
+                },
+                {
+                  "text": "The whole world is one family.",
+                  "source": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
+                }
+              ]
+            },
+            {
+              "title": "Buddhism",
+              "insight": "Reveals how understanding the interconnected nature of reality and cultivating compassion leads to peace.",
+              "quotes": [
+                {
+                  "text": "Hatred never ends through hatred. It ends only through the absence of hatred. This is an ancient law.",
+                  "source": "Dhammapada 5"
+                },
+                {
+                  "text": "Victory breeds hatred, for the defeated live in pain. The peaceful live happily, having given up both victory and defeat.",
+                  "source": "Dhammapada 201"
+                }
+              ]
+            },
+            {
+              "title": "Jainism",
+              "insight": "Places non-violence toward all living beings at the center of life. It also teaches that no single viewpoint holds the whole truth.",
+              "quotes": [
+                {
+                  "text": "Living beings exist to help one another.",
+                  "source": "Tattvartha Sutra 5.21 (Parasparopagraho jivanam)"
+                }
+              ]
+            },
+            {
+              "title": "Sikhism",
+              "insight": "Teaches the equality of all people, honest work and service to others. In the langar, a free shared meal, everyone sits and eats together.",
+              "quotes": [
+                {
+                  "text": "No one is my enemy, and no one is a stranger. I get along with everyone.",
+                  "source": "Guru Granth Sahib, p. 1299 (Guru Arjan)"
+                }
+              ]
+            },
+            {
+              "title": "Taoism",
+              "insight": "Shows how aligning with natural harmony and balance brings peace to individuals and communities.",
+              "quotes": [
+                {
+                  "text": "The highest good is like water. Water benefits all things and does not compete with them.",
+                  "source": "Tao Te Ching 8"
+                }
+              ]
+            }
+          ]
         }
-      },
-      "eastern": {
-        "title": "Eastern Traditions",
-        "description": "Buddhist, Hindu, and Taoist traditions offer deep insights into the nature of mind, reality, and harmonious living.",
-        "buddhism": {
-          "title": "Buddhism",
-          "insight": "Reveals how understanding the interconnected nature of reality and cultivating compassion leads to peace.",
-          "quote1": "Hatred never ends through hatred. It ends only through the absence of hatred. This is an ancient law.",
-          "source1": "Dhammapada 5",
-          "quote2": "Victory breeds hatred, for the defeated live in pain. The peaceful live happily, having given up both victory and defeat.",
-          "source2": "Dhammapada 201"
-        },
-        "hinduism": {
-          "title": "Hinduism",
-          "insight": "Teaches ahimsa (non-violence) and the recognition of divine presence in all beings.",
-          "quote1": "Non-violence is the highest dharma.",
-          "source1": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)",
-          "quote2": "The whole world is one family.",
-          "source2": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
-        },
-        "taoism": {
-          "title": "Taoism",
-          "insight": "Shows how aligning with natural harmony and balance brings peace to individuals and communities."
-        }
-      },
+      ],
       "indigenous": {
         "title": "Indigenous Traditions",
         "description": "There are thousands of Indigenous peoples, each with its own traditions. They are not one worldview, but many share a strong sense of responsibility for land, community and ancestors.",
@@ -146,8 +232,7 @@
           "title": "Scientific Insights",
           "insight": "Research suggests that cooperation and empathy have deep roots in human nature. So do rivalry and aggression."
         }
-      },
-      "note": "These are short introductions, and many traditions are missing. People within each tradition understand it in different ways. <report>Tell me if something is wrong or missing.</report>"
+      }
     },
     "principles": {
       "title": "Shared Ethical Aspirations",
@@ -1214,7 +1299,8 @@
   },
   "Footer": {
     "source": "Source code",
-    "sister": "Sister site: peace"
+    "sister": "Sister site: peace",
+    "free": "Free to copy, share and change"
   },
   "TakeAction": {
     "title": "Take Action",
@@ -1273,6 +1359,11 @@
       "title": "What This Site Is, and Isn't",
       "p1": "This is a place for reflection. It does not speak for any religion or tradition, and it is not a scholarly source.",
       "p2": "If you belong to a tradition described here and don't recognize it, your correction is very welcome."
+    },
+    "license": {
+      "title": "Free to Use",
+      "p1": "The texts, translations and symbol on this site belong to everyone. You may copy, translate, change and share them without asking or giving credit.",
+      "p2": "Quotations from other people's books and speeches keep their own rights. <license>Read the license</license>"
     },
     "contact": {
       "title": "Contact",

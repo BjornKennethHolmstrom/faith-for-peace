@@ -1,17 +1,16 @@
 // src/app/[locale]/page.tsx
 
 import { use } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl'
 import { setRequestLocale } from 'next-intl/server'
-import symbol from '../../../public/faith-for-peace-heart-with-rays.svg';
+import HeartRays from '@/components/shared/HeartRays';
 
 const cards = [
-  { key: 'understandingWisdom', page: 'understanding-wisdom' },
-  { key: 'dialogue', page: 'dialogue' },
-  { key: 'resources', page: 'resources' },
-  { key: 'action', page: 'take-action' },
+  { key: 'understandingWisdom', page: 'understanding-wisdom', color: 'border-marigold' },
+  { key: 'dialogue', page: 'dialogue', color: 'border-rose' },
+  { key: 'resources', page: 'resources', color: 'border-lapis' },
+  { key: 'action', page: 'take-action', color: 'border-leaf' },
 ];
 
 export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -20,56 +19,35 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
   const t = useTranslations('Index')
 
   return (
-    <div className="min-h-screen">
+    <>
       {/* Hero Section */}
-      <section className="py-16 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <Image src={symbol} alt="" width={112} height={112} className="mx-auto mb-8" priority />
-          <h1 className="text-4xl font-normal mb-6">
-            {t('tagline')}
-          </h1>
-          <p className="text-xl text-gray-600 mb-6">
-            {t('subtitle')}
-          </p>
-          <p className="text-xl">
-            {t('welcome')}
-          </p>
+      <section className="bg-plum text-white grid md:grid-cols-2 md:items-center">
+        <HeartRays className="w-full h-64 md:h-[30rem] md:order-last" />
+        <div className="px-4 py-12 md:ps-[max(1rem,calc(50vw-35rem))] md:pe-12">
+          <h1 className="text-white mb-6 whitespace-pre-line">{t('tagline')}</h1>
+          <p className="text-xl mb-6">{t('subtitle')}</p>
+          <p className="text-xl">{t('welcome')}</p>
         </div>
       </section>
 
       {/* Main Sections */}
-      <section className="py-8 px-4">
-        <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
-          {cards.map(({ key, page }) => (
-            <div key={key} className="p-8 bg-white border rounded hover:border-black transition-colors text-center flex flex-col items-center">
-              <h2 className="text-2xl mb-4 font-normal">
-                {t(`cards.${key}.title`)}
-              </h2>
-              <p className="text-gray-600 mb-6 flex-grow">
-                {t(`cards.${key}.description`)}
-              </p>
-              <Link
-                href={`/${locale}/${page}`}
-                className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
-              >
-                {t(`cards.${key}.button`)}
-              </Link>
-            </div>
-          ))}
-        </div>
+      <section className="max-w-6xl mx-auto px-4 py-16 grid sm:grid-cols-2 gap-x-12 gap-y-12">
+        {cards.map(({ key, page, color }) => (
+          <div key={key} className={`border-t-4 pt-4 ${color}`}>
+            <h2 className="mb-2">{t(`cards.${key}.title`)}</h2>
+            <p className="mb-4">{t(`cards.${key}.description`)}</p>
+            <Link href={`/${locale}/${page}`} className="link">
+              {t(`cards.${key}.button`)}
+            </Link>
+          </div>
+        ))}
       </section>
 
       {/* Joint Purpose Section */}
-      <section className="py-16 px-4 mt-8 bg-gray-50">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl mb-6 font-normal">
-            {t('purpose.title')}
-          </h2>
-          <p className="text-xl text-gray-600">
-            {t('purpose.description')}
-          </p>
-        </div>
+      <section className="max-w-6xl mx-auto px-4 pb-8">
+        <h2 className="mb-4">{t('purpose.title')}</h2>
+        <p className="text-xl">{t('purpose.description')}</p>
       </section>
-    </div>
+    </>
   );
 }

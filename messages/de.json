@@ -1,34 +1,1374 @@
 {
   "Index": {
-    "title": "Glaube für den Frieden",
-    "subtitle": "Vereint spirituelle Traditionen und Überzeugungen auf der Suche nach globalem Frieden",
+    "subtitle": "Wir müssen nicht dasselbe glauben, um füreinander da zu sein. Über Religionen, Philosophien und Lebensweisen hinweg können wir lernen, mit unseren Unterschieden zu leben und gemeinsam für den Frieden zu arbeiten.",
     "cards": {
       "understandingWisdom": {
-        "title": "Verständnis & Weisheit",
-        "description": "Erkunden Sie Friedenslehren und Einsichten aus verschiedenen Glaubensrichtungen und Überzeugungen",
-        "button": "Mehr Erfahren"
+        "title": "Verstehen und Weisheit",
+        "description": "Lehren über den Frieden aus verschiedenen Religionen und Philosophien und die schwierigeren Fragen, die sie aufwerfen",
+        "button": "Entdecken"
       },
       "dialogue": {
         "title": "Dialog",
-        "description": "Nehmen Sie am Gespräch teil und verbinden Sie sich mit anderen, die Frieden suchen",
-        "button": "Mitmachen"
+        "description": "Unterschieden mit Neugier und Mut begegnen",
+        "button": "Dialog üben"
+      },
+      "resources": {
+        "title": "Ressourcen",
+        "description": "Praktische Leitfäden zu Dialog, Konflikt, Besinnung und Frieden",
+        "button": "Einen Leitfaden finden"
       },
       "action": {
         "title": "Handeln",
-        "description": "Finden Sie Wege, um durch Ihren Glauben oder Ihre Überzeugungen zum Frieden beizutragen",
-        "button": "Loslegen"
+        "description": "Frieden in die eigenen Beziehungen und die eigene Gemeinschaft bringen",
+        "button": "Anfangen"
       }
     },
     "purpose": {
-      "title": "Unser Gemeinsames Ziel",
-      "description": "Gemeinsam können wir Gräben überwinden und dauerhaften Frieden schaffen, durch Verständnis und Respekt für alle spirituellen Wege und Überzeugungen."
-    }
+      "title": "Einheit ohne Gleichförmigkeit",
+      "description": "Wir können tief an unseren Überzeugungen festhalten, ohne dass andere sie teilen müssen. Wir können über die größten Fragen des Lebens uneins sein und trotzdem die Würde des anderen schützen."
+    },
+    "tagline": "Viele Wege.\nEine gemeinsame Welt.",
+    "welcome": "Menschen jedes Glaubens und ohne Glauben sind hier willkommen."
   },
   "Navigation": {
-    "message": "Vereint Glaubensrichtungen und Überzeugungen für eine friedliche Welt",
-    "understandingWisdom": "Verständnis & Weisheit",
+    "message": "In Frieden leben mit unseren Unterschieden",
+    "understandingWisdom": "Verstehen und Weisheit",
     "dialogue": "Dialog",
-    "takeAction": "Handeln"
+    "future": "Zukunft",
+    "resources": "Ressourcen",
+    "takeAction": "Handeln",
+    "about": "Über",
+    "menu": "Menü",
+    "print": "Drucken oder als PDF speichern",
+    "language": "Sprache"
+  },
+  "UnderstandingWisdom": {
+    "title": "Verstehen und Weisheit",
+    "introduction": "Religiöse und philosophische Traditionen haben viel über den Frieden zu sagen. Sie sagen nicht alle dasselbe, und keine Tradition spricht mit nur einer Stimme. Hier finden Sie einige ihrer Lehren und einige der schwierigeren Fragen.",
+    "quotes": {
+      "items": [
+        {
+          "text": "Besser als tausend leere Worte ist ein einziges sinnvolles Wort, das dem, der es hört, Frieden bringt.",
+          "source": "Dhammapada 100"
+        },
+        {
+          "text": "Waffen sind unheilvolle Werkzeuge, nicht die Werkzeuge des Edlen. Er gebraucht sie nur, wenn ihm keine Wahl bleibt, und schätzt die Ruhe über alles.",
+          "source": "Tao Te King 31"
+        },
+        {
+          "text": "Frieden kann nicht mit Gewalt erhalten werden. Er kann nur durch Verständnis erreicht werden.",
+          "source": "Albert Einstein, Rede in New York (1930)"
+        },
+        {
+          "text": "Ethik ist nichts anderes als Ehrfurcht vor dem Leben.",
+          "source": "Albert Schweitzer, Kultur und Ethik"
+        },
+        {
+          "text": "Wer die Schönheit der Erde betrachtet, findet Kraftreserven, die ein Leben lang reichen.",
+          "source": "Rachel Carson, The Sense of Wonder"
+        },
+        {
+          "text": "Der Kosmos ist auch in uns. Wir bestehen aus Sternenstoff. Wir sind ein Weg, auf dem der Kosmos sich selbst erkennt.",
+          "source": "Carl Sagan, Unser Kosmos (1980)"
+        }
+      ],
+      "note": "Übersetzungen alter Texte unterscheiden sich. Schlagen Sie die Quelle nach, um die Worte in ihrem Zusammenhang zu lesen."
+    },
+    "unity": {
+      "title": "Einheit in Vielfalt",
+      "description": "In dem, was sie über Frieden und Mitgefühl sagen, begegnen sich die Traditionen manchmal. Sie unterscheiden sich aber auch, manchmal tiefgreifend: in der Frage nach Gott, dem Selbst, der Welt und dem guten Leben. Aus beidem können wir lernen.",
+      "commonGround": {
+        "title": "Wo sich viele begegnen",
+        "description": "Viele Traditionen achten die Würde des menschlichen Lebens, schätzen Mitgefühl und glauben, dass Menschen und Gemeinschaften sich ändern können. Wie sie das erklären und leben, ist verschieden."
+      },
+      "uniquePerspectives": {
+        "title": "Wo sie sich unterscheiden",
+        "description": "Die Unterschiede sind keine Fehler, die man glätten müsste. Sie können uns Fragen zeigen, die unsere eigene Tradition nicht gestellt hat."
+      }
+    },
+    "traditions": {
+      "title": "Stimmen aus verschiedenen Traditionen",
+      "note": "Dies sind kurze Einführungen, und viele Traditionen fehlen. Die Menschen innerhalb jeder Tradition verstehen sie auf unterschiedliche Weise. <report>Sagen Sie mir, wenn etwas falsch ist oder fehlt.</report>",
+      "regions": [
+        {
+          "title": "Traditionen aus Westasien",
+          "description": "Judentum, Christentum, Islam und der Baháʼí-Glaube ehren alle Abraham. Sie unterscheiden sich auch in wichtigen Punkten.",
+          "items": [
+            {
+              "title": "Judentum",
+              "insight": "Viele Juden sprechen heute von Tikkun Olam, der Heilung der Welt durch Gerechtigkeit, Mitgefühl und gute Taten.",
+              "quotes": [
+                {
+                  "text": "Suche Frieden und jage ihm nach.",
+                  "source": "Psalm 34,15"
+                },
+                {
+                  "text": "Gehöre zu den Schülern Aarons: Liebe den Frieden und jage dem Frieden nach, liebe die Menschen und bringe sie der Tora nahe.",
+                  "source": "Hillel, Mischna, Avot 1,12"
+                }
+              ]
+            },
+            {
+              "title": "Christentum",
+              "insight": "Betont die universelle Liebe, die Vergebung und die Wandlung des Herzens als Wege zu dauerhaftem Frieden.",
+              "quotes": [
+                {
+                  "text": "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen.",
+                  "source": "Matthäus 5,9"
+                },
+                {
+                  "text": "Liebt eure Feinde und betet für die, die euch verfolgen.",
+                  "source": "Matthäus 5,44"
+                }
+              ]
+            },
+            {
+              "title": "Islam",
+              "insight": "Bietet tiefe Lehren über inneren Frieden (Salam), soziale Gerechtigkeit und die Einheit der Menschheitsfamilie.",
+              "quotes": [
+                {
+                  "text": "Die Diener des Allerbarmers sind jene, die demütig auf der Erde gehen, und wenn die Unwissenden sie ansprechen, antworten sie mit Worten des Friedens.",
+                  "source": "Koran 25:63"
+                },
+                {
+                  "text": "Ihr Menschen, Wir haben euch aus einem männlichen und einem weiblichen Wesen erschaffen und euch zu Völkern und Stämmen gemacht, damit ihr einander kennenlernt.",
+                  "source": "Koran 49:13"
+                }
+              ]
+            },
+            {
+              "title": "Baháʼí-Glaube",
+              "insight": "Lehrt, dass die Menschheit eine Familie ist und dass Frieden sowohl Gerechtigkeit als auch ein Ende der Vorurteile braucht.",
+              "quotes": [
+                {
+                  "text": "Die Erde ist nur ein Land, und die Menschen sind seine Bürger.",
+                  "source": "Baháʼu'lláh, Ährenlese CXVII"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Traditionen aus Süd- und Ostasien",
+          "description": "Viele dieser Traditionen sind nebeneinander gewachsen und haben sich gegenseitig geprägt. Oft beantworten sie dieselben Fragen auf verschiedene Weise.",
+          "items": [
+            {
+              "title": "Hinduismus",
+              "insight": "Lehrt Ahimsa (Gewaltlosigkeit) und die Gegenwart des Göttlichen in allen Wesen.",
+              "quotes": [
+                {
+                  "text": "Gewaltlosigkeit ist das höchste Dharma.",
+                  "source": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)"
+                },
+                {
+                  "text": "Die ganze Welt ist eine Familie.",
+                  "source": "Maha-Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
+                }
+              ]
+            },
+            {
+              "title": "Buddhismus",
+              "insight": "Zeigt, wie das Verständnis der Verbundenheit aller Dinge und die Pflege des Mitgefühls zum Frieden führen.",
+              "quotes": [
+                {
+                  "text": "Hass endet niemals durch Hass. Er endet nur dort, wo kein Hass mehr ist. Das ist ein uraltes Gesetz.",
+                  "source": "Dhammapada 5"
+                },
+                {
+                  "text": "Sieg erzeugt Hass, denn der Besiegte lebt im Schmerz. Glücklich lebt der Friedvolle, der Sieg und Niederlage hinter sich gelassen hat.",
+                  "source": "Dhammapada 201"
+                }
+              ]
+            },
+            {
+              "title": "Jainismus",
+              "insight": "Stellt die Gewaltlosigkeit gegenüber allen Lebewesen in den Mittelpunkt des Lebens. Er lehrt auch, dass kein einzelner Standpunkt die ganze Wahrheit enthält.",
+              "quotes": [
+                {
+                  "text": "Lebewesen sind dazu da, einander zu helfen.",
+                  "source": "Tattvartha Sutra 5.21 (Parasparopagraho jivanam)"
+                }
+              ]
+            },
+            {
+              "title": "Sikhismus",
+              "insight": "Lehrt die Gleichheit aller Menschen, ehrliche Arbeit und den Dienst an anderen. Beim Langar, einer kostenlosen gemeinsamen Mahlzeit, sitzen und essen alle zusammen.",
+              "quotes": [
+                {
+                  "text": "Niemand ist mein Feind, und niemand ist ein Fremder. Ich komme mit allen aus.",
+                  "source": "Guru Granth Sahib, S. 1299 (Guru Arjan)"
+                }
+              ]
+            },
+            {
+              "title": "Taoismus",
+              "insight": "Zeigt, wie die Ausrichtung an natürlicher Harmonie und Balance einzelnen Menschen und Gemeinschaften Frieden bringt.",
+              "quotes": [
+                {
+                  "text": "Das höchste Gute ist wie das Wasser. Wasser nützt allen Dingen und streitet nicht mit ihnen.",
+                  "source": "Tao Te King 8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "indigenous": {
+        "title": "Indigene Traditionen",
+        "description": "Es gibt Tausende indigener Völker, jedes mit seinen eigenen Traditionen. Sie bilden kein einheitliches Weltbild, aber viele verbindet ein starkes Gefühl der Verantwortung für Land, Gemeinschaft und Vorfahren.",
+        "connection": {
+          "title": "Lebendige Beziehungen",
+          "insight": "In vielen dieser Traditionen sind Land, Tiere und Vorfahren Verwandte, für die man sorgt, und nicht Ressourcen, die man nutzt."
+        }
+      },
+      "modern": {
+        "title": "Moderne Perspektiven",
+        "description": "Heutige philosophische und wissenschaftliche Einsichten ergänzen die überlieferte Weisheit um neues Verständnis.",
+        "humanism": {
+          "title": "Säkularer Humanismus",
+          "insight": "Bekräftigt Menschenwürde, Vernunft und ethisches Handeln als Grundlagen des Friedens, ohne übernatürliche Überzeugungen vorauszusetzen."
+        },
+        "science": {
+          "title": "Wissenschaftliche Einsichten",
+          "insight": "Die Forschung deutet darauf hin, dass Kooperation und Empathie tief in der menschlichen Natur verwurzelt sind. Rivalität und Aggression sind es auch."
+        }
+      }
+    },
+    "principles": {
+      "title": "Gemeinsame ethische Bestrebungen",
+      "interconnectedness": {
+        "title": "Verbundenheit",
+        "description": "Viele Traditionen sehen den Menschen als Teil eines Netzes von Beziehungen: miteinander, mit der Natur und oft mit etwas Größerem."
+      },
+      "compassion": {
+        "title": "Mitgefühl",
+        "description": "Die Fähigkeit, Leid zu erkennen und mit Güte und Verständnis darauf zu antworten, ist wesentlich für menschliches Gedeihen und Frieden."
+      },
+      "justice": {
+        "title": "Gerechtigkeit",
+        "description": "Dauerhafter Friede verlangt, dass wir Ungleichheit angehen und Würde und Chancen für alle Menschen sichern."
+      },
+      "transformation": {
+        "title": "Wandlung",
+        "description": "Persönlicher und gemeinsamer Wandel ist möglich durch bewusstes Bemühen, Übungen der Weisheit und Hingabe an höhere Ideale."
+      }
+    },
+    "practices": {
+      "title": "Kontemplative Übungen",
+      "description": "In vielen Traditionen sind kontemplative Übungen entstanden, die Frieden, Weisheit und Verständnis fördern. Sie sind bis heute kraftvolle Mittel für persönlichen und gemeinsamen Wandel.",
+      "meditation": {
+        "title": "Meditation",
+        "description": "Den Geist zur Ruhe zu bringen und das Herz zu öffnen hilft uns, unsere gemeinsame Menschlichkeit zu sehen und inneren Frieden zu entwickeln."
+      },
+      "prayer": {
+        "title": "Gebet und Besinnung",
+        "description": "Ob in überlieferten Gebeten oder in persönlicher Besinnung: Die Verbindung mit einem tieferen Sinn nährt Weisheit und Mitgefühl."
+      },
+      "service": {
+        "title": "Selbstloser Dienst",
+        "description": "Anderen zu helfen und der Gemeinschaft zu dienen ist ein praktischer Ausdruck von Weisheit und ein Weg zum Frieden."
+      }
+    },
+    "action": {
+      "title": "Den Weg gemeinsam gehen",
+      "description": "Weisheit wird darin wirklich, wie wir miteinander umgehen.",
+      "dialogue": "Dialog üben",
+      "join": "Handeln"
+    },
+    "divides": {
+      "title": "Wenn der Glaube uns trennt",
+      "description": "Der Glaube hat Menschen Mitgefühl, Mut und die Kraft gegeben, sich dem Unrecht entgegenzustellen. Er war auch mit Macht, Angst, Ausgrenzung und Gewalt verbunden. Beides gehört zur Geschichte.",
+      "items": [
+        {
+          "title": "Zugehörigkeit",
+          "description": "Ein gemeinsamer Glaube kann uns ein Zuhause geben. Wann wird aus „wir“ ein „wir, und nicht die“?"
+        },
+        {
+          "title": "Angst vor Verlust",
+          "description": "Menschen fürchten vielleicht, dass ihre Kultur oder Tradition verschwindet. Diese Angst verdient es, gehört zu werden. Sie kann auch benutzt werden, um Menschen gegeneinander aufzubringen."
+        },
+        {
+          "title": "Macht",
+          "description": "Religiöse Autorität und politische Macht haben einander oft gestützt. Wer profitiert, wenn ein Konflikt heilig genannt wird?"
+        },
+        {
+          "title": "Überzeugung und Zwang",
+          "description": "Etwas von ganzem Herzen zu glauben ist das eine. Es einem anderen aufzuzwingen ist etwas anderes."
+        },
+        {
+          "title": "Mut von innen",
+          "description": "In vielen Traditionen haben sich Gläubige selbst gegen Gewalt gewandt, die im Namen ihres Glaubens verübt wurde. Oft zahlen sie dafür einen hohen Preis."
+        }
+      ]
+    }
+  },
+  "Dialogue": {
+    "title": "Dialog",
+    "introduction": "Dialog verlangt nicht, dass wir einer Meinung sind. Er verlangt, dass wir gut genug zuhören, um zu verstehen, und ehrlich sagen, worin wir uns unterscheiden.",
+    "principles": {
+      "title": "Grundsätze des Dialogs",
+      "core": {
+        "title": "Grundprinzipien",
+        "respect": "Die Überzeugungen und Erfahrungen jedes Menschen achten",
+        "listen": "Aufmerksam zuhören, ohne zu urteilen",
+        "openMind": "Geist und Herz offen halten",
+        "learn": "Lernen wollen, statt zu überzeugen"
+      },
+      "guidelines": {
+        "title": "Leitlinien für den Dialog",
+        "speak": "Aus eigener Erfahrung und eigenem Verständnis sprechen",
+        "ask": "Fragen aus echter Neugier stellen",
+        "share": "Weisheit teilen und Unterschiede achten",
+        "reflect": "Sich Zeit zum Nachdenken nehmen, bevor man antwortet"
+      },
+      "hard": {
+        "title": "Wenn es schwierig wird",
+        "items": [
+          "Jemanden zu verstehen heißt nicht, ihm zuzustimmen",
+          "Einen Menschen zu achten heißt nicht, jede Überzeugung oder Handlung hinzunehmen",
+          "Eine Religion oder Idee zu kritisieren ist legitim. Menschen zu entmenschlichen ist es nicht",
+          "Niemand muss über seinen Glauben, seine Erfahrungen oder seine Wunden sprechen",
+          "Jeder darf ein Gespräch verlassen, ohne den Grund zu nennen"
+        ]
+      }
+    },
+    "engage": {
+      "title": "Möglichkeiten mitzumachen",
+      "local": {
+        "title": "Dialogkreise vor Ort",
+        "description": "Gründen Sie eine interreligiöse Dialoggruppe an Ihrem Ort oder schließen Sie sich einer an.",
+        "starting": {
+          "title": "Eine Gruppe gründen",
+          "find": "Interessierte Menschen in der Umgebung finden",
+          "invite": "Menschen mit unterschiedlichem Hintergrund einladen",
+          "space": "Einen einladenden, sicheren Raum für Dialog schaffen"
+        },
+        "topics": {
+          "title": "Themen für den Dialog",
+          "shared": "Gemeinsame Werte und Überzeugungen erkunden",
+          "practices": "Spirituelle Übungen und Traditionen teilen",
+          "peace": "Über Wege zum Frieden in unserer Zeit sprechen"
+        }
+      },
+      "personal": {
+        "title": "Persönliche Begegnungen",
+        "description": "Entwickeln Sie im Gespräch zu zweit ein tieferes Verständnis.",
+        "letters": {
+          "title": "Briefwechsel",
+          "description": "Vielleicht möchten Sie einen Brief- oder E-Mail-Wechsel mit jemandem aus einer anderen Glaubenstradition beginnen. So lassen sich Sichtweisen in Ruhe und Tiefe austauschen."
+        },
+        "virtual": {
+          "title": "Virtuelle Treffen",
+          "description": "Organisieren Sie virtuelle Dialogtreffen oder nehmen Sie daran teil, um Menschen über geografische Grenzen hinweg zu begegnen."
+        }
+      },
+      "find": {
+        "title": "Eine interreligiöse Gruppe finden",
+        "description": "Diese Organisationen verbinden Menschen verschiedener Religionen und Überzeugungen (auf Englisch):",
+        "items": [
+          "<uri>United Religions Initiative</uri>: ein weltweites Netzwerk lokaler interreligiöser Gruppen",
+          "<rfp>Religions for Peace</rfp>: bringt religiöse Führungspersonen zusammen, um für den Frieden zu arbeiten",
+          "<pwr>Parliament of the World's Religions</pwr>: Begegnungen und Lernen über Traditionen hinweg"
+        ]
+      }
+    },
+    "resources": {
+      "questions": {
+        "title": "Fragen für den Dialog",
+        "description": "Nutzen Sie sie in einer kleinen Gruppe oder denken Sie allein darüber nach. Lassen Sie jede Frage aus, die Sie nicht beantworten möchten.",
+        "items": [
+          "Was bedeutet Frieden für Sie persönlich?",
+          "Was fürchten Sie zu verlieren, wenn sich Ihre Gemeinschaft verändert?",
+          "Was haben Ihre Tradition oder Ihre Erziehung Sie über Menschen außerhalb davon gelehrt?",
+          "Wann hat die Begegnung mit einem anderen Menschen verändert, was Sie geglaubt haben?",
+          "Welche unserer Unterschiede lassen sich vielleicht nie auflösen?",
+          "Was könnten wir trotzdem gemeinsam tun?"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Den Dialog beginnen",
+      "description": "Sie brauchen keinen besonderen Ort und keine Plattform. Ein ehrliches Gespräch ist ein guter Anfang.",
+      "button": "Den Dialog-Leitfaden öffnen"
+    }
+  },
+  "Future": {
+    "title": "Unsere Zukunft",
+    "introduction": "Die Zukunft der Menschheit liegt in unseren Händen. Durch Frieden und Weisheit können wir eine Welt schaffen, die unserer Kinder würdig ist, und das große Potenzial der Menschheit entfalten.",
+    "inheritance": {
+      "title": "Das Erbe unserer Kinder",
+      "description": "Jede Generation erbt die Welt von ihren Vorfahren und leiht sie von ihren Kindern. Unsere Entscheidungen heute prägen die Welt, in der sie morgen leben werden.",
+      "trust": {
+        "title": "Heiliges Vertrauen",
+        "description": "Wir sind Hüter der Erde und ihrer Zukunft. Uns ist anvertraut, das Leben für kommende Generationen zu bewahren und zu pflegen.",
+        "peace": "Eine Welt frei von der Last des Krieges",
+        "environment": "Ein gesunder, blühender Planet",
+        "wisdom": "Die gesammelte Weisheit der Menschheit"
+      },
+      "rights": {
+        "title": "Ihre Rechte",
+        "description": "Künftige Generationen haben grundlegende Rechte, die wir durch unser Handeln heute schützen müssen.",
+        "stability": "Das Recht auf Frieden und Stabilität",
+        "nature": "Das Recht, die Schönheit der Natur zu erleben",
+        "opportunities": "Das Recht, ihre Möglichkeiten zu entfalten"
+      }
+    },
+    "indigenous": {
+      "title": "Sieben Generationen",
+      "description": "Die Haudenosaunee, ein Bund von Nationen in Nordamerika, kennen den Grundsatz, bei Entscheidungen die Folgen für die siebte kommende Generation zu bedenken. Andere indigene Völker haben ihre eigenen Arten, über Verantwortung im Lauf der Zeit nachzudenken.",
+      "generations": {
+        "title": "Langfristiges Denken",
+        "description": "Wenn wir bei unseren heutigen Entscheidungen die ferne Zukunft bedenken, entwickeln wir eine Weisheit und Verantwortung, die über das Naheliegende hinausreicht."
+      },
+      "harmony": {
+        "title": "Sorge für das Land",
+        "description": "Viele indigene Gemeinschaften sorgen seit sehr langer Zeit für ihr Land, und viele kämpfen noch immer um das Recht dazu. Ihnen zuzuhören ist auch eine Frage der Gerechtigkeit."
+      }
+    },
+    "cosmic": {
+      "title": "Die Erde und darüber hinaus",
+      "earth": {
+        "title": "Verantwortung für den Planeten",
+        "description": "Unsere erste Verantwortung ist die Sorge für die Erde, unser einziges Zuhause und die Grundlage unserer Zukunft.",
+        "climate": "Den Klimawandel und ökologische Probleme angehen",
+        "biodiversity": "Die Artenvielfalt der Erde schützen und wiederherstellen",
+        "resources": "Ressourcen nachhaltig für künftige Generationen bewirtschaften"
+      },
+      "space": {
+        "title": "Kosmische Möglichkeiten",
+        "description": "Wenn wir zu den Sternen blicken, müssen wir daran denken: Ohne Frieden auf der Erde können wir unsere kosmischen Möglichkeiten nicht verwirklichen.",
+        "exploration": "Friedliche Erforschung des Weltraums und neuer Horizonte",
+        "challenges": "Vorbereitung auf unbekannte kosmische Herausforderungen",
+        "unity": "Fortschritt als vereinte Menschheit"
+      }
+    },
+    "building": {
+      "title": "Das Morgen gestalten",
+      "education": {
+        "title": "Bildung und Weisheit",
+        "description": "Künftige Generationen mit Wissen, Werten und Fähigkeiten für den Aufbau einer friedlichen Welt ausstatten.",
+        "knowledge": "Wissen zwischen Kulturen teilen",
+        "values": "Frieden und Verständnis lehren",
+        "skills": "Fähigkeiten zur Konfliktlösung aufbauen",
+        "wisdom": "Die Weisheit der Vorfahren weitergeben"
+      },
+      "peace": {
+        "title": "Nachhaltiger Frieden",
+        "description": "Dauerhafter Friede braucht starke Grundlagen, die wir heute legen.",
+        "dialogue": "Den Dialog lebendig halten",
+        "systems": "Strukturen aufbauen, die den Frieden stützen",
+        "cooperation": "Weltweite Zusammenarbeit fördern",
+        "justice": "Gerechtigkeit und Gleichheit sichern"
+      }
+    },
+    "action": {
+      "title": "Die Zukunft gestalten",
+      "description": "Was wir heute tun, wird zur Welt, die ein anderer erbt.",
+      "act": "Jetzt handeln"
+    },
+    "question": "Was würden wir hinterlassen, wenn wir uns selbst als Vorfahren sähen?"
+  },
+  "Resources": {
+    "title": "Ressourcen",
+    "introduction": "Praktische Leitfäden und Einsichten, die Sie dabei unterstützen, durch Verständnis und Dialog Frieden zu schaffen.",
+    "sections": {
+      "dialogueGuide": {
+        "title": "Leitfaden für den Friedensdialog",
+        "description": "Lernen Sie Grundsätze und Übungen für einen bedeutungsvollen Dialog zwischen Religionen und Überzeugungen kennen.",
+        "button": "Mit dem Lernen beginnen"
+      },
+      "conflictResolution": {
+        "title": "Konfliktlösung",
+        "description": "Werkzeuge und Techniken, um Konflikte zu lösen und Verständnis aufzubauen.",
+        "button": "Methoden erkunden"
+      },
+      "meditationReflection": {
+        "title": "Meditation und Besinnung",
+        "description": "Übungen für inneren Frieden und tieferes Verständnis.",
+        "button": "Mit der Übung beginnen"
+      },
+      "peaceStudies": {
+        "title": "Friedensforschung",
+        "description": "Lernen Sie aus historischen und heutigen Friedensinitiativen.",
+        "button": "Frieden studieren"
+      },
+      "peaceTeachings": {
+        "title": "Friedenslehren",
+        "description": "Erfahren Sie, wie verschiedene Traditionen den Frieden verstehen und lehren.",
+        "button": "Weisheit entdecken"
+      }
+    },
+    "guide": {
+      "title": "Leitfaden für den Friedensdialog",
+      "introduction": "Ein guter Dialog zwischen Religionen und Überzeugungen braucht Können, Geduld und Verständnis. Dieser Leitfaden bietet praktische Schritte und Einsichten für bedeutungsvolle Gespräche.",
+      "basics": {
+        "title": "Grundlagen des Dialogs",
+        "description": "Grundprinzipien für einen bedeutungsvollen Dialog",
+        "principles": {
+          "title": "Wichtige Prinzipien",
+          "listening": {
+            "title": "Aufmerksames Zuhören",
+            "description": "Hören Sie nicht nur auf die Worte, sondern versuchen Sie, Sichtweise und Gefühle des anderen zu verstehen."
+          },
+          "respect": {
+            "title": "Gegenseitige Achtung",
+            "description": "Achten Sie die Überzeugungen, Erfahrungen und die Würde jedes Menschen."
+          },
+          "openness": {
+            "title": "Offener Geist",
+            "description": "Bleiben Sie neugierig und bereit, von anderen Sichtweisen zu lernen."
+          },
+          "authenticity": {
+            "title": "Aufrichtigkeit",
+            "description": "Sprechen Sie ehrlich aus Ihrer eigenen Erfahrung und Ihrem eigenen Verständnis."
+          }
+        }
+      },
+      "skills": {
+        "title": "Wesentliche Fähigkeiten",
+        "description": "Praktische Fähigkeiten für einen guten Dialog",
+        "list": {
+          "askingQuestions": {
+            "title": "Fragen stellen",
+            "description": "Lernen Sie, Fragen zu stellen, die das Verständnis vertiefen und echtes Interesse zeigen.",
+            "examples": [
+              "Könnten Sie mir mehr darüber erzählen?",
+              "Was bedeutet das für Sie?",
+              "Wie hat das Ihre Sichtweise geprägt?"
+            ]
+          },
+          "reflecting": {
+            "title": "Gehörtes wiedergeben",
+            "description": "Üben Sie, das Gehörte zusammenzufassen und nachzufragen, ob Sie richtig verstanden haben.",
+            "examples": [
+              "Ich höre aus Ihren Worten, dass ...",
+              "Mal sehen, ob ich Sie richtig verstehe ...",
+              "Es klingt, als ob ..."
+            ]
+          },
+          "bridging": {
+            "title": "Gemeinsamkeiten finden",
+            "description": "Erkennen Sie gemeinsame Werte und Erfahrungen und achten Sie zugleich die Unterschiede.",
+            "examples": [
+              "Uns beiden scheint wichtig zu sein, dass ...",
+              "Ich kann nachempfinden, dass ...",
+              "Das hat eine Verbindung zu ..."
+            ]
+          }
+        }
+      },
+      "challenges": {
+        "title": "Häufige Schwierigkeiten",
+        "description": "Häufige Schwierigkeiten im Dialog verstehen und angehen",
+        "list": {
+          "disagreement": {
+            "title": "Mit Uneinigkeit umgehen",
+            "description": "Wege, Achtung und Verbindung zu bewahren, wenn Ansichten auseinandergehen."
+          },
+          "emotions": {
+            "title": "Mit Gefühlen umgehen",
+            "description": "Umgang mit starken Gefühlen, die im Dialog aufkommen."
+          },
+          "assumptions": {
+            "title": "Annahmen hinterfragen",
+            "description": "Unsere vorgefassten Meinungen erkennen und prüfen."
+          }
+        }
+      },
+      "practice": {
+        "title": "In die Praxis umsetzen",
+        "description": "Wege, die Fähigkeiten des Dialogs anzuwenden",
+        "suggestions": {
+          "start": {
+            "title": "Klein anfangen",
+            "description": "Beginnen Sie mit Gesprächen zu zweit in einer sicheren, angenehmen Umgebung."
+          },
+          "groups": {
+            "title": "Dialog in der Gruppe",
+            "description": "Leitlinien für die Moderation von Gruppengesprächen zwischen Menschen verschiedener Religionen."
+          },
+          "follow": {
+            "title": "Dranbleiben",
+            "description": "Beziehungen pflegen und den Dialog fortsetzen."
+          }
+        }
+      }
+    },
+    "conflictResolution": {
+      "title": "Konfliktlösung",
+      "introduction": "Lernen Sie praktische Ansätze kennen, um Konflikte durch Verständnis, Kommunikation und gemeinsame Problemlösung zu bewältigen.",
+      "understanding": {
+        "title": "Konflikte verstehen",
+        "description": "Bevor wir Konflikte lösen können, müssen wir ihr Wesen und ihre Dynamik verstehen.",
+        "elements": {
+          "title": "Wichtige Elemente",
+          "needs": {
+            "title": "Zugrunde liegende Bedürfnisse",
+            "description": "Konflikte entstehen oft aus unerfüllten Bedürfnissen nach Sicherheit, Anerkennung, Fairness oder Selbstbestimmung."
+          },
+          "perspectives": {
+            "title": "Unterschiedliche Sichtweisen",
+            "description": "Menschen erleben denselben Konflikt verschieden. Allen Seiten zuzuhören heißt nicht, dass alle Handlungen gleich richtig sind."
+          },
+          "emotions": {
+            "title": "Die Rolle der Gefühle",
+            "description": "Verstehen, wie Gefühle Konflikte beeinflussen und wie man konstruktiv mit ihnen umgeht."
+          },
+          "patterns": {
+            "title": "Konfliktmuster",
+            "description": "Häufige Muster erkennen, nach denen Konflikte eskalieren und sich wieder beruhigen."
+          }
+        }
+      },
+      "approaches": {
+        "title": "Lösungsansätze",
+        "description": "Verschiedene Methoden, um Konflikte anzugehen und zu lösen.",
+        "methods": {
+          "collaborative": {
+            "title": "Gemeinsame Problemlösung",
+            "description": "Gemeinsam Lösungen finden, die den wesentlichen Bedürfnissen aller gerecht werden.",
+            "steps": [
+              "Gemeinsame Ziele bestimmen",
+              "Mehrere Möglichkeiten entwickeln",
+              "Lösungen gemeinsam bewerten",
+              "Handlungspläne erstellen"
+            ]
+          },
+          "mediation": {
+            "title": "Mediation",
+            "description": "Eine neutrale dritte Person hilft, Dialog und Lösung zu ermöglichen.",
+            "steps": [
+              "Einen sicheren Raum für den Dialog schaffen",
+              "Den Beteiligten helfen, Bedürfnisse auszudrücken",
+              "Gemeinsamkeiten finden",
+              "Die Suche nach Lösungen unterstützen"
+            ]
+          },
+          "transformation": {
+            "title": "Konflikttransformation",
+            "description": "Über die Lösung hinausgehen und Beziehungen und Strukturen verändern.",
+            "steps": [
+              "Ursachen angehen",
+              "Verständnis aufbauen",
+              "Beziehungen stärken",
+              "Positive Veränderung schaffen"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "title": "Wesentliche Fähigkeiten",
+        "description": "Wichtige Fähigkeiten, um Konflikte wirksam zu lösen.",
+        "list": {
+          "communication": {
+            "title": "Klare Kommunikation",
+            "description": "Bedürfnisse und Anliegen klar und respektvoll ausdrücken.",
+            "tips": [
+              "Ich-Botschaften verwenden",
+              "Konkretes Verhalten ansprechen",
+              "Schuldzuweisungen und Urteile vermeiden",
+              "Nachfragen, ob man richtig verstanden wurde"
+            ]
+          },
+          "listening": {
+            "title": "Aktives Zuhören",
+            "description": "Aufmerksam zuhören, um Sichtweisen und Bedürfnisse anderer zu verstehen.",
+            "tips": [
+              "Volle Aufmerksamkeit schenken",
+              "Verständnis zeigen",
+              "Klärende Fragen stellen",
+              "Gefühle anerkennen"
+            ]
+          },
+          "negotiation": {
+            "title": "Sachbezogenes Verhandeln",
+            "description": "Auf Interessen statt auf Positionen achten, um Lösungen zu finden, bei denen alle gewinnen.",
+            "tips": [
+              "Menschen und Probleme trennen",
+              "Auf Interessen achten",
+              "Möglichkeiten entwickeln",
+              "Objektive Kriterien verwenden"
+            ]
+          }
+        }
+      },
+      "practice": {
+        "title": "In die Praxis umsetzen",
+        "description": "Leitlinien, um die Fähigkeiten zur Konfliktlösung im Alltag anzuwenden.",
+        "steps": {
+          "preparation": {
+            "title": "Vorbereitung",
+            "description": "Schritte vor Beginn der Konfliktlösung.",
+            "list": [
+              "Zur inneren Ruhe kommen",
+              "Die eigenen Ziele klären",
+              "Die Sichtweisen der anderen bedenken",
+              "Einen passenden Zeitpunkt wählen"
+            ]
+          },
+          "engagement": {
+            "title": "Im Gespräch",
+            "description": "Wie man sich während der Konfliktlösung konstruktiv einbringt.",
+            "list": [
+              "Mit gemeinsamen Zielen beginnen",
+              "Erst zuhören, dann sprechen",
+              "Auf Lösungen ausgerichtet bleiben",
+              "Bei Bedarf Pausen machen"
+            ]
+          },
+          "followUp": {
+            "title": "Nachbereitung",
+            "description": "Wichtige Schritte, nachdem Vereinbarungen getroffen wurden.",
+            "list": [
+              "Vereinbarungen festhalten",
+              "Regelmäßig nachfragen",
+              "Neue Probleme früh ansprechen",
+              "Fortschritte feiern"
+            ]
+          }
+        }
+      },
+      "safety": {
+        "title": "Wann diese Methoden nicht passen",
+        "text": "Diese Methoden eignen sich für Konflikte, in denen die Beteiligten einigermaßen gleichberechtigt sind und eine Lösung wollen. Sie sind nicht für Misshandlung, Drohungen oder Gewalt gedacht. Dort steht die Sicherheit an erster Stelle, und Mediation kann alles verschlimmern. Suchen Sie Hilfe bei Menschen, die dafür ausgebildet sind, zum Beispiel bei einer örtlichen Beratungsstelle."
+      }
+    },
+    "meditationReflection": {
+      "title": "Meditation und Besinnung",
+      "introduction": "Entdecken Sie Übungen, die durch Meditation, Kontemplation und Selbstbesinnung inneren Frieden und tieferes Verständnis fördern.",
+      "beginningPractice": {
+        "title": "Der Anfang Ihrer Übung",
+        "description": "Einfache Schritte für den Einstieg in Meditation und Besinnung.",
+        "basics": {
+          "title": "Grundelemente",
+          "posture": {
+            "title": "Haltung",
+            "description": "Finden Sie eine bequeme, stabile Haltung, in der Sie entspannt und wach zugleich sein können.",
+            "tips": [
+              "Mit geradem, aber nicht steifem Rücken sitzen",
+              "Die Hände bequem ablegen",
+              "Die Schultern entspannt lassen",
+              "Den Körper sanft wahrnehmen"
+            ]
+          },
+          "breath": {
+            "title": "Atemwahrnehmung",
+            "description": "Den Atem als Anker für Aufmerksamkeit und Bewusstheit nutzen.",
+            "tips": [
+              "Den natürlichen Atemrhythmus bemerken",
+              "Den Atem nicht steuern müssen",
+              "Bei Ablenkung sanft zurückkehren",
+              "Die Empfindungen des Atmens spüren"
+            ]
+          },
+          "mind": {
+            "title": "Umgang mit dem Geist",
+            "description": "Gedanken und geistige Aktivität verstehen und mit ihnen arbeiten.",
+            "tips": [
+              "Gedanken beobachten, ohne zu urteilen",
+              "Gedanken kommen und gehen lassen",
+              "Den Geist nicht mit Gewalt leeren wollen",
+              "Sanfte Annahme üben"
+            ]
+          }
+        }
+      },
+      "practices": {
+        "title": "Zentrale Übungen",
+        "description": "Verschiedene Zugänge zu Meditation und Besinnung.",
+        "types": {
+          "mindfulness": {
+            "title": "Achtsamkeitsmeditation",
+            "description": "Den gegenwärtigen Moment annehmend wahrnehmen.",
+            "steps": [
+              "Einen ruhigen Ort finden",
+              "Eine angenehme Zeitdauer festlegen",
+              "Körper und Atem wahrnehmen",
+              "Erfahrungen beobachten, wie sie auftauchen",
+              "Zurückkehren, wenn die Aufmerksamkeit abschweift"
+            ]
+          },
+          "lovingKindness": {
+            "title": "Übung der liebenden Güte",
+            "description": "Wohlwollen und Mitgefühl für sich selbst und andere entwickeln.",
+            "steps": [
+              "Mit Mitgefühl für sich selbst beginnen",
+              "Auf geliebte Menschen ausweiten",
+              "Neutrale Personen einbeziehen",
+              "Menschen, die Ihnen schwerfallen, nur einbeziehen, wenn Sie sich dazu bereit fühlen",
+              "Auf alle Wesen ausweiten"
+            ]
+          },
+          "contemplation": {
+            "title": "Kontemplative Besinnung",
+            "description": "Tiefes Nachdenken über wichtige Fragen und Themen.",
+            "themes": [
+              "Was bringt wahren Frieden?",
+              "Wie sind wir alle verbunden?",
+              "Was ist am wichtigsten?",
+              "Wie kann ich dienen?"
+            ]
+          }
+        }
+      },
+      "challenges": {
+        "title": "Häufige Schwierigkeiten",
+        "description": "Typische Schwierigkeiten bei der Meditation verstehen und mit ihnen umgehen.",
+        "list": {
+          "restlessness": {
+            "title": "Unruhe",
+            "description": "Umgang mit körperlicher und geistiger Unruhe.",
+            "suggestions": [
+              "Unruhe als natürlich annehmen",
+              "Gehmeditation versuchen",
+              "Die Haltung bei Bedarf anpassen",
+              "Kürzer üben"
+            ]
+          },
+          "sleepiness": {
+            "title": "Schläfrigkeit",
+            "description": "Umgang mit Müdigkeit und Trägheit.",
+            "suggestions": [
+              "Die Augen leicht öffnen",
+              "Sich aufrichten",
+              "Meditation im Stehen versuchen",
+              "Wache Tageszeiten wählen"
+            ]
+          },
+          "distractions": {
+            "title": "Ablenkungen",
+            "description": "Umgang mit äußeren und inneren Ablenkungen.",
+            "suggestions": [
+              "Einen ruhigen Ort schaffen",
+              "Klare Grenzen setzen",
+              "Sich sanft erinnern",
+              "Geduldig zum Atem zurückkehren"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "In den Alltag bringen",
+        "description": "Meditation und Besinnung in das tägliche Leben bringen.",
+        "aspects": {
+          "routine": {
+            "title": "Eine Routine schaffen",
+            "description": "Eine Übung aufbauen, die Bestand hat.",
+            "tips": [
+              "Mit kleinen Schritten beginnen",
+              "Feste Zeiten wählen",
+              "Einen eigenen Ort dafür einrichten",
+              "Allmählich steigern"
+            ]
+          },
+          "informal": {
+            "title": "Übung nebenbei",
+            "description": "Achtsamkeit in alltägliche Tätigkeiten bringen.",
+            "suggestions": [
+              "Achtsam gehen",
+              "Bewusst essen",
+              "Aufmerksam zuhören",
+              "Im Augenblick innehalten"
+            ]
+          },
+          "reflection": {
+            "title": "Tägliche Besinnung",
+            "description": "Regelmäßig über Erfahrungen und Gelerntes nachdenken.",
+            "practices": [
+              "Rückblick am Abend",
+              "Dankbarkeit üben",
+              "Absichten fassen",
+              "Gelerntes einbinden"
+            ]
+          }
+        }
+      },
+      "note": {
+        "title": "In Ihrem eigenen Tempo",
+        "text": "Alle diese Übungen sind freiwillig. Verändern Sie sie, machen Sie eine Pause oder hören Sie auf, wann immer Sie es brauchen. Meditation kann schmerzhafte Gefühle hervorrufen, besonders nach einem Trauma. Wenn das geschieht, hören Sie auf und überlegen Sie, mit einem Menschen Ihres Vertrauens oder einer Fachperson zu sprechen."
+      }
+    },
+    "peaceStudies": {
+      "title": "Friedensforschung",
+      "introduction": "Lernen Sie Grundbegriffe, historische Beispiele und heutige Ansätze kennen, um Frieden zu schaffen und zu erhalten.",
+      "foundations": {
+        "title": "Grundlagen des Friedens",
+        "description": "Die Grundbegriffe und Prinzipien des Friedens verstehen.",
+        "concepts": {
+          "positiveNegative": {
+            "title": "Positiver und negativer Frieden",
+            "description": "Frieden ist mehr als die Abwesenheit von Gewalt. Zum positiven Frieden gehören Gerechtigkeit, Harmonie und menschliches Gedeihen."
+          },
+          "structural": {
+            "title": "Struktureller Frieden",
+            "description": "Systeme und Institutionen schaffen, die friedliche Gesellschaften stützen und erhalten."
+          },
+          "cultural": {
+            "title": "Kultureller Frieden",
+            "description": "Werte, Überzeugungen und Praktiken aufbauen, die Gewaltlosigkeit und Harmonie fördern."
+          },
+          "sustainable": {
+            "title": "Nachhaltiger Frieden",
+            "description": "Dauerhaften Frieden entwickeln, indem man Ursachen angeht und widerstandsfähige Systeme aufbaut."
+          }
+        }
+      },
+      "historicalExamples": {
+        "title": "Historische Friedensinitiativen",
+        "description": "Aus erfolgreichen Friedensbemühungen der Geschichte lernen.",
+        "cases": {
+          "southAfrica": {
+            "title": "Versöhnung in Südafrika",
+            "description": "Die Rolle der Wahrheits- und Versöhnungskommission beim friedlichen Übergang.",
+            "lessons": [
+              "Wie wichtig es ist, vergangenes Unrecht anzuerkennen",
+              "Die Kraft von Vergebung und Versöhnung",
+              "Die Rolle eines Dialogs, der alle einbezieht",
+              "Das Gleichgewicht von Gerechtigkeit und Heilung"
+            ]
+          },
+          "northernIreland": {
+            "title": "Der Friedensprozess in Nordirland",
+            "description": "Das Karfreitagsabkommen und die Versöhnung zwischen den Gemeinschaften.",
+            "lessons": [
+              "Der Wert von Verhandlungen, die alle einbeziehen",
+              "Die Rolle internationaler Unterstützung",
+              "Die Bedeutung der Machtteilung",
+              "Verschiedene Beteiligte berücksichtigen"
+            ]
+          },
+          "costaMoscow": {
+            "title": "Costa Ricas Weg zum Frieden",
+            "description": "Abschaffung der Armee und Investitionen in soziale Entwicklung.",
+            "lessons": [
+              "Bildung vor Militär",
+              "Umweltschutz",
+              "Demokratische Institutionen",
+              "Soziale Investitionen"
+            ]
+          }
+        }
+      },
+      "contemporary": {
+        "title": "Heutige Ansätze",
+        "description": "Moderne Methoden und Strategien der Friedensförderung.",
+        "approaches": {
+          "communityBased": {
+            "title": "Friedensförderung in der Gemeinschaft",
+            "description": "Basisinitiativen und lokale Friedenskomitees.",
+            "methods": [
+              "Lokale Dialogforen",
+              "Gemeinsame Projekte vor Ort",
+              "Kulturelle Austauschprogramme",
+              "Gemeinsame Verwaltung von Ressourcen"
+            ]
+          },
+          "technology": {
+            "title": "Technologie für den Frieden",
+            "description": "Digitale Werkzeuge und Plattformen für Friedensinitiativen nutzen.",
+            "methods": [
+              "Plattformen für Online-Dialog",
+              "Frühwarnsysteme",
+              "Digitale Dokumentation",
+              "Virtuelle Friedensbildung"
+            ]
+          },
+          "environmental": {
+            "title": "Ökologische Friedensförderung",
+            "description": "Zusammenarbeit für die Umwelt mit Frieden verbinden.",
+            "methods": [
+              "Gemeinsame Verwaltung natürlicher Ressourcen",
+              "Zusammenarbeit im Umweltschutz",
+              "Gemeinsamer Klimaschutz",
+              "Grüne Friedensinitiativen"
+            ]
+          }
+        }
+      },
+      "research": {
+        "title": "Friedensforschung",
+        "description": "Aktuelle Richtungen und Ergebnisse der Friedensforschung.",
+        "areas": {
+          "conflict": {
+            "title": "Konfliktprävention",
+            "description": "Gewaltsame Konflikte verstehen und verhindern.",
+            "topics": [
+              "Frühwarnzeichen",
+              "Ursachenanalyse",
+              "Präventionsstrategien",
+              "Methoden der Risikobewertung"
+            ]
+          },
+          "reconciliation": {
+            "title": "Versöhnungsforschung",
+            "description": "Forschung zur Heilung gespaltener Gemeinschaften.",
+            "topics": [
+              "Heilung von Traumata",
+              "Dialog in der Gemeinschaft",
+              "Identität und Frieden",
+              "Aufbau von sozialem Vertrauen"
+            ]
+          },
+          "systems": {
+            "title": "Friedenssysteme",
+            "description": "Gesellschaften untersuchen, die über lange Zeit in Frieden leben.",
+            "topics": [
+              "Kulturelle Faktoren",
+              "Institutionelle Strukturen",
+              "Soziale Praktiken",
+              "Bildungsansätze"
+            ]
+          }
+        }
+      },
+      "application": {
+        "title": "Praktische Anwendungen",
+        "description": "Erkenntnisse der Friedensforschung in der Praxis anwenden.",
+        "contexts": {
+          "education": {
+            "title": "Friedensbildung",
+            "description": "Begriffe und Fähigkeiten des Friedens vermitteln.",
+            "methods": [
+              "Training in Konfliktlösung",
+              "Programme für kulturelles Verständnis",
+              "Bildung zur Gewaltlosigkeit",
+              "Förderung von Führungskräften für den Frieden"
+            ]
+          },
+          "policy": {
+            "title": "Politikgestaltung",
+            "description": "Politische Maßnahmen entwickeln, die den Frieden stützen.",
+            "methods": [
+              "Politikgestaltung, die alle einbezieht",
+              "Prüfung der Auswirkungen auf den Frieden",
+              "Konfliktsensible Planung",
+              "Friedensfördernde Gesetzgebung"
+            ]
+          },
+          "action": {
+            "title": "Friedensarbeit",
+            "description": "Friedensinitiativen umsetzen.",
+            "methods": [
+              "Organisation in der Gemeinschaft",
+              "Eintreten für den Frieden",
+              "Gewaltfreie Kampagnen",
+              "Freiwilligenprojekte für den Frieden"
+            ]
+          }
+        }
+      }
+    },
+    "peaceTeachings": {
+      "title": "Friedenslehren",
+      "introduction": "Entdecken Sie Gedanken über den Frieden, die viele Traditionen teilen, und wie verschiedene Traditionen sich ihm nähern.",
+      "universalThemes": {
+        "title": "Themen, die viele Traditionen teilen",
+        "description": "Gedanken über den Frieden, die in vielen Traditionen in unterschiedlicher Form vorkommen.",
+        "themes": {
+          "title": "Grundlegende Lehren",
+          "universalLove": {
+            "title": "Universelle Liebe und Mitgefühl",
+            "description": "Bedingungslose Liebe und Fürsorge für alle Wesen als Grundlage des Friedens.",
+            "insights": [
+              "Liebe, die über Grenzen hinausreicht",
+              "Mitgefühl für alle Lebewesen",
+              "Das Leid anderer verstehen",
+              "Tätige Sorge um das Wohl anderer",
+              "Liebevolle Präsenz im Konflikt"
+            ]
+          },
+          "forgiveness": {
+            "title": "Vergebung und Versöhnung",
+            "description": "Was Vergebung bedeuten kann und warum niemand sie verlangen darf.",
+            "insights": [
+              "Heilung durch Vergebung",
+              "Schritte zur Versöhnung",
+              "Verletzung in Verständnis verwandeln",
+              "Nach Konflikten Brücken bauen",
+              "Beziehungen wiederherstellen"
+            ]
+          },
+          "unity": {
+            "title": "Einheit in Vielfalt",
+            "description": "Harmonie finden und dabei unsere Unterschiede achten und feiern.",
+            "insights": [
+              "Stärke durch Vielfalt",
+              "Gemeinsamkeiten über Unterschiede hinweg",
+              "Einzigartige Sichtweisen würdigen",
+              "Gemeinschaften aufbauen, die alle einbeziehen",
+              "Einheit jenseits der Gleichförmigkeit"
+            ]
+          },
+          "peace": {
+            "title": "Innerer und äußerer Frieden",
+            "description": "Der Zusammenhang zwischen persönlichem und gesellschaftlichem Wandel.",
+            "insights": [
+              "Frieden beginnt im Inneren",
+              "Die Verbindung zwischen persönlichem und gemeinsamem Frieden",
+              "Innere Ruhe entwickeln",
+              "Friedliche Umgebungen schaffen",
+              "Vom Frieden des Einzelnen zum Weltfrieden"
+            ]
+          },
+          "service": {
+            "title": "Dienst an der Menschheit",
+            "description": "Sich tatkräftig für eine friedlichere Welt einsetzen.",
+            "insights": [
+              "Selbstloser Dienst als Friedensübung",
+              "Zum gemeinsamen Wohl beitragen",
+              "Andere in ihrem Wachstum unterstützen",
+              "Friedliche Gemeinschaften aufbauen",
+              "Für das Gemeinwohl arbeiten"
+            ]
+          }
+        }
+      },
+      "commonElements": {
+        "title": "Gemeinsame Elemente",
+        "description": "Wesentliche Aspekte des Friedens, die in vielen Traditionen vorkommen.",
+        "elements": {
+          "title": "Wichtige Elemente",
+          "innerPeace": {
+            "title": "Innerer Frieden",
+            "description": "Die Verbindung zwischen persönlichem und gemeinsamem Frieden.",
+            "insights": [
+              "Frieden beginnt im Inneren",
+              "Sich selbst wandeln, um die Welt zu wandeln",
+              "Den Geist zur Ruhe bringen",
+              "Leben, was man lehrt"
+            ]
+          },
+          "compassion": {
+            "title": "Universelles Mitgefühl",
+            "description": "Die Rolle des Mitgefühls beim Schaffen von Frieden.",
+            "insights": [
+              "Für alle Wesen sorgen",
+              "Das Leid anderer verstehen",
+              "Mit Güte handeln",
+              "Auch jene einbeziehen, die anders sind"
+            ]
+          },
+          "interconnection": {
+            "title": "Verbundenheit",
+            "description": "Unser gemeinsames Dasein und unsere gegenseitige Abhängigkeit verstehen.",
+            "insights": [
+              "Wir beeinflussen einander",
+              "Frieden braucht Einheit",
+              "Für das Ganze sorgen",
+              "Brücken des Verstehens bauen"
+            ]
+          }
+        }
+      },
+      "traditions": {
+        "title": "Weisheitstraditionen",
+        "description": "Friedenslehren aus großen spirituellen und philosophischen Traditionen.",
+        "paths": {
+          "title": "Überlieferte Lehren",
+          "buddhist": {
+            "title": "Buddhistische Lehren",
+            "description": "Die Wurzeln von Konflikt und Frieden verstehen.",
+            "core": "Gewaltlosigkeit und Mitgefühl für alle Wesen.",
+            "practices": [
+              "Meditation für den Frieden",
+              "Übung der liebenden Güte",
+              "Achtsame Rede",
+              "Ethisches Verhalten"
+            ]
+          },
+          "abrahamic": {
+            "title": "Abrahamitische Traditionen",
+            "description": "Jüdische, christliche und islamische Sichtweisen auf den Frieden.",
+            "core": "Frieden als göttliche Gabe und menschliche Verantwortung.",
+            "practices": [
+              "Gebet für den Frieden",
+              "Werke der Barmherzigkeit",
+              "Versöhnung",
+              "Soziale Gerechtigkeit"
+            ]
+          },
+          "indigenous": {
+            "title": "Indigene Weisheit",
+            "description": "Überlieferte Lehren über ein Leben in Harmonie.",
+            "core": "Gleichgewicht mit Natur und Gemeinschaft.",
+            "practices": [
+              "Ratskreise",
+              "Zeremonien",
+              "Geschichten teilen",
+              "Heilung der Gemeinschaft"
+            ]
+          },
+          "secular": {
+            "title": "Säkularer Humanismus",
+            "description": "Nichtreligiöse Zugänge zum Frieden.",
+            "core": "Menschenwürde und vernunftbegründete Ethik.",
+            "practices": [
+              "Kritisches Denken",
+              "Ethisches Urteilen",
+              "Wissenschaftliches Verständnis",
+              "Allgemeine Menschenrechte"
+            ]
+          }
+        }
+      },
+      "application": {
+        "title": "Anwendung heute",
+        "description": "Überlieferte Lehren auf heutige Herausforderungen anwenden.",
+        "areas": {
+          "title": "Bereiche der Praxis",
+          "personal": {
+            "title": "Persönliche Praxis",
+            "description": "Friedenslehren im eigenen Leben anwenden.",
+            "methods": [
+              "Tägliche Meditation oder Besinnung",
+              "Weisheitstexte studieren",
+              "Mitgefühl üben",
+              "Ethisch leben"
+            ]
+          },
+          "relationships": {
+            "title": "Beziehungen",
+            "description": "Friedliche Verbindungen zu anderen aufbauen.",
+            "methods": [
+              "Aufmerksames Zuhören",
+              "Gewaltfreie Kommunikation",
+              "Vergebung üben",
+              "Verständnis aufbauen"
+            ]
+          },
+          "community": {
+            "title": "Gemeinschaft",
+            "description": "Friedliche Gemeinschaften schaffen.",
+            "methods": [
+              "Üben in der Gruppe",
+              "Gemeinnützige Projekte",
+              "Interreligiöser Dialog",
+              "Friedensbildung"
+            ]
+          },
+          "global": {
+            "title": "Weltweite Wirkung",
+            "description": "Zum Weltfrieden beitragen.",
+            "methods": [
+              "Kulturübergreifender Austausch",
+              "Eintreten für den Frieden",
+              "Sorge für die Umwelt",
+              "Arbeit für soziale Gerechtigkeit"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "Einbindung und Übung",
+        "description": "Wege, Friedenslehren in den Alltag zu bringen.",
+        "methods": {
+          "title": "Methoden der Übung",
+          "study": {
+            "title": "Studium und Besinnung",
+            "description": "Das Verständnis durch Lernen vertiefen.",
+            "practices": [
+              "Regelmäßig Weisheitstexte lesen",
+              "Tagebuch der Besinnung führen",
+              "Gesprächsgruppen",
+              "Von Lehrenden lernen"
+            ]
+          },
+          "practice": {
+            "title": "Tägliche Übung",
+            "description": "Regelmäßige Tätigkeiten, die den Frieden fördern.",
+            "practices": [
+              "Meditation am Morgen",
+              "Achtsame Tätigkeiten",
+              "Rückblick am Abend",
+              "Wöchentlicher Dienst"
+            ]
+          },
+          "community": {
+            "title": "Unterstützung in der Gemeinschaft",
+            "description": "Mit anderen lernen und üben.",
+            "practices": [
+              "Meditation in der Gruppe",
+              "Studienkreise",
+              "Gemeinnützige Projekte",
+              "Friedenstreffen"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Footer": {
+    "source": "Quellcode",
+    "sister": "Schwesterseite: peace",
+    "free": "Frei zum Kopieren, Teilen und Verändern"
+  },
+  "TakeAction": {
+    "title": "Handeln",
+    "introduction": "Frieden wächst auch in Gebet und Besinnung, in Freundschaften und im Leben einer Gemeinschaft. Wählen Sie, was zu Ihnen passt.",
+    "safety": "Ihre Sicherheit geht vor. An manchen Orten kann es gefährlich sein, sich über Glaubensgrenzen hinweg zu treffen oder offen zu sprechen. Wählen Sie nur, was für Sie sicher ist.",
+    "sections": [
+      {
+        "title": "Für sich allein",
+        "items": [
+          "Nehmen Sie sich Zeit für Gebet, Meditation oder stille Besinnung",
+          "Lesen Sie einen Text aus einer Tradition, die nicht Ihre eigene ist",
+          "Bemerken Sie Ihre eigenen Vorurteile und hinterfragen Sie sie ohne Scham"
+        ]
+      },
+      {
+        "title": "Mit den Menschen um Sie herum",
+        "items": [
+          "Hören Sie jemandem zu, ohne schon Ihre Antwort zu planen",
+          "Heilen Sie eine Beziehung, wenn es sicher ist und beide es wollen",
+          "Erheben Sie Ihre Stimme, wenn jemand wegen seines Glaubens oder Nichtglaubens verspottet oder bedroht wird"
+        ]
+      },
+      {
+        "title": "In Ihrer Gemeinschaft",
+        "items": [
+          "Laden Sie Menschen mit anderem Glauben oder anderer Weltanschauung zu einem Essen oder einem Fest ein",
+          "Stellen Sie Sprache infrage, die andere weniger menschlich erscheinen lässt, auch wenn sie von der eigenen Seite kommt",
+          "Geben Sie denen Raum, die zweifeln, gehen oder anders glauben"
+        ]
+      },
+      {
+        "title": "Zwischen Gemeinschaften",
+        "items": [
+          "Arbeiten Sie Seite an Seite an etwas Praktischem, etwa an Lebensmittelhilfe, Wohnraum oder der Umwelt vor Ort",
+          "Stehen Sie einer Gemeinschaft bei, deren Gotteshaus angegriffen oder bedroht wurde",
+          "Gründen Sie einen Dialogkreis mit Menschen unterschiedlicher Herkunft"
+        ]
+      }
+    ],
+    "world": {
+      "title": "In der weiten Welt",
+      "text": "Wenn Sie Menschen in bewaffneten Konflikten helfen möchten, finden Sie Anregungen auf <peace>der Seite „Aktiv werden“ unserer Schwesterseite peace</peace>."
+    },
+    "dialogue": "Dialog üben"
+  },
+  "About": {
+    "title": "Über diese Seite",
+    "intro": "Ich heiße Björn Kenneth Holmström und habe diese Seite erstellt. Sie ist eine Schwesterseite von <peace>peace</peace>, wo es darum geht, wie Kriege enden können. Diese Seite fragt, wie wir zusammenleben können, wenn wir das Leben unterschiedlich verstehen.",
+    "description": "Wer diese Seite gemacht hat, wie sie entstanden ist und wie Sie Kontakt aufnehmen können.",
+    "ai": {
+      "title": "Mit KI erstellt",
+      "p1": "Ein großer Teil des Textes wurde mithilfe von KI geschrieben, und auch die Übersetzungen entstanden mit KI. Sie können Fehler enthalten, und manches klingt in Ihrer Sprache vielleicht anders, als ich es gemeint habe.",
+      "p2": "Wenn etwas falsch, verletzend oder schlecht übersetzt ist, sagen Sie es mir bitte."
+    },
+    "limits": {
+      "title": "Was diese Seite ist und was nicht",
+      "p1": "Dies ist ein Ort zum Nachdenken. Er spricht für keine Religion oder Tradition und ist keine wissenschaftliche Quelle.",
+      "p2": "Wenn Sie zu einer hier beschriebenen Tradition gehören und sie nicht wiedererkennen, ist Ihre Korrektur sehr willkommen."
+    },
+    "license": {
+      "title": "Frei nutzbar",
+      "p1": "Die Texte, die Übersetzungen und das Symbol auf dieser Seite gehören allen. Sie dürfen sie kopieren, übersetzen, verändern und teilen, ohne zu fragen und ohne die Quelle zu nennen.",
+      "p2": "Für Zitate aus Büchern und Reden anderer Menschen gelten weiterhin deren eigene Rechte. <license>Die Lizenz lesen (auf Englisch)</license>"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "text": "Sie erreichen mich über die Projektseite auf GitHub:",
+      "link": "Schreiben Sie mir auf GitHub"
+    }
   }
 }
-

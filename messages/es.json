@@ -1,2 +1,1374 @@
 {
+  "Index": {
+    "subtitle": "No necesitamos creer lo mismo para cuidarnos unos a otros. Más allá de las religiones, las filosofías y las formas de vida, podemos aprender a vivir con nuestras diferencias y trabajar juntos por la paz.",
+    "cards": {
+      "understandingWisdom": {
+        "title": "Comprensión y sabiduría",
+        "description": "Enseñanzas sobre la paz de distintas religiones y filosofías, y las preguntas más difíciles que plantean",
+        "button": "Explorar"
+      },
+      "dialogue": {
+        "title": "Diálogo",
+        "description": "Acercarse a las diferencias con curiosidad y valentía",
+        "button": "Practicar el diálogo"
+      },
+      "resources": {
+        "title": "Recursos",
+        "description": "Guías prácticas sobre el diálogo, los conflictos, la reflexión y la paz",
+        "button": "Encontrar una guía"
+      },
+      "action": {
+        "title": "Actuar",
+        "description": "Llevar la paz a sus relaciones y a su comunidad",
+        "button": "Empezar"
+      }
+    },
+    "purpose": {
+      "title": "Unidad sin uniformidad",
+      "description": "Podemos vivir nuestras creencias con profundidad sin necesitar que los demás las compartan. Podemos discrepar sobre las grandes preguntas de la vida y, aun así, proteger la dignidad de cada persona."
+    },
+    "tagline": "Muchos caminos.\nUn mundo compartido.",
+    "welcome": "Aquí son bienvenidas las personas de todas las religiones y de ninguna."
+  },
+  "Navigation": {
+    "message": "Vivir en paz con nuestras diferencias",
+    "understandingWisdom": "Comprensión y sabiduría",
+    "dialogue": "Diálogo",
+    "future": "Futuro",
+    "resources": "Recursos",
+    "takeAction": "Actuar",
+    "about": "Acerca de",
+    "menu": "Menú",
+    "print": "Imprimir o guardar como PDF",
+    "language": "Idioma"
+  },
+  "UnderstandingWisdom": {
+    "title": "Comprensión y sabiduría",
+    "introduction": "Las tradiciones religiosas y filosóficas tienen mucho que decir sobre la paz. No todas dicen lo mismo, y ninguna habla con una sola voz. Estas son algunas de sus enseñanzas y algunas de las preguntas más difíciles.",
+    "quotes": {
+      "items": [
+        {
+          "text": "Más vale una sola palabra llena de sentido, que da paz a quien la oye, que mil palabras vacías.",
+          "source": "Dhammapada 100"
+        },
+        {
+          "text": "Las armas son instrumentos de mal augurio, no los instrumentos del noble. Este las usa solo cuando no tiene elección, y valora la calma por encima de todo.",
+          "source": "Tao Te Ching 31"
+        },
+        {
+          "text": "La paz no puede mantenerse por la fuerza. Solo puede alcanzarse mediante la comprensión.",
+          "source": "Albert Einstein, discurso en Nueva York (1930)"
+        },
+        {
+          "text": "La ética no es otra cosa que reverencia por la vida.",
+          "source": "Albert Schweitzer, Civilización y ética"
+        },
+        {
+          "text": "Quienes contemplan la belleza de la tierra encuentran reservas de fuerza que durarán toda la vida.",
+          "source": "Rachel Carson, The Sense of Wonder"
+        },
+        {
+          "text": "El cosmos también está dentro de nosotros. Estamos hechos de materia de estrellas. Somos una forma en que el cosmos se conoce a sí mismo.",
+          "source": "Carl Sagan, Cosmos (1980)"
+        }
+      ],
+      "note": "Las traducciones de los textos antiguos varían. Consulte la fuente para leer las palabras en su contexto."
+    },
+    "unity": {
+      "title": "Unidad en la diversidad",
+      "description": "A veces las tradiciones coinciden en lo que dicen sobre la paz y la compasión. También difieren, a veces profundamente, sobre Dios, el yo, el mundo y qué es una buena vida. Podemos aprender de ambas cosas.",
+      "commonGround": {
+        "title": "Donde muchas se encuentran",
+        "description": "Muchas tradiciones honran la dignidad de la vida humana, valoran la compasión y creen que las personas y las comunidades pueden cambiar. La forma de explicarlo y vivirlo varía."
+      },
+      "uniquePerspectives": {
+        "title": "Donde difieren",
+        "description": "Las diferencias no son errores que haya que borrar. Pueden mostrarnos preguntas que nuestra propia tradición no se ha hecho."
+      }
+    },
+    "traditions": {
+      "title": "Voces de distintas tradiciones",
+      "note": "Estas son introducciones breves, y faltan muchas tradiciones. Dentro de cada tradición, las personas la entienden de maneras distintas. <report>Dígame si algo es incorrecto o falta.</report>",
+      "regions": [
+        {
+          "title": "Tradiciones de Asia occidental",
+          "description": "El judaísmo, el cristianismo, el islam y la fe bahaí honran a Abraham. También difieren en aspectos importantes.",
+          "items": [
+            {
+              "title": "Judaísmo",
+              "insight": "Muchos judíos hablan hoy de tikún olam, reparar el mundo mediante la justicia, la compasión y las buenas acciones.",
+              "quotes": [
+                {
+                  "text": "Busca la paz y síguela.",
+                  "source": "Salmo 34:14 (34:15 en las biblias hebreas)"
+                },
+                {
+                  "text": "Sé de los discípulos de Aarón, que ama la paz y busca la paz, que ama a las personas y las acerca a la Torá.",
+                  "source": "Hilel, Mishná, Avot 1:12"
+                }
+              ]
+            },
+            {
+              "title": "Cristianismo",
+              "insight": "Destaca el amor universal, el perdón y la transformación del corazón como caminos hacia una paz duradera.",
+              "quotes": [
+                {
+                  "text": "Bienaventurados los pacificadores, porque serán llamados hijos de Dios.",
+                  "source": "Mateo 5:9"
+                },
+                {
+                  "text": "Amen a sus enemigos y oren por quienes los persiguen.",
+                  "source": "Mateo 5:44"
+                }
+              ]
+            },
+            {
+              "title": "Islam",
+              "insight": "Ofrece profundas enseñanzas sobre la paz interior (salam), la justicia social y la unidad de la familia humana.",
+              "quotes": [
+                {
+                  "text": "Los siervos del Compasivo son quienes andan con humildad por la tierra y, cuando los ignorantes se dirigen a ellos, responden con palabras de paz.",
+                  "source": "Corán 25:63"
+                },
+                {
+                  "text": "Humanos, los hemos creado de un hombre y una mujer, y los hemos hecho pueblos y tribus para que se conozcan unos a otros.",
+                  "source": "Corán 49:13"
+                }
+              ]
+            },
+            {
+              "title": "Fe bahaí",
+              "insight": "Enseña que la humanidad es una sola familia, y que la paz necesita tanto justicia como el fin de los prejuicios.",
+              "quotes": [
+                {
+                  "text": "La Tierra es un solo país, y la humanidad, sus ciudadanos.",
+                  "source": "Bahá'u'lláh, Pasajes CXVII"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tradiciones del sur y el este de Asia",
+          "description": "Muchas de estas tradiciones crecieron unas junto a otras y se influyeron mutuamente. A menudo responden a las mismas preguntas de maneras distintas.",
+          "items": [
+            {
+              "title": "Hinduismo",
+              "insight": "Enseña la ahimsa (no violencia) y el reconocimiento de la presencia divina en todos los seres.",
+              "quotes": [
+                {
+                  "text": "La no violencia es el dharma supremo.",
+                  "source": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)"
+                },
+                {
+                  "text": "El mundo entero es una sola familia.",
+                  "source": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
+                }
+              ]
+            },
+            {
+              "title": "Budismo",
+              "insight": "Muestra cómo comprender que todo está interconectado y cultivar la compasión conduce a la paz.",
+              "quotes": [
+                {
+                  "text": "El odio nunca termina con odio. Solo termina con la ausencia de odio. Esta es una ley antigua.",
+                  "source": "Dhammapada 5"
+                },
+                {
+                  "text": "La victoria engendra odio, porque el vencido vive con dolor. El pacífico vive feliz, tras haber renunciado tanto a la victoria como a la derrota.",
+                  "source": "Dhammapada 201"
+                }
+              ]
+            },
+            {
+              "title": "Jainismo",
+              "insight": "Pone la no violencia hacia todos los seres vivos en el centro de la vida. También enseña que ningún punto de vista contiene por sí solo toda la verdad.",
+              "quotes": [
+                {
+                  "text": "Los seres vivos existen para ayudarse unos a otros.",
+                  "source": "Tattvartha Sutra 5.21 (Parasparopagraho jivanam)"
+                }
+              ]
+            },
+            {
+              "title": "Sijismo",
+              "insight": "Enseña la igualdad de todas las personas, el trabajo honrado y el servicio a los demás. En el langar, una comida gratuita y compartida, todos se sientan y comen juntos.",
+              "quotes": [
+                {
+                  "text": "Nadie es mi enemigo, y nadie es un extraño. Me llevo bien con todos.",
+                  "source": "Guru Granth Sahib, p. 1299 (Guru Arjan)"
+                }
+              ]
+            },
+            {
+              "title": "Taoísmo",
+              "insight": "Muestra cómo la sintonía con la armonía y el equilibrio naturales trae paz a las personas y a las comunidades.",
+              "quotes": [
+                {
+                  "text": "El bien supremo es como el agua. El agua beneficia a todas las cosas y no compite con ninguna.",
+                  "source": "Tao Te Ching 8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "indigenous": {
+        "title": "Tradiciones indígenas",
+        "description": "Hay miles de pueblos indígenas, cada uno con sus propias tradiciones. No forman una sola visión del mundo, pero muchos comparten un fuerte sentido de responsabilidad hacia la tierra, la comunidad y los antepasados.",
+        "connection": {
+          "title": "Relaciones vivas",
+          "insight": "En muchas de estas tradiciones, la tierra, los animales y los antepasados son parientes a los que cuidar, y no recursos que usar."
+        }
+      },
+      "modern": {
+        "title": "Perspectivas modernas",
+        "description": "Las ideas filosóficas y científicas actuales complementan la sabiduría tradicional con una comprensión nueva.",
+        "humanism": {
+          "title": "Humanismo secular",
+          "insight": "Afirma la dignidad humana, la razón y la conducta ética como bases de la paz, sin exigir creencias sobrenaturales."
+        },
+        "science": {
+          "title": "Aportes de la ciencia",
+          "insight": "La investigación indica que la cooperación y la empatía tienen raíces profundas en la naturaleza humana. La rivalidad y la agresión también."
+        }
+      }
+    },
+    "principles": {
+      "title": "Aspiraciones éticas compartidas",
+      "interconnectedness": {
+        "title": "Interconexión",
+        "description": "Muchas tradiciones ven al ser humano como parte de una red de relaciones: con los demás, con la naturaleza y, a menudo, con algo más grande."
+      },
+      "compassion": {
+        "title": "Compasión",
+        "description": "La capacidad de reconocer el sufrimiento y responder a él con bondad y comprensión es esencial para el florecimiento humano y la paz."
+      },
+      "justice": {
+        "title": "Justicia",
+        "description": "Una paz duradera exige abordar las desigualdades y asegurar dignidad y oportunidades para todas las personas."
+      },
+      "transformation": {
+        "title": "Transformación",
+        "description": "El cambio personal y colectivo es posible mediante el esfuerzo consciente, las prácticas de sabiduría y la entrega a ideales elevados."
+      }
+    },
+    "practices": {
+      "title": "Prácticas contemplativas",
+      "description": "En muchas tradiciones se han desarrollado prácticas contemplativas para cultivar la paz, la sabiduría y la comprensión. Siguen siendo herramientas poderosas para la transformación personal y colectiva.",
+      "meditation": {
+        "title": "Meditación",
+        "description": "Aquietar la mente y abrir el corazón nos permite ver nuestra humanidad común y cultivar la paz interior."
+      },
+      "prayer": {
+        "title": "Oración y reflexión",
+        "description": "Ya sea con oraciones tradicionales o con la reflexión personal, conectar con un sentido más profundo alimenta la sabiduría y la compasión."
+      },
+      "service": {
+        "title": "Servicio desinteresado",
+        "description": "Ayudar a los demás y servir a la comunidad es una expresión práctica de la sabiduría y un camino hacia la paz."
+      }
+    },
+    "action": {
+      "title": "Recorrer el camino juntos",
+      "description": "La sabiduría se hace real en la forma en que nos tratamos unos a otros.",
+      "dialogue": "Practicar el diálogo",
+      "join": "Actuar"
+    },
+    "divides": {
+      "title": "Cuando la fe nos divide",
+      "description": "La fe ha dado a las personas compasión, valentía y fuerza para enfrentarse a la injusticia. También ha estado ligada al poder, el miedo, la exclusión y la violencia. Ambas cosas forman parte de la historia.",
+      "items": [
+        {
+          "title": "Pertenencia",
+          "description": "Una fe compartida puede darnos un hogar. ¿Cuándo pasa «nosotros» a ser «nosotros, y no ellos»?"
+        },
+        {
+          "title": "Miedo a perder",
+          "description": "Las personas pueden temer que su cultura o su tradición desaparezca. Ese miedo merece ser escuchado. También puede usarse para enfrentar a unos con otros."
+        },
+        {
+          "title": "Poder",
+          "description": "La autoridad religiosa y el poder político se han apoyado a menudo entre sí. ¿Quién gana cuando a un conflicto se le llama sagrado?"
+        },
+        {
+          "title": "Convicción y coacción",
+          "description": "Creer algo de todo corazón es una cosa. Imponérselo a otra persona es otra."
+        },
+        {
+          "title": "Valentía desde dentro",
+          "description": "En muchas tradiciones, los propios creyentes se han opuesto a la violencia cometida en nombre de su fe. A menudo pagan por ello un precio alto."
+        }
+      ]
+    }
+  },
+  "Dialogue": {
+    "title": "Diálogo",
+    "introduction": "El diálogo no nos pide estar de acuerdo. Nos pide escuchar lo bastante bien para comprender, y ser sinceros sobre aquello en lo que diferimos.",
+    "principles": {
+      "title": "Principios del diálogo",
+      "core": {
+        "title": "Principios básicos",
+        "respect": "Honrar las creencias y experiencias de cada persona",
+        "listen": "Escuchar con profundidad y sin juzgar",
+        "openMind": "Mantener abiertos la mente y el corazón",
+        "learn": "Buscar aprender más que convencer"
+      },
+      "guidelines": {
+        "title": "Pautas para el diálogo",
+        "speak": "Hablar desde la experiencia y la comprensión propias",
+        "ask": "Preguntar con curiosidad sincera",
+        "share": "Compartir sabiduría respetando las diferencias",
+        "reflect": "Tomarse tiempo para reflexionar antes de responder"
+      },
+      "hard": {
+        "title": "Cuando se vuelve difícil",
+        "items": [
+          "Comprender a alguien no es lo mismo que estar de acuerdo",
+          "Respetar a una persona no significa aceptar toda creencia o acción",
+          "Criticar una religión o una idea es legítimo. Deshumanizar a las personas no lo es",
+          "Nadie tiene que hablar de sus creencias, sus experiencias o sus heridas",
+          "Cualquiera puede dejar una conversación sin explicar por qué"
+        ]
+      }
+    },
+    "engage": {
+      "title": "Formas de participar",
+      "local": {
+        "title": "Círculos de diálogo locales",
+        "description": "Cree un grupo de diálogo interreligioso en su comunidad o únase a uno.",
+        "starting": {
+          "title": "Crear un grupo",
+          "find": "Encontrar personas interesadas en su zona",
+          "invite": "Invitar a personas de orígenes distintos",
+          "space": "Crear un espacio acogedor y seguro para el diálogo"
+        },
+        "topics": {
+          "title": "Temas para el diálogo",
+          "shared": "Explorar valores y creencias comunes",
+          "practices": "Compartir prácticas espirituales y tradiciones",
+          "peace": "Hablar de caminos hacia la paz en nuestro tiempo"
+        }
+      },
+      "personal": {
+        "title": "Vínculos personales",
+        "description": "Construya una comprensión más profunda mediante el diálogo de persona a persona.",
+        "letters": {
+          "title": "Intercambio de cartas",
+          "description": "Puede iniciar un intercambio de cartas o correos con alguien de otra tradición religiosa. Así es posible compartir puntos de vista con calma y profundidad."
+        },
+        "virtual": {
+          "title": "Encuentros virtuales",
+          "description": "Organice sesiones de diálogo virtuales o participe en ellas para conocer a otras personas más allá de las fronteras."
+        }
+      },
+      "find": {
+        "title": "Encontrar un grupo interreligioso",
+        "description": "Estas organizaciones conectan a personas de distintas religiones y creencias (en inglés):",
+        "items": [
+          "<uri>United Religions Initiative</uri>: una red mundial de grupos interreligiosos locales",
+          "<rfp>Religions for Peace</rfp>: reúne a líderes religiosos para trabajar por la paz",
+          "<pwr>Parliament of the World's Religions</pwr>: encuentros y aprendizaje entre tradiciones"
+        ]
+      }
+    },
+    "resources": {
+      "questions": {
+        "title": "Preguntas para el diálogo",
+        "description": "Úselas en un grupo pequeño o piense en ellas a solas. Sáltese cualquier pregunta que no quiera responder.",
+        "items": [
+          "¿Qué significa la paz para usted personalmente?",
+          "¿Qué teme perder si su comunidad cambia?",
+          "¿Qué le ha enseñado su tradición, o su crianza, sobre las personas ajenas a ella?",
+          "¿Cuándo ha cambiado lo que creía el encuentro con otra persona?",
+          "¿Cuáles de nuestras diferencias quizá no se resuelvan nunca?",
+          "¿Qué podríamos hacer juntos de todos modos?"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Empezar el diálogo",
+      "description": "No necesita un lugar especial ni una plataforma. Una conversación sincera es un buen comienzo.",
+      "button": "Abrir la guía de diálogo"
+    }
+  },
+  "Future": {
+    "title": "Nuestro futuro",
+    "introduction": "El futuro de la humanidad está en nuestras manos. Con paz y sabiduría podemos crear un mundo digno de nuestros hijos y desplegar el enorme potencial de la humanidad.",
+    "inheritance": {
+      "title": "La herencia de nuestros hijos",
+      "description": "Cada generación hereda el mundo de sus antepasados y lo toma prestado de sus hijos. Lo que elegimos hoy da forma al mundo en que vivirán mañana.",
+      "trust": {
+        "title": "Una confianza sagrada",
+        "description": "Somos guardianes de la Tierra y de su futuro, encargados de preservar y cuidar la vida para las generaciones venideras.",
+        "peace": "Un mundo libre de la carga de la guerra",
+        "environment": "Un planeta sano y floreciente",
+        "wisdom": "La sabiduría acumulada de la humanidad"
+      },
+      "rights": {
+        "title": "Sus derechos",
+        "description": "Las generaciones futuras tienen derechos fundamentales que debemos proteger con nuestras acciones de hoy.",
+        "stability": "El derecho a la paz y la estabilidad",
+        "nature": "El derecho a disfrutar de la belleza de la naturaleza",
+        "opportunities": "El derecho a desarrollar su potencial"
+      }
+    },
+    "indigenous": {
+      "title": "Siete generaciones",
+      "description": "Los haudenosaunee, una confederación de naciones de Norteamérica, tienen el principio de sopesar cómo afectarán las decisiones a la séptima generación venidera. Otros pueblos indígenas tienen sus propias formas de pensar la responsabilidad a lo largo del tiempo.",
+      "generations": {
+        "title": "Pensar a largo plazo",
+        "description": "Al tener en cuenta el futuro lejano en lo que elegimos hoy, cultivamos una sabiduría y una responsabilidad que van más allá de lo inmediato."
+      },
+      "harmony": {
+        "title": "Cuidar la tierra",
+        "description": "Muchas comunidades indígenas cuidan sus tierras desde hace muchísimo tiempo, y muchas siguen luchando por el derecho a hacerlo. Escucharlas es también una cuestión de justicia."
+      }
+    },
+    "cosmic": {
+      "title": "La Tierra y más allá",
+      "earth": {
+        "title": "Cuidado del planeta",
+        "description": "Nuestra primera responsabilidad es cuidar la Tierra, nuestro único hogar y la base de nuestro futuro.",
+        "climate": "Afrontar el cambio climático y los desafíos ambientales",
+        "biodiversity": "Proteger y restaurar la biodiversidad de la Tierra",
+        "resources": "Gestionar los recursos de forma sostenible para las generaciones futuras"
+      },
+      "space": {
+        "title": "Potencial cósmico",
+        "description": "Al mirar las estrellas, debemos recordar que la paz en la Tierra es esencial para realizar nuestro potencial cósmico.",
+        "exploration": "Exploración pacífica del espacio y de nuevos horizontes",
+        "challenges": "Preparación para desafíos cósmicos desconocidos",
+        "unity": "Avanzar como una humanidad unida"
+      }
+    },
+    "building": {
+      "title": "Construir el mañana",
+      "education": {
+        "title": "Educación y sabiduría",
+        "description": "Preparar a las generaciones futuras con conocimientos, valores y habilidades para construir un mundo en paz.",
+        "knowledge": "Compartir conocimientos entre culturas",
+        "values": "Enseñar la paz y la comprensión",
+        "skills": "Desarrollar habilidades para resolver conflictos",
+        "wisdom": "Transmitir la sabiduría de los antepasados"
+      },
+      "peace": {
+        "title": "Paz sostenible",
+        "description": "Crear una paz duradera exige poner hoy unas bases sólidas.",
+        "dialogue": "Fomentar un diálogo continuo",
+        "systems": "Construir sistemas que sostengan la paz",
+        "cooperation": "Impulsar la cooperación mundial",
+        "justice": "Garantizar la justicia y la igualdad"
+      }
+    },
+    "action": {
+      "title": "Dar forma al futuro",
+      "description": "Lo que hacemos hoy se convierte en el mundo que otra persona heredará.",
+      "act": "Actuar ahora"
+    },
+    "question": "¿Qué dejaríamos tras nosotros si nos viéramos como antepasados?"
+  },
+  "Resources": {
+    "title": "Recursos",
+    "introduction": "Guías prácticas y sabiduría para acompañarle en la construcción de la paz mediante la comprensión y el diálogo.",
+    "sections": {
+      "dialogueGuide": {
+        "title": "Guía de diálogo para la paz",
+        "description": "Conozca los principios y las prácticas de un diálogo con sentido entre religiones y creencias.",
+        "button": "Empezar a aprender"
+      },
+      "conflictResolution": {
+        "title": "Resolución de conflictos",
+        "description": "Herramientas y técnicas para resolver conflictos y construir comprensión.",
+        "button": "Explorar los métodos"
+      },
+      "meditationReflection": {
+        "title": "Meditación y reflexión",
+        "description": "Prácticas para cultivar la paz interior y una comprensión más profunda.",
+        "button": "Empezar la práctica"
+      },
+      "peaceStudies": {
+        "title": "Estudios de paz",
+        "description": "Aprenda de iniciativas de paz históricas y actuales.",
+        "button": "Estudiar la paz"
+      },
+      "peaceTeachings": {
+        "title": "Enseñanzas de paz",
+        "description": "Explore cómo distintas tradiciones entienden y enseñan la paz.",
+        "button": "Descubrir la sabiduría"
+      }
+    },
+    "guide": {
+      "title": "Guía de diálogo para la paz",
+      "introduction": "Un buen diálogo entre religiones y creencias requiere habilidad, paciencia y comprensión. Esta guía ofrece pasos prácticos y consejos para conversaciones con sentido.",
+      "basics": {
+        "title": "Fundamentos del diálogo",
+        "description": "Principios básicos para un diálogo con sentido",
+        "principles": {
+          "title": "Principios clave",
+          "listening": {
+            "title": "Escucha profunda",
+            "description": "No escuche solo las palabras: procure entender el punto de vista y los sentimientos de quien habla."
+          },
+          "respect": {
+            "title": "Respeto mutuo",
+            "description": "Honre las creencias, las experiencias y la dignidad de cada persona."
+          },
+          "openness": {
+            "title": "Mente abierta",
+            "description": "Mantenga la curiosidad y la disposición a aprender de otros puntos de vista."
+          },
+          "authenticity": {
+            "title": "Autenticidad",
+            "description": "Hable con sinceridad desde su propia experiencia y comprensión."
+          }
+        }
+      },
+      "skills": {
+        "title": "Habilidades esenciales",
+        "description": "Habilidades prácticas para un buen diálogo",
+        "list": {
+          "askingQuestions": {
+            "title": "Hacer preguntas",
+            "description": "Aprenda a hacer preguntas que ahonden la comprensión y muestren un interés sincero.",
+            "examples": [
+              "¿Podría contarme más sobre eso?",
+              "¿Qué significa eso para usted?",
+              "¿Cómo ha influido eso en su punto de vista?"
+            ]
+          },
+          "reflecting": {
+            "title": "Devolver lo escuchado",
+            "description": "Practique resumir lo que ha oído y comprobar que lo ha entendido bien.",
+            "examples": [
+              "Lo que le oigo decir es...",
+              "Veamos si lo entiendo...",
+              "Parece que..."
+            ]
+          },
+          "bridging": {
+            "title": "Encontrar puntos en común",
+            "description": "Identifique valores y experiencias comunes, respetando las diferencias.",
+            "examples": [
+              "Parece que ambos valoramos...",
+              "Me siento identificado con...",
+              "Eso conecta con..."
+            ]
+          }
+        }
+      },
+      "challenges": {
+        "title": "Dificultades habituales",
+        "description": "Entender y afrontar las dificultades habituales del diálogo",
+        "list": {
+          "disagreement": {
+            "title": "Manejar el desacuerdo",
+            "description": "Formas de mantener el respeto y el vínculo cuando las opiniones difieren."
+          },
+          "emotions": {
+            "title": "Manejar las emociones",
+            "description": "Trabajar con los sentimientos fuertes que surgen durante el diálogo."
+          },
+          "assumptions": {
+            "title": "Revisar los supuestos",
+            "description": "Reconocer y examinar nuestras ideas preconcebidas."
+          }
+        }
+      },
+      "practice": {
+        "title": "Llevarlo a la práctica",
+        "description": "Formas de aplicar las habilidades del diálogo",
+        "suggestions": {
+          "start": {
+            "title": "Empezar por lo pequeño",
+            "description": "Comience con conversaciones de persona a persona en un entorno seguro y cómodo."
+          },
+          "groups": {
+            "title": "Diálogo en grupo",
+            "description": "Pautas para facilitar conversaciones de grupo entre religiones."
+          },
+          "follow": {
+            "title": "Dar continuidad",
+            "description": "Mantener las relaciones y seguir dialogando."
+          }
+        }
+      }
+    },
+    "conflictResolution": {
+      "title": "Resolución de conflictos",
+      "introduction": "Conozca formas prácticas de resolver conflictos mediante la comprensión, la comunicación y la búsqueda conjunta de soluciones.",
+      "understanding": {
+        "title": "Comprender el conflicto",
+        "description": "Antes de resolver los conflictos, debemos entender su naturaleza y su dinámica.",
+        "elements": {
+          "title": "Elementos clave",
+          "needs": {
+            "title": "Necesidades de fondo",
+            "description": "Los conflictos surgen a menudo de necesidades no satisfechas de seguridad, reconocimiento, justicia o autonomía."
+          },
+          "perspectives": {
+            "title": "Puntos de vista distintos",
+            "description": "Las personas viven un mismo conflicto de forma distinta. Escuchar a todas las partes no significa que todas las acciones sean igual de correctas."
+          },
+          "emotions": {
+            "title": "El papel de las emociones",
+            "description": "Entender cómo influyen las emociones en el conflicto y cómo trabajar con ellas de forma constructiva."
+          },
+          "patterns": {
+            "title": "Patrones de conflicto",
+            "description": "Reconocer patrones habituales en la forma en que los conflictos se agravan y se calman."
+          }
+        }
+      },
+      "approaches": {
+        "title": "Formas de resolución",
+        "description": "Distintos métodos para abordar y resolver conflictos.",
+        "methods": {
+          "collaborative": {
+            "title": "Resolución conjunta de problemas",
+            "description": "Trabajar juntos para encontrar soluciones que atiendan las necesidades esenciales de todos.",
+            "steps": [
+              "Identificar metas comunes",
+              "Generar varias opciones",
+              "Evaluar juntos las soluciones",
+              "Crear planes de acción"
+            ]
+          },
+          "mediation": {
+            "title": "Mediación",
+            "description": "Contar con una tercera parte neutral que facilite el diálogo y la solución.",
+            "steps": [
+              "Crear un espacio seguro para el diálogo",
+              "Ayudar a las partes a expresar sus necesidades",
+              "Identificar puntos en común",
+              "Apoyar la búsqueda de soluciones"
+            ]
+          },
+          "transformation": {
+            "title": "Transformación del conflicto",
+            "description": "Ir más allá de la solución para transformar relaciones y sistemas.",
+            "steps": [
+              "Abordar las causas de fondo",
+              "Construir comprensión",
+              "Fortalecer las relaciones",
+              "Crear un cambio positivo"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "title": "Habilidades esenciales",
+        "description": "Habilidades clave para resolver conflictos con eficacia.",
+        "list": {
+          "communication": {
+            "title": "Comunicación clara",
+            "description": "Expresar necesidades y preocupaciones con claridad y respeto.",
+            "tips": [
+              "Hablar en primera persona",
+              "Centrarse en conductas concretas",
+              "Evitar la culpa y el juicio",
+              "Comprobar que se ha entendido"
+            ]
+          },
+          "listening": {
+            "title": "Escucha activa",
+            "description": "Escuchar con profundidad para entender los puntos de vista y las necesidades de los demás.",
+            "tips": [
+              "Prestar toda la atención",
+              "Mostrar comprensión",
+              "Hacer preguntas aclaratorias",
+              "Reconocer las emociones"
+            ]
+          },
+          "negotiation": {
+            "title": "Negociación basada en principios",
+            "description": "Centrarse en los intereses y no en las posturas para encontrar soluciones en las que todos ganen.",
+            "tips": [
+              "Separar a las personas de los problemas",
+              "Centrarse en los intereses",
+              "Generar opciones",
+              "Usar criterios objetivos"
+            ]
+          }
+        }
+      },
+      "practice": {
+        "title": "Llevarlo a la práctica",
+        "description": "Pautas para aplicar estas habilidades en situaciones reales.",
+        "steps": {
+          "preparation": {
+            "title": "Preparación",
+            "description": "Pasos previos a abordar un conflicto.",
+            "list": [
+              "Encontrar la calma interior",
+              "Aclarar sus metas",
+              "Tener en cuenta los puntos de vista de los demás",
+              "Elegir el momento adecuado"
+            ]
+          },
+          "engagement": {
+            "title": "Conversación",
+            "description": "Cómo participar de forma constructiva en la resolución del conflicto.",
+            "list": [
+              "Empezar por las metas comunes",
+              "Escuchar antes de hablar",
+              "Mantener la atención en las soluciones",
+              "Hacer pausas cuando haga falta"
+            ]
+          },
+          "followUp": {
+            "title": "Seguimiento",
+            "description": "Pasos importantes después de llegar a acuerdos.",
+            "list": [
+              "Dejar los acuerdos por escrito",
+              "Revisar la situación con regularidad",
+              "Abordar pronto los problemas nuevos",
+              "Celebrar los avances"
+            ]
+          }
+        }
+      },
+      "safety": {
+        "title": "Cuándo no usar estos métodos",
+        "text": "Estos métodos sirven para conflictos en los que las personas están más o menos en igualdad y quieren encontrar una solución. No están pensados para el maltrato, las amenazas o la violencia. En esos casos la seguridad es lo primero, y la mediación puede empeorar las cosas. Busque ayuda de personas formadas para ello, como una línea de apoyo local."
+      }
+    },
+    "meditationReflection": {
+      "title": "Meditación y reflexión",
+      "introduction": "Descubra prácticas que cultivan la paz interior y una comprensión más profunda mediante la meditación, la contemplación y la reflexión personal.",
+      "beginningPractice": {
+        "title": "Empezar su práctica",
+        "description": "Pasos sencillos para iniciarse en la meditación y la reflexión.",
+        "basics": {
+          "title": "Elementos básicos",
+          "posture": {
+            "title": "Postura",
+            "description": "Busque una postura cómoda y estable que le permita estar relajado y atento a la vez.",
+            "tips": [
+              "Sentarse con la espalda recta, pero no rígida",
+              "Apoyar las manos con comodidad",
+              "Mantener los hombros relajados",
+              "Sentir el cuerpo con suavidad"
+            ]
+          },
+          "breath": {
+            "title": "Atención a la respiración",
+            "description": "Usar la respiración como ancla de la atención y la conciencia.",
+            "tips": [
+              "Notar el ritmo natural de la respiración",
+              "No hace falta controlar la respiración",
+              "Volver con suavidad cuando se distraiga",
+              "Sentir las sensaciones de respirar"
+            ]
+          },
+          "mind": {
+            "title": "Trabajar con la mente",
+            "description": "Entender los pensamientos y la actividad mental, y trabajar con ellos.",
+            "tips": [
+              "Observar los pensamientos sin juzgar",
+              "Dejar que los pensamientos vengan y se vayan",
+              "No forzar la mente a quedar vacía",
+              "Practicar una aceptación amable"
+            ]
+          }
+        }
+      },
+      "practices": {
+        "title": "Prácticas principales",
+        "description": "Distintas formas de meditar y reflexionar.",
+        "types": {
+          "mindfulness": {
+            "title": "Meditación de atención plena",
+            "description": "Desarrollar la conciencia del momento presente con aceptación.",
+            "steps": [
+              "Buscar un lugar tranquilo",
+              "Fijar un tiempo cómodo",
+              "Notar el cuerpo y la respiración",
+              "Observar las experiencias según surgen",
+              "Volver cuando la atención se desvíe"
+            ]
+          },
+          "lovingKindness": {
+            "title": "Práctica de la bondad amorosa",
+            "description": "Cultivar buena voluntad y compasión hacia uno mismo y los demás.",
+            "steps": [
+              "Empezar por la compasión hacia uno mismo",
+              "Extenderla a los seres queridos",
+              "Incluir a personas neutrales",
+              "Incluir a personas que le resultan difíciles solo si se siente preparado, y cuando lo esté",
+              "Extenderla a todos los seres"
+            ]
+          },
+          "contemplation": {
+            "title": "Reflexión contemplativa",
+            "description": "Considerar a fondo preguntas y temas importantes.",
+            "themes": [
+              "¿Qué trae la verdadera paz?",
+              "¿Cómo estamos todos conectados?",
+              "¿Qué es lo que más importa?",
+              "¿Cómo puedo servir?"
+            ]
+          }
+        }
+      },
+      "challenges": {
+        "title": "Dificultades habituales",
+        "description": "Entender las dificultades típicas de la meditación y trabajar con ellas.",
+        "list": {
+          "restlessness": {
+            "title": "Inquietud",
+            "description": "Trabajar con la agitación física y mental.",
+            "suggestions": [
+              "Aceptar la inquietud como algo natural",
+              "Probar la meditación caminando",
+              "Ajustar la postura si hace falta",
+              "Hacer sesiones más cortas"
+            ]
+          },
+          "sleepiness": {
+            "title": "Somnolencia",
+            "description": "Afrontar el sueño y el embotamiento.",
+            "suggestions": [
+              "Abrir un poco los ojos",
+              "Enderezar la postura",
+              "Probar la meditación de pie",
+              "Elegir horas del día en que esté despierto"
+            ]
+          },
+          "distractions": {
+            "title": "Distracciones",
+            "description": "Manejar las distracciones externas e internas.",
+            "suggestions": [
+              "Crear un espacio tranquilo",
+              "Poner límites claros",
+              "Usar recordatorios amables",
+              "Volver a la respiración con paciencia"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "Integración en el día a día",
+        "description": "Llevar la meditación y la reflexión a la vida diaria.",
+        "aspects": {
+          "routine": {
+            "title": "Crear una rutina",
+            "description": "Establecer una práctica que se mantenga.",
+            "tips": [
+              "Empezar con compromisos pequeños",
+              "Elegir horarios regulares",
+              "Crear un espacio dedicado",
+              "Avanzar poco a poco"
+            ]
+          },
+          "informal": {
+            "title": "Práctica informal",
+            "description": "Llevar la atención plena a las actividades cotidianas.",
+            "suggestions": [
+              "Caminar con atención plena",
+              "Comer de forma consciente",
+              "Escuchar con atención",
+              "Hacer pausas en el momento presente"
+            ]
+          },
+          "reflection": {
+            "title": "Reflexión diaria",
+            "description": "Contemplar con regularidad lo vivido y aprendido.",
+            "practices": [
+              "Repaso de la noche",
+              "Práctica de gratitud",
+              "Formular una intención",
+              "Integrar lo aprendido"
+            ]
+          }
+        }
+      },
+      "note": {
+        "title": "A su propio ritmo",
+        "text": "Todas estas prácticas son opcionales. Cámbielas, haga una pausa o deténgase cuando lo necesite. La meditación puede despertar sentimientos dolorosos, sobre todo después de un trauma. Si eso ocurre, deténgase y considere hablar con alguien de confianza o con un profesional."
+      }
+    },
+    "peaceStudies": {
+      "title": "Estudios de paz",
+      "introduction": "Explore conceptos clave, ejemplos históricos y enfoques actuales para construir y mantener la paz.",
+      "foundations": {
+        "title": "Fundamentos de la paz",
+        "description": "Entender los conceptos y principios básicos de la paz.",
+        "concepts": {
+          "positiveNegative": {
+            "title": "Paz positiva y paz negativa",
+            "description": "La paz es más que la ausencia de violencia. La paz positiva incluye justicia, armonía y florecimiento humano."
+          },
+          "structural": {
+            "title": "Paz estructural",
+            "description": "Crear sistemas e instituciones que sostengan y mantengan sociedades pacíficas."
+          },
+          "cultural": {
+            "title": "Paz cultural",
+            "description": "Construir valores, creencias y prácticas que promuevan la no violencia y la armonía."
+          },
+          "sustainable": {
+            "title": "Paz sostenible",
+            "description": "Desarrollar una paz duradera abordando las causas de fondo y construyendo sistemas resistentes."
+          }
+        }
+      },
+      "historicalExamples": {
+        "title": "Iniciativas de paz históricas",
+        "description": "Aprender de esfuerzos de paz exitosos a lo largo de la historia.",
+        "cases": {
+          "southAfrica": {
+            "title": "La reconciliación en Sudáfrica",
+            "description": "El papel de la Comisión para la Verdad y la Reconciliación en una transición pacífica.",
+            "lessons": [
+              "La importancia de reconocer los agravios del pasado",
+              "El poder del perdón y la reconciliación",
+              "El papel del diálogo que incluye a todos",
+              "El equilibrio entre justicia y sanación"
+            ]
+          },
+          "northernIreland": {
+            "title": "El proceso de paz en Irlanda del Norte",
+            "description": "El Acuerdo de Viernes Santo y la reconciliación entre comunidades.",
+            "lessons": [
+              "El valor de las negociaciones que incluyen a todos",
+              "El papel del apoyo internacional",
+              "La importancia de compartir el poder",
+              "La atención a múltiples partes interesadas"
+            ]
+          },
+          "costaMoscow": {
+            "title": "El camino de Costa Rica hacia la paz",
+            "description": "La abolición del ejército y la inversión en desarrollo social.",
+            "lessons": [
+              "La educación antes que el ejército",
+              "La protección del medio ambiente",
+              "Las instituciones democráticas",
+              "La inversión social"
+            ]
+          }
+        }
+      },
+      "contemporary": {
+        "title": "Enfoques actuales",
+        "description": "Métodos y estrategias modernos para construir la paz.",
+        "approaches": {
+          "communityBased": {
+            "title": "Construcción de paz desde la comunidad",
+            "description": "Iniciativas de base y comités de paz locales.",
+            "methods": [
+              "Foros locales de diálogo",
+              "Proyectos comunitarios conjuntos",
+              "Programas de intercambio cultural",
+              "Gestión compartida de recursos"
+            ]
+          },
+          "technology": {
+            "title": "Tecnología para la paz",
+            "description": "Usar herramientas y plataformas digitales para iniciativas de paz.",
+            "methods": [
+              "Plataformas de diálogo en línea",
+              "Sistemas de alerta temprana",
+              "Documentación digital",
+              "Educación virtual para la paz"
+            ]
+          },
+          "environmental": {
+            "title": "Construcción de paz ambiental",
+            "description": "Unir la cooperación ambiental con la paz.",
+            "methods": [
+              "Gestión compartida de recursos naturales",
+              "Cooperación ambiental",
+              "Colaboración en la acción climática",
+              "Iniciativas verdes de paz"
+            ]
+          }
+        }
+      },
+      "research": {
+        "title": "Investigación para la paz",
+        "description": "Líneas y resultados actuales de los estudios de paz.",
+        "areas": {
+          "conflict": {
+            "title": "Prevención de conflictos",
+            "description": "Entender y prevenir los conflictos violentos.",
+            "topics": [
+              "Indicadores de alerta temprana",
+              "Análisis de las causas de fondo",
+              "Estrategias de prevención",
+              "Métodos de evaluación de riesgos"
+            ]
+          },
+          "reconciliation": {
+            "title": "Estudios de reconciliación",
+            "description": "Investigación sobre la sanación de comunidades divididas.",
+            "topics": [
+              "Sanación del trauma",
+              "Diálogo comunitario",
+              "Identidad y paz",
+              "Construcción de confianza social"
+            ]
+          },
+          "systems": {
+            "title": "Sistemas de paz",
+            "description": "Estudiar sociedades que mantienen la paz a largo plazo.",
+            "topics": [
+              "Factores culturales",
+              "Estructuras institucionales",
+              "Prácticas sociales",
+              "Enfoques educativos"
+            ]
+          }
+        }
+      },
+      "application": {
+        "title": "Aplicaciones prácticas",
+        "description": "Aplicar los aportes de los estudios de paz a situaciones reales.",
+        "contexts": {
+          "education": {
+            "title": "Educación para la paz",
+            "description": "Enseñar conceptos y habilidades de paz.",
+            "methods": [
+              "Formación en resolución de conflictos",
+              "Programas de comprensión cultural",
+              "Educación para la no violencia",
+              "Formación de líderes para la paz"
+            ]
+          },
+          "policy": {
+            "title": "Elaboración de políticas",
+            "description": "Crear políticas que sostengan la paz.",
+            "methods": [
+              "Elaboración de políticas con participación de todos",
+              "Evaluación del impacto en la paz",
+              "Planificación sensible al conflicto",
+              "Leyes que promueven la paz"
+            ]
+          },
+          "action": {
+            "title": "Acción por la paz",
+            "description": "Poner en marcha iniciativas de paz.",
+            "methods": [
+              "Organización comunitaria",
+              "Defensa de la paz",
+              "Campañas no violentas",
+              "Proyectos de servicio por la paz"
+            ]
+          }
+        }
+      }
+    },
+    "peaceTeachings": {
+      "title": "Enseñanzas de paz",
+      "introduction": "Explore ideas sobre la paz que muchas tradiciones comparten, y cómo se acercan a ella distintas tradiciones.",
+      "universalThemes": {
+        "title": "Temas que muchas tradiciones comparten",
+        "description": "Ideas sobre la paz que aparecen en muchas tradiciones, de formas distintas.",
+        "themes": {
+          "title": "Enseñanzas fundamentales",
+          "universalLove": {
+            "title": "Amor universal y compasión",
+            "description": "La base de la paz: amor y cuidado incondicionales hacia todos los seres.",
+            "insights": [
+              "Un amor que va más allá de las fronteras",
+              "Compasión por todos los seres vivos",
+              "Comprender el sufrimiento de los demás",
+              "Cuidado activo del bienestar de los demás",
+              "Presencia amorosa en el conflicto"
+            ]
+          },
+          "forgiveness": {
+            "title": "Perdón y reconciliación",
+            "description": "Qué puede significar el perdón, y por qué nadie puede exigirlo.",
+            "insights": [
+              "Sanar mediante el perdón",
+              "Pasos hacia la reconciliación",
+              "Transformar el dolor en comprensión",
+              "Tender puentes después del conflicto",
+              "Restaurar las relaciones"
+            ]
+          },
+          "unity": {
+            "title": "Unidad en la diversidad",
+            "description": "Encontrar la armonía honrando y celebrando nuestras diferencias.",
+            "insights": [
+              "La fuerza de la diversidad",
+              "Puntos en común más allá de las diferencias",
+              "Celebrar los puntos de vista únicos",
+              "Construir comunidades que incluyan a todos",
+              "Unidad más allá de la uniformidad"
+            ]
+          },
+          "peace": {
+            "title": "Paz interior y exterior",
+            "description": "La relación entre la transformación personal y la social.",
+            "insights": [
+              "La paz empieza dentro",
+              "La conexión entre la paz personal y la colectiva",
+              "Cultivar la calma interior",
+              "Crear entornos pacíficos",
+              "De la paz de cada uno a la paz mundial"
+            ]
+          },
+          "service": {
+            "title": "Servicio a la humanidad",
+            "description": "Participar activamente en la creación de un mundo más pacífico.",
+            "insights": [
+              "El servicio desinteresado como práctica de paz",
+              "Contribuir al bienestar colectivo",
+              "Apoyar el crecimiento de los demás",
+              "Construir comunidades pacíficas",
+              "Trabajar por el bien común"
+            ]
+          }
+        }
+      },
+      "commonElements": {
+        "title": "Elementos comunes",
+        "description": "Aspectos esenciales de la paz presentes en muchas tradiciones.",
+        "elements": {
+          "title": "Elementos clave",
+          "innerPeace": {
+            "title": "Paz interior",
+            "description": "La conexión entre la paz personal y la colectiva.",
+            "insights": [
+              "La paz empieza dentro",
+              "Transformarse para transformar el mundo",
+              "Cultivar la paz mental",
+              "Vivir lo que se enseña"
+            ]
+          },
+          "compassion": {
+            "title": "Compasión universal",
+            "description": "El papel de la compasión en la creación de la paz.",
+            "insights": [
+              "Extender el cuidado a todos los seres",
+              "Comprender el sufrimiento de los demás",
+              "Actuar con bondad",
+              "Incluir también a quienes son diferentes"
+            ]
+          },
+          "interconnection": {
+            "title": "Interconexión",
+            "description": "Comprender nuestra existencia común y nuestra dependencia mutua.",
+            "insights": [
+              "Nos influimos unos a otros",
+              "La paz necesita unidad",
+              "Cuidar del conjunto",
+              "Tender puentes de comprensión"
+            ]
+          }
+        }
+      },
+      "traditions": {
+        "title": "Tradiciones de sabiduría",
+        "description": "Enseñanzas de paz de grandes tradiciones espirituales y filosóficas.",
+        "paths": {
+          "title": "Enseñanzas tradicionales",
+          "buddhist": {
+            "title": "Enseñanzas budistas",
+            "description": "Comprender las raíces del conflicto y de la paz.",
+            "core": "No violencia y compasión hacia todos los seres.",
+            "practices": [
+              "Meditación por la paz",
+              "Práctica de la bondad amorosa",
+              "Habla consciente",
+              "Conducta ética"
+            ]
+          },
+          "abrahamic": {
+            "title": "Tradiciones abrahámicas",
+            "description": "Perspectivas judías, cristianas e islámicas sobre la paz.",
+            "core": "La paz como don divino y responsabilidad humana.",
+            "practices": [
+              "Oración por la paz",
+              "Obras de misericordia",
+              "Reconciliación",
+              "Justicia social"
+            ]
+          },
+          "indigenous": {
+            "title": "Sabiduría indígena",
+            "description": "Enseñanzas tradicionales sobre vivir en armonía.",
+            "core": "Equilibrio con la naturaleza y la comunidad.",
+            "practices": [
+              "Círculos de consejo",
+              "Prácticas ceremoniales",
+              "Compartir historias",
+              "Sanación de la comunidad"
+            ]
+          },
+          "secular": {
+            "title": "Humanismo secular",
+            "description": "Enfoques no religiosos de la paz.",
+            "core": "Dignidad humana y ética racional.",
+            "practices": [
+              "Pensamiento crítico",
+              "Razonamiento ético",
+              "Comprensión científica",
+              "Derechos humanos universales"
+            ]
+          }
+        }
+      },
+      "application": {
+        "title": "Aplicación en la actualidad",
+        "description": "Aplicar las enseñanzas tradicionales a los desafíos modernos.",
+        "areas": {
+          "title": "Ámbitos de práctica",
+          "personal": {
+            "title": "Práctica personal",
+            "description": "Aplicar las enseñanzas de paz en la propia vida.",
+            "methods": [
+              "Meditación o reflexión diaria",
+              "Estudio de textos de sabiduría",
+              "Práctica de la compasión",
+              "Vida ética"
+            ]
+          },
+          "relationships": {
+            "title": "Relaciones",
+            "description": "Construir vínculos pacíficos con los demás.",
+            "methods": [
+              "Escucha profunda",
+              "Comunicación no violenta",
+              "Práctica del perdón",
+              "Construcción de comprensión"
+            ]
+          },
+          "community": {
+            "title": "Comunidad",
+            "description": "Crear comunidades pacíficas.",
+            "methods": [
+              "Práctica en grupo",
+              "Proyectos de servicio",
+              "Diálogo interreligioso",
+              "Educación para la paz"
+            ]
+          },
+          "global": {
+            "title": "Impacto global",
+            "description": "Contribuir a la paz mundial.",
+            "methods": [
+              "Intercambio intercultural",
+              "Defensa de la paz",
+              "Cuidado del medio ambiente",
+              "Trabajo por la justicia social"
+            ]
+          }
+        }
+      },
+      "integration": {
+        "title": "Integración y práctica",
+        "description": "Formas de llevar las enseñanzas de paz a la vida diaria.",
+        "methods": {
+          "title": "Métodos de práctica",
+          "study": {
+            "title": "Estudio y reflexión",
+            "description": "Profundizar la comprensión mediante el aprendizaje.",
+            "practices": [
+              "Lectura regular de textos de sabiduría",
+              "Diario de reflexión",
+              "Grupos de conversación",
+              "Aprender de maestros"
+            ]
+          },
+          "practice": {
+            "title": "Práctica diaria",
+            "description": "Actividades regulares que cultivan la paz.",
+            "practices": [
+              "Meditación de la mañana",
+              "Actividades con atención plena",
+              "Repaso de la noche",
+              "Servicio semanal"
+            ]
+          },
+          "community": {
+            "title": "Apoyo de la comunidad",
+            "description": "Aprender y practicar con otros.",
+            "practices": [
+              "Meditación en grupo",
+              "Círculos de estudio",
+              "Proyectos de servicio",
+              "Encuentros por la paz"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Footer": {
+    "source": "Código fuente",
+    "sister": "Sitio hermano: peace",
+    "free": "Libre para copiar, compartir y modificar"
+  },
+  "TakeAction": {
+    "title": "Actuar",
+    "introduction": "La paz también crece en la oración y la reflexión, en las amistades y en la vida de una comunidad. Elija lo que vaya con usted.",
+    "safety": "Su seguridad es lo primero. En algunos lugares puede ser peligroso reunirse entre religiones o hablar abiertamente. Elija solo lo que sea seguro para usted.",
+    "sections": [
+      {
+        "title": "A solas",
+        "items": [
+          "Reserve tiempo para la oración, la meditación o la reflexión tranquila",
+          "Lea un texto de una tradición que no sea la suya",
+          "Note los prejuicios que lleva consigo y cuestiónelos sin vergüenza"
+        ]
+      },
+      {
+        "title": "Con las personas que le rodean",
+        "items": [
+          "Escuche a alguien sin preparar su respuesta",
+          "Repare una relación, si es seguro y ambos lo desean",
+          "Alce la voz cuando se burlen de alguien o lo amenacen por lo que cree o no cree"
+        ]
+      },
+      {
+        "title": "Dentro de su comunidad",
+        "items": [
+          "Invite a personas de otra religión o visión del mundo a una comida o una celebración",
+          "Cuestione el lenguaje que hace parecer menos humanos a los demás, también cuando viene de su propio lado",
+          "Haga sitio a quienes dudan, se van o creen de otra manera"
+        ]
+      },
+      {
+        "title": "Entre comunidades",
+        "items": [
+          "Trabajen codo con codo en algo práctico, como la alimentación, la vivienda o el entorno local",
+          "Apoye a una comunidad cuyo lugar de culto haya sido atacado o amenazado",
+          "Inicie un círculo de diálogo con personas de orígenes distintos"
+        ]
+      }
+    ],
+    "world": {
+      "title": "En el mundo más amplio",
+      "text": "Para ayudar a personas en conflictos armados, vea <peace>la página para actuar de nuestro sitio hermano, peace</peace>."
+    },
+    "dialogue": "Practicar el diálogo"
+  },
+  "About": {
+    "title": "Acerca de este sitio",
+    "intro": "Me llamo Björn Kenneth Holmström y he creado este sitio. Es un sitio hermano de <peace>peace</peace>, que trata de cómo pueden terminar las guerras. Este sitio pregunta cómo podemos vivir juntos cuando entendemos la vida de maneras distintas.",
+    "description": "Quién creó este sitio, cómo se hizo y cómo ponerse en contacto.",
+    "ai": {
+      "title": "Hecho con IA",
+      "p1": "Gran parte del texto se escribió con la ayuda de la IA, y las traducciones también se hicieron con IA. Pueden contener errores, y algunas cosas pueden sonar en su idioma de forma distinta a lo que yo quería decir.",
+      "p2": "Si algo es incorrecto, hiriente o está mal traducido, por favor, dígamelo."
+    },
+    "limits": {
+      "title": "Lo que este sitio es y lo que no es",
+      "p1": "Este es un lugar para la reflexión. No habla en nombre de ninguna religión o tradición, y no es una fuente académica.",
+      "p2": "Si pertenece a una tradición descrita aquí y no la reconoce, su corrección es muy bienvenida."
+    },
+    "license": {
+      "title": "De uso libre",
+      "p1": "Los textos, las traducciones y el símbolo de este sitio son de todos. Puede copiarlos, traducirlos, modificarlos y compartirlos sin pedir permiso ni citar la fuente.",
+      "p2": "Las citas de libros y discursos de otras personas conservan sus propios derechos. <license>Leer la licencia (en inglés)</license>"
+    },
+    "contact": {
+      "title": "Contacto",
+      "text": "Puede ponerse en contacto conmigo a través de la página del proyecto en GitHub:",
+      "link": "Escribirme en GitHub"
+    }
+  }
 }

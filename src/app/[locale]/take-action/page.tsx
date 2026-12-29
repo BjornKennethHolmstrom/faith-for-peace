@@ -4,6 +4,7 @@ import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { textLink } from '@/components/shared/TextLink';
 import { peaceUrl } from '@/config/links';
+import PageIntro from '@/components/shared/PageIntro';
 import { pageMetadata } from '@/lib/metadata';
 
 type ActionSection = { title: string; items: string[] };
@@ -17,19 +18,16 @@ export default function TakeAction({ params }: { params: Promise<{ locale: strin
   const sections: ActionSection[] = t.raw('sections');
 
   return (
-    <div className="min-h-screen py-12 px-4">
-      <div className="max-w-3xl mx-auto">
-        <section className="mb-12 text-center">
-          <h1 className="text-3xl mb-6">{t('title')}</h1>
-          <p className="text-xl text-gray-600">{t('introduction')}</p>
-        </section>
+    <div className="py-10">
+      <div className="max-w-6xl mx-auto px-4">
+        <PageIntro title={t('title')} text={t('introduction')} />
 
-        <p className="mb-12 p-6 bg-gray-50 rounded text-gray-600">{t('safety')}</p>
+        <p className="mb-12 callout text-muted">{t('safety')}</p>
 
         {sections.map((section) => (
           <section key={section.title} className="mb-12">
-            <h2 className="text-2xl mb-4">{section.title}</h2>
-            <ul className="list-disc ps-5 space-y-2 text-gray-600">
+            <h2 className="mb-4">{section.title}</h2>
+            <ul className="list-disc ps-5 space-y-2 text-muted">
               {section.items.map((item) => (
                 <li key={item}>{item}</li>
               ))}
@@ -38,16 +36,16 @@ export default function TakeAction({ params }: { params: Promise<{ locale: strin
         ))}
 
         <section className="mb-12">
-          <h2 className="text-2xl mb-4">{t('world.title')}</h2>
-          <p className="text-gray-600">
+          <h2 className="mb-4">{t('world.title')}</h2>
+          <p className="text-muted">
             {t.rich('world.text', { peace: textLink(peaceUrl(locale, 'take-action/')) })}
           </p>
         </section>
 
-        <div className="text-center">
+        <div>
           <Link
             href={`/${locale}/dialogue`}
-            className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
+            className="button"
           >
             {t('dialogue')}
           </Link>

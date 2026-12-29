@@ -57,13 +57,7 @@ npm run dev
 
 ### Internationalization
 
-The site is available in:
-- English (en)
-- Swedish (sv)
-- Hebrew (he)
-- Arabic (ar)
-
-Planned: Ukrainian (uk), Russian (ru), Chinese (zh), Spanish (es), French (fr) and German (de)
+The site is available in English (en), Swedish (sv), Ukrainian (uk), Russian (ru), Chinese (zh), Arabic (ar), Spanish (es), French (fr), German (de) and Hebrew (he).
 
 ### Contributing
 
@@ -78,7 +72,7 @@ We welcome contributions! Please read our contributing guidelines before submitt
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+Free for anyone to use. The code is under [0BSD](LICENSE.md), and the texts, translations and symbols are in the public domain under [CC0 1.0](LICENSE-CC0.txt). Quotations keep their own rights.
 
 ## Contact
 

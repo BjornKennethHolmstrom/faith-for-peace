@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 export function textLink(href: string) {
   return function TextLink(chunks: ReactNode) {
     return (
-      <a href={href} className="underline hover:text-black">
+      <a href={href} className="link">
         {chunks}
       </a>
     );

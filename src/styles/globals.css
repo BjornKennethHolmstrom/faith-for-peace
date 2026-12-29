@@ -3,29 +3,110 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-rgb: 255, 255, 255;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink font-sans text-lg leading-relaxed;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif text-plum leading-tight;
+    text-wrap: balance;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+
+  h2 {
+    @apply text-3xl;
+  }
+
+  h3 {
+    @apply text-2xl;
+  }
+
+  main :is(p, li, dd) {
+    max-width: 68ch;
+  }
+
+  /* These scripts have no italics */
+  :is(cite, .italic):lang(zh, ar, he) {
+    font-style: normal;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-lapis;
+  }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: rgb(var(--background-rgb));
-  font-feature-settings: "liga" 1;
+@layer components {
+  .button {
+    @apply inline-block px-5 py-2 rounded bg-plum text-white hover:bg-ink transition-colors;
+  }
+
+  .link {
+    @apply underline decoration-marigold decoration-2 underline-offset-4 hover:text-plum;
+  }
+
+  /* One entry in a list or grid */
+  .item {
+    @apply border-t border-plum/20 pt-4;
+  }
+
+  .callout {
+    @apply bg-mist p-6 md:p-8;
+  }
 }
 
-/* Basic focus styles for accessibility */
-:focus-visible {
-  outline: 2px solid black;
-  outline-offset: 2px;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
-/* Smooth scrolling for the whole page */
-html {
-  scroll-behavior: smooth;
+@page {
+  margin: 18mm;
 }
 
-/* Remove default focus outline for mouse users, but keep for keyboard */
-:focus:not(:focus-visible) {
-  outline: none;
+@media print {
+  html {
+    font-size: 10pt;
+  }
+
+  body,
+  h1,
+  h2,
+  h3 {
+    color: black;
+  }
+
+  .button {
+    display: none;
+  }
+
+  .callout {
+    border: 1px solid #999;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  .item,
+  .callout,
+  blockquote,
+  li {
+    break-inside: avoid;
+  }
+
+  main a[href^='http']::after {
+    content: ' (' attr(href) ')';
+  }
 }

@@ -1,64 +1,53 @@
-// src/components/layout/Header.tsx
 'use client'
+import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link'
-import { useTranslations } from 'next-intl';
-import { useParams } from 'next/navigation';
+import { useLocale, useTranslations } from 'next-intl';
 import LanguageSwitcher from '@/components/shared/LanguageSwitcher';
+import symbol from '../../../public/faith-for-peace-heart-with-rays.svg';
+
+const pages = [
+  { key: 'understandingWisdom', page: 'understanding-wisdom' },
+  { key: 'dialogue', page: 'dialogue' },
+  { key: 'future', page: 'future' },
+  { key: 'resources', page: 'resources' },
+  { key: 'takeAction', page: 'take-action' },
+  { key: 'about', page: 'about' },
+];
 
 export default function Header() {
   const t = useTranslations('Navigation');
-  const params = useParams();
-  const locale = params.locale as string;
+  const locale = useLocale();
+  const [open, setOpen] = useState(false);
 
   return (
-    <>
-      <header className="w-full py-4 bg-white border-b">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
-            <div className="flex items-center">
-              <Link href={`/${locale}`} className="text-2xl">
-                faith for peace
-              </Link>
-              <p className="ms-8 text-sm text-gray-600 hidden md:block">
-                {t('message')}
-              </p>
-            </div>
-            <div className="flex items-center">
-              <nav className="flex flex-wrap items-center gap-x-6 gap-y-2">
-                <Link href={`/${locale}/understanding-wisdom`} className="hover:text-gray-600">
-                  {t('understandingWisdom')}
-                </Link>
-                <Link href={`/${locale}/dialogue`} className="hover:text-gray-600">
-                  {t('dialogue')}
-                </Link>
-                <Link href={`/${locale}/future`} className="hover:text-gray-600">
-                  {t('future')}
-                </Link>
-                <Link href={`/${locale}/resources`} className="hover:text-gray-600">
-                  {t('resources')}
-                </Link>
-                <Link href={`/${locale}/about`} className="hover:text-gray-600">
-                  {t('about')}
-                </Link>
-                <Link 
-                  href={`/${locale}/take-action`}
-                  className="px-4 py-1 border border-black hover:bg-black hover:text-white transition-colors"
-                >
-                  {t('takeAction')}
-                </Link>
-                <LanguageSwitcher />
-              </nav>
-            </div>
-          </div>
-        </div>
-      </header>
-      <div className="w-full bg-gray-50 md:hidden">
-        <div className="container mx-auto px-4 py-3">
-          <p className="text-sm text-gray-600 text-center">
-            {t('message')}
-          </p>
-        </div>
+    <header className="print:hidden">
+      <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+        <Link href={`/${locale}`} dir="ltr" onClick={() => setOpen(false)} className="flex items-center gap-2 font-serif text-2xl text-plum">
+          <Image src={symbol} alt="" width={32} height={32} />
+          faith for peace
+        </Link>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls="main-menu"
+          onClick={() => setOpen(!open)}
+          className="lg:hidden px-3 py-1 border border-plum rounded"
+        >
+          {t('menu')}
+        </button>
+        <nav
+          id="main-menu"
+          className={`${open ? 'flex' : 'hidden'} w-full flex-col gap-3 pb-2 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-5 lg:pb-0`}
+        >
+          {pages.map(({ key, page }) => (
+            <Link key={key} href={`/${locale}/${page}`} onClick={() => setOpen(false)} className="hover:underline">
+              {t(key)}
+            </Link>
+          ))}
+          <LanguageSwitcher />
+        </nav>
       </div>
-    </>
+    </header>
   );
 }

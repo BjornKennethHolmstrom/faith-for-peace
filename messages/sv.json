@@ -27,7 +27,7 @@
       "title": "Enhet utan likriktning",
       "description": "Vi kan hålla fast vid vår egen övertygelse utan att andra måste dela den. Vi kan vara oense om livets största frågor och ändå värna varandras värdighet."
     },
-    "tagline": "Många vägar. En gemensam värld.",
+    "tagline": "Många vägar.\nEn gemensam värld.",
     "welcome": "Här är alla välkomna, oavsett tro eller avsaknad av tro."
   },
   "Navigation": {
@@ -37,28 +37,41 @@
     "future": "Framtid",
     "resources": "Resurser",
     "takeAction": "Agera",
-    "about": "Om sidan"
+    "about": "Om sidan",
+    "menu": "Meny",
+    "print": "Skriv ut eller spara som PDF",
+    "language": "Språk"
   },
   "UnderstandingWisdom": {
     "title": "Förståelse & visdom",
     "introduction": "Religiösa och filosofiska traditioner har mycket att säga om fred. De säger inte alla samma sak, och ingen tradition talar med en enda röst. Här är några av deras läror, och några av de svårare frågorna.",
     "quotes": {
-      "sagan": "”Kosmos finns också inom oss. Vi är gjorda av stjärnstoff. Vi är ett sätt för kosmos att lära känna sig självt.” — Carl Sagan, Cosmos (1980)",
-      "einstein": "”Fred kan inte upprätthållas med våld. Den kan bara nås genom förståelse.” — Albert Einstein, tal i New York (1930)",
-      "ancient": {
-        "title": "Forntida visdom",
-        "buddhist": "Bättre än tusen tomma ord är ett ord som bringar fred.",
-        "laoTzu": "Vapen är olycksbringande redskap, inte den ädles redskap. Den ädle använder dem bara när inget annat val finns, och sätter stillheten högst.",
-        "buddhistSource": "Dhammapada 100",
-        "laoTzuSource": "Tao Te Ching 31"
-      },
-      "modern": {
-        "title": "Moderna insikter",
-        "schweitzer": "Etik är inget annat än vördnad för livet.",
-        "carson": "De som betraktar jordens skönhet finner styrka som varar livet ut.",
-        "schweitzerSource": "Albert Schweitzer, Kultur och etik",
-        "carsonSource": "Rachel Carson, The Sense of Wonder"
-      },
+      "items": [
+        {
+          "text": "Bättre än tusen tomma ord är ett enda meningsfullt ord som ger frid åt den som hör det.",
+          "source": "Dhammapada 100"
+        },
+        {
+          "text": "Vapen är olycksbringande redskap, inte den ädles redskap. Den ädle använder dem bara när inget annat val finns, och sätter stillheten högst.",
+          "source": "Tao Te Ching 31"
+        },
+        {
+          "text": "Fred kan inte upprätthållas med våld. Den kan bara nås genom förståelse.",
+          "source": "Albert Einstein, tal i New York (1930)"
+        },
+        {
+          "text": "Etik är inget annat än vördnad för livet.",
+          "source": "Albert Schweitzer, Kultur och etik"
+        },
+        {
+          "text": "De som betraktar jordens skönhet finner styrka som varar livet ut.",
+          "source": "Rachel Carson, The Sense of Wonder"
+        },
+        {
+          "text": "Kosmos finns också inom oss. Vi är gjorda av stjärnstoff. Vi är ett sätt för kosmos att lära känna sig självt.",
+          "source": "Carl Sagan, Cosmos (1980)"
+        }
+      ],
       "note": "Översättningar av gamla texter skiljer sig åt. Slå gärna upp källan och läs orden i sitt sammanhang."
     },
     "unity": {
@@ -75,58 +88,131 @@
     },
     "traditions": {
       "title": "Röster från olika traditioner",
-      "abrahamic": {
-        "title": "Abrahamitiska traditioner",
-        "description": "Judendomen, kristendomen och islam har djupa gemensamma rötter, och skiljer sig också åt på viktiga sätt.",
-        "judaism": {
-          "title": "Judendom",
-          "insight": "Många judar talar i dag om tikkun olam, att laga världen genom rättvisa, medkänsla och goda gärningar.",
-          "quote1": "Sök freden och följ den.",
-          "source1": "Psaltaren 34:15",
-          "quote2": "Hör till Arons lärjungar: älska freden och sök freden, älska människorna och för dem närmare Toran.",
-          "source2": "Hillel, Mishna, Avot 1:12"
+      "note": "Det här är korta introduktioner, och många traditioner saknas. Människor inom varje tradition förstår den på olika sätt. <report>Berätta för mig om något är fel eller saknas.</report>",
+      "regions": [
+        {
+          "title": "Traditioner från Västasien",
+          "description": "Judendomen, kristendomen, islam och bahá'í hedrar alla Abraham. De skiljer sig också åt på viktiga sätt.",
+          "items": [
+            {
+              "title": "Judendom",
+              "insight": "Många judar talar i dag om tikkun olam, att laga världen genom rättvisa, medkänsla och goda gärningar.",
+              "quotes": [
+                {
+                  "text": "Sök freden och följ den.",
+                  "source": "Psaltaren 34:15"
+                },
+                {
+                  "text": "Hör till Arons lärjungar: älska freden och sök freden, älska människorna och för dem närmare Toran.",
+                  "source": "Hillel, Mishna, Avot 1:12"
+                }
+              ]
+            },
+            {
+              "title": "Kristendom",
+              "insight": "Betonar universell kärlek, förlåtelse och hjärtats förvandling som vägar till varaktig fred.",
+              "quotes": [
+                {
+                  "text": "Saliga är de som skapar fred, de skall kallas Guds barn.",
+                  "source": "Matteus 5:9"
+                },
+                {
+                  "text": "Älska era fiender och be för dem som förföljer er.",
+                  "source": "Matteus 5:44"
+                }
+              ]
+            },
+            {
+              "title": "Islam",
+              "insight": "Erbjuder djupa lärdomar om inre fred (salaam), social rättvisa och den mänskliga familjens enhet.",
+              "quotes": [
+                {
+                  "text": "Den Barmhärtiges tjänare är de som vandrar ödmjukt på jorden, och när de okunniga tilltalar dem säger de ord av fred.",
+                  "source": "Koranen 25:63"
+                },
+                {
+                  "text": "Människor! Vi har skapat er av en man och en kvinna, och gjort er till folk och stammar för att ni ska lära känna varandra.",
+                  "source": "Koranen 49:13"
+                }
+              ]
+            },
+            {
+              "title": "Bahá'í",
+              "insight": "Lär ut att mänskligheten är en enda familj, och att fred kräver både rättvisa och ett slut på fördomar.",
+              "quotes": [
+                {
+                  "text": "Jorden är ett enda land och människorna dess medborgare.",
+                  "source": "Bahá'u'lláh, Gleanings CXVII"
+                }
+              ]
+            }
+          ]
         },
-        "christianity": {
-          "title": "Kristendom",
-          "insight": "Betonar universell kärlek, förlåtelse och hjärtats förvandling som vägar till varaktig fred.",
-          "quote1": "Saliga är de som skapar fred, de skall kallas Guds barn.",
-          "source1": "Matteus 5:9",
-          "quote2": "Älska era fiender och be för dem som förföljer er.",
-          "source2": "Matteus 5:44"
-        },
-        "islam": {
-          "title": "Islam",
-          "insight": "Erbjuder djupa lärdomar om inre fred (salaam), social rättvisa och den mänskliga familjens enhet.",
-          "quote1": "Den Barmhärtiges tjänare är de som vandrar ödmjukt på jorden, och när de okunniga tilltalar dem säger de ord av fred.",
-          "source1": "Koranen 25:63",
-          "quote2": "Människor! Vi har skapat er av en man och en kvinna, och gjort er till folk och stammar för att ni ska lära känna varandra.",
-          "source2": "Koranen 49:13"
+        {
+          "title": "Traditioner från Syd- och Östasien",
+          "description": "Många av de här traditionerna har vuxit fram sida vid sida och format varandra. Ofta besvarar de samma frågor på olika sätt.",
+          "items": [
+            {
+              "title": "Hinduism",
+              "insight": "Lär ut ahimsa (icke-våld) och erkännandet av gudomlig närvaro i alla varelser.",
+              "quotes": [
+                {
+                  "text": "Icke-våld är den högsta dharman.",
+                  "source": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)"
+                },
+                {
+                  "text": "Hela världen är en enda familj.",
+                  "source": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
+                }
+              ]
+            },
+            {
+              "title": "Buddhism",
+              "insight": "Visar hur förståelse för verklighetens sammankopplade natur och odlande av medkänsla leder till fred.",
+              "quotes": [
+                {
+                  "text": "Hat upphör aldrig genom hat. Det upphör bara när hatet släpps. Detta är en urgammal lag.",
+                  "source": "Dhammapada 5"
+                },
+                {
+                  "text": "Seger föder hat, för den besegrade lever i smärta. Den fridfulle lever lycklig och har lämnat både seger och nederlag bakom sig.",
+                  "source": "Dhammapada 201"
+                }
+              ]
+            },
+            {
+              "title": "Jainism",
+              "insight": "Sätter icke-våld mot alla levande varelser i livets centrum. Lär också ut att ingen enskild synvinkel rymmer hela sanningen.",
+              "quotes": [
+                {
+                  "text": "Levande varelser finns till för att hjälpa varandra.",
+                  "source": "Tattvartha Sutra 5.21 (Parasparopagraho jivanam)"
+                }
+              ]
+            },
+            {
+              "title": "Sikhism",
+              "insight": "Lär ut alla människors lika värde, ärligt arbete och tjänst åt andra. I langar, en gratis gemensam måltid, sitter och äter alla tillsammans.",
+              "quotes": [
+                {
+                  "text": "Ingen är min fiende, och ingen är en främling. Jag kommer överens med alla.",
+                  "source": "Guru Granth Sahib, s. 1299 (Guru Arjan)"
+                }
+              ]
+            },
+            {
+              "title": "Taoism",
+              "insight": "Visar hur anpassning till naturlig harmoni och balans bringar fred till individer och samhällen.",
+              "quotes": [
+                {
+                  "text": "Det högsta goda är som vatten. Vattnet gör gott för allt och tävlar inte med något.",
+                  "source": "Tao Te Ching 8"
+                }
+              ]
+            }
+          ]
         }
-      },
-      "eastern": {
-        "title": "Österländska traditioner",
-        "description": "Buddhistiska, hinduistiska och taoistiska traditioner erbjuder djupa insikter om sinnets natur, verkligheten och harmoniskt leverne.",
-        "buddhism": {
-          "title": "Buddhism",
-          "insight": "Visar hur förståelse för verklighetens sammankopplade natur och odlande av medkänsla leder till fred.",
-          "quote1": "Hat upphör aldrig genom hat. Det upphör bara när hatet släpps. Detta är en urgammal lag.",
-          "source1": "Dhammapada 5",
-          "quote2": "Seger föder hat, för den besegrade lever i smärta. Den fridfulle lever lycklig och har lämnat både seger och nederlag bakom sig.",
-          "source2": "Dhammapada 201"
-        },
-        "hinduism": {
-          "title": "Hinduism",
-          "insight": "Lär ut ahimsa (icke-våld) och erkännandet av gudomlig närvaro i alla varelser.",
-          "quote1": "Icke-våld är den högsta dharman.",
-          "source1": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)",
-          "quote2": "Hela världen är en enda familj.",
-          "source2": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
-        },
-        "taoism": {
-          "title": "Taoism",
-          "insight": "Visar hur anpassning till naturlig harmoni och balans bringar fred till individer och samhällen."
-        }
-      },
+      ],
       "indigenous": {
         "title": "Urfolks traditioner",
         "description": "Det finns tusentals urfolk, vart och ett med sina egna traditioner. De utgör inte en enda världsbild, men många delar en stark känsla av ansvar för mark, gemenskap och förfäder.",
@@ -146,8 +232,7 @@
           "title": "Vetenskapliga insikter",
           "insight": "Forskning tyder på att samarbete och empati har djupa rötter i den mänskliga naturen. Det har även rivalitet och aggression."
         }
-      },
-      "note": "Det här är korta introduktioner, och många traditioner saknas. Människor inom varje tradition förstår den på olika sätt. <report>Berätta för mig om något är fel eller saknas.</report>"
+      }
     },
     "principles": {
       "title": "Gemensamma etiska strävanden",
@@ -1214,7 +1299,8 @@
   },
   "Footer": {
     "source": "Källkod",
-    "sister": "Systersida: peace"
+    "sister": "Systersida: peace",
+    "free": "Fritt att kopiera, dela och ändra"
   },
   "TakeAction": {
     "title": "Agera",
@@ -1273,6 +1359,11 @@
       "title": "Vad sidan är, och inte är",
       "p1": "Det här är en plats för eftertanke. Den talar inte för någon religion eller tradition, och den är ingen vetenskaplig källa.",
       "p2": "Om du tillhör en tradition som beskrivs här och inte känner igen den, är din rättelse mycket välkommen."
+    },
+    "license": {
+      "title": "Fritt att använda",
+      "p1": "Texterna, översättningarna och symbolen på den här sidan tillhör alla. Du får kopiera, översätta, ändra och dela dem utan att fråga eller ange källa.",
+      "p2": "Citat ur andra människors böcker och tal har kvar sina egna rättigheter. <license>Läs licensen (på engelska)</license>"
     },
     "contact": {
       "title": "Kontakt",
