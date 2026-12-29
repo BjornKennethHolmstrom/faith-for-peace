@@ -31,7 +31,7 @@ This project will:
 - [next-intl](https://next-intl-docs.vercel.app/) - Internationalization
 
 ### Prerequisites
-- Node.js 18.17 or later
+- Node.js 20.9 or later
 - npm 9.6.7 or later
 
 ### Installation

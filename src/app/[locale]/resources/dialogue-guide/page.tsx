@@ -1,8 +1,13 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function DialogueGuidePage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('Resources.guide.title', 'Resources.guide.introduction');
+
+export default function DialogueGuidePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('Resources.guide');
 
   return (
@@ -77,7 +82,7 @@ export default function DialogueGuidePage({ params: { locale } }: { params: { lo
                   <p className="text-gray-600 mb-2">
                     {t('skills.list.askingQuestions.description')}
                   </p>
-                  <ul className="list-disc pl-5 text-gray-600">
+                  <ul className="list-disc ps-5 text-gray-600">
                     {t.raw('skills.list.askingQuestions.examples').map((example: string, index: number) => (
                       <li key={index}>{example}</li>
                     ))}
@@ -91,7 +96,7 @@ export default function DialogueGuidePage({ params: { locale } }: { params: { lo
                   <p className="text-gray-600 mb-2">
                     {t('skills.list.reflecting.description')}
                   </p>
-                  <ul className="list-disc pl-5 text-gray-600">
+                  <ul className="list-disc ps-5 text-gray-600">
                     {t.raw('skills.list.reflecting.examples').map((example: string, index: number) => (
                       <li key={index}>{example}</li>
                     ))}
@@ -105,7 +110,7 @@ export default function DialogueGuidePage({ params: { locale } }: { params: { lo
                   <p className="text-gray-600 mb-2">
                     {t('skills.list.bridging.description')}
                   </p>
-                  <ul className="list-disc pl-5 text-gray-600">
+                  <ul className="list-disc ps-5 text-gray-600">
                     {t.raw('skills.list.bridging.examples').map((example: string, index: number) => (
                       <li key={index}>{example}</li>
                     ))}

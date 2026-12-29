@@ -1,8 +1,14 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
+import { pageMetadata } from '@/lib/metadata';
+import { resourceEntries } from '@/lib/resources';
 
-export default function ConflictResolutionPage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('Resources.conflictResolution.title', 'Resources.conflictResolution.introduction');
+
+export default function ConflictResolutionPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('Resources.conflictResolution');
 
   return (
@@ -25,9 +31,9 @@ export default function ConflictResolutionPage({ params: { locale } }: { params:
           <h3 className="text-xl mb-6">{t('understanding.elements.title')}</h3>
           
           <div className="grid md:grid-cols-2 gap-6">
-            {Object.entries(t.raw('understanding.elements'))
+            {resourceEntries(t.raw('understanding.elements'))
               .filter(([key]) => !['title'].includes(key))
-              .map(([key, element]: [string, any]) => (
+              .map(([key, element]) => (
                 <div key={key} className="p-6 border rounded">
                   <h3 className="text-xl mb-3">{element.title}</h3>
                   <p className="text-gray-600">
@@ -44,12 +50,12 @@ export default function ConflictResolutionPage({ params: { locale } }: { params:
           <p className="text-gray-600 mb-8">{t('approaches.description')}</p>
           
           <div className="space-y-6">
-            {Object.entries(t.raw('approaches.methods')).map(([key, method]: [string, any]) => (
+            {resourceEntries(t.raw('approaches.methods')).map(([key, method]) => (
               <div key={key} className="p-6 border rounded">
                 <h3 className="text-xl mb-3">{method.title}</h3>
                 <p className="text-gray-600 mb-4">{method.description}</p>
-                <ul className="list-disc pl-5 text-gray-600">
-                  {method.steps.map((step: string, index: number) => (
+                <ul className="list-disc ps-5 text-gray-600">
+                  {method.steps?.map((step: string, index: number) => (
                     <li key={index}>{step}</li>
                   ))}
                 </ul>
@@ -64,12 +70,12 @@ export default function ConflictResolutionPage({ params: { locale } }: { params:
           <p className="text-gray-600 mb-8">{t('skills.description')}</p>
           
           <div className="space-y-6">
-            {Object.entries(t.raw('skills.list')).map(([key, skill]: [string, any]) => (
+            {resourceEntries(t.raw('skills.list')).map(([key, skill]) => (
               <div key={key} className="p-6 border rounded">
                 <h3 className="text-xl mb-3">{skill.title}</h3>
                 <p className="text-gray-600 mb-4">{skill.description}</p>
-                <ul className="list-disc pl-5 text-gray-600">
-                  {skill.tips.map((tip: string, index: number) => (
+                <ul className="list-disc ps-5 text-gray-600">
+                  {skill.tips?.map((tip: string, index: number) => (
                     <li key={index}>{tip}</li>
                   ))}
                 </ul>
@@ -84,12 +90,12 @@ export default function ConflictResolutionPage({ params: { locale } }: { params:
           <p className="text-gray-600 mb-8">{t('practice.description')}</p>
           
           <div className="grid md:grid-cols-3 gap-6">
-            {Object.entries(t.raw('practice.steps')).map(([key, step]: [string, any]) => (
+            {resourceEntries(t.raw('practice.steps')).map(([key, step]) => (
               <div key={key} className="p-6 border rounded">
                 <h3 className="text-xl mb-3">{step.title}</h3>
                 <p className="text-gray-600 mb-4">{step.description}</p>
-                <ul className="list-disc pl-5 text-gray-600">
-                  {step.list.map((item: string, index: number) => (
+                <ul className="list-disc ps-5 text-gray-600">
+                  {step.list?.map((item: string, index: number) => (
                     <li key={index}>{item}</li>
                   ))}
                 </ul>

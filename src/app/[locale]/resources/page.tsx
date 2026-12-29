@@ -1,9 +1,14 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function ResourcesPage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('Resources.title', 'Resources.introduction');
+
+export default function ResourcesPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('Resources');
 
   return (

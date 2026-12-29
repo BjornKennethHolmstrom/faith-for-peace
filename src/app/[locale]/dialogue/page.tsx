@@ -1,8 +1,13 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function DialoguePage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('Dialogue.title', 'Dialogue.introduction');
+
+export default function DialoguePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('Dialogue');
 
   return (
@@ -25,19 +30,19 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
               <h3 className="text-xl mb-4">{t('principles.core.title')}</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.core.respect')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.core.listen')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.core.openMind')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.core.learn')}</span>
                 </li>
               </ul>
@@ -48,19 +53,19 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
               <h3 className="text-xl mb-4">{t('principles.guidelines.title')}</h3>
               <ul className="space-y-3 text-gray-600">
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.guidelines.speak')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.guidelines.ask')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.guidelines.share')}</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="me-2">•</span>
                   <span>{t('principles.guidelines.reflect')}</span>
                 </li>
               </ul>
@@ -93,7 +98,7 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <h4 className="font-medium mb-2">{t('engage.local.starting.title')}</h4>
-                  <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                  <ul className="list-disc ps-5 space-y-2 text-gray-600">
                     <li>{t('engage.local.starting.find')}</li>
                     <li>{t('engage.local.starting.invite')}</li>
                     <li>{t('engage.local.starting.space')}</li>
@@ -101,7 +106,7 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
                 </div>
                 <div>
                   <h4 className="font-medium mb-2">{t('engage.local.topics.title')}</h4>
-                  <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                  <ul className="list-disc ps-5 space-y-2 text-gray-600">
                     <li>{t('engage.local.topics.shared')}</li>
                     <li>{t('engage.local.topics.practices')}</li>
                     <li>{t('engage.local.topics.peace')}</li>
@@ -135,7 +140,7 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
             <div className="grid md:grid-cols-2 gap-6">
               <div>
                 <h3 className="text-xl mb-3">{t('resources.topics.title')}</h3>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('resources.topics.faith')}</li>
                   <li>{t('resources.topics.peace')}</li>
                   <li>{t('resources.topics.wisdom')}</li>
@@ -144,7 +149,7 @@ export default function DialoguePage({ params: { locale } }: { params: { locale:
               </div>
               <div>
                 <h3 className="text-xl mb-3">{t('resources.questions.title')}</h3>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('resources.questions.meaning')}</li>
                   <li>{t('resources.questions.practices')}</li>
                   <li>{t('resources.questions.peace')}</li>

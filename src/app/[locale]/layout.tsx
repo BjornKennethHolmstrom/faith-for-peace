@@ -1,7 +1,7 @@
 import { Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { NextIntlClientProvider } from 'next-intl'
-import { unstable_setRequestLocale } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { locales, isValidLocale, isRtlLocale } from '@/config/i18n'
@@ -13,27 +13,27 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
 
-export function generateMetadata({ params: { locale } }: { params: { locale: string } }) {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'Index' })
+
   return {
-    title: 'faith for peace',
-    description: 'Uniting spiritual traditions and beliefs in the pursuit of global peace',
-    icons: {
-      icon: [
-        { url: '/faith-for-peace-heart-with-rays.svg', type: 'image/svg+xml' },
-      ],
-    },
+    title: { default: 'faith for peace', template: '%s | faith for peace' },
+    description: t('subtitle'),
   }
 }
 
 export default async function LocaleLayout({
   children,
-  params: { locale }
+  params
 }: {
   children: React.ReactNode
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await params
+
   // Enable static rendering
-  unstable_setRequestLocale(locale)
+  setRequestLocale(locale)
 
   // Validate the locale
   if (!isValidLocale(locale)) notFound()
@@ -41,7 +41,7 @@ export default async function LocaleLayout({
   let messages
   try {
     messages = (await import(`../../../messages/${locale}.json`)).default
-  } catch (error) {
+  } catch {
     notFound()
   }
 

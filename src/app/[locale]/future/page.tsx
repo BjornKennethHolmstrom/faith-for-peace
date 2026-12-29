@@ -1,9 +1,14 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function FuturePage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('Future.title', 'Future.introduction');
+
+export default function FuturePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('Future');
 
   return (
@@ -27,7 +32,7 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
               <div className="p-6 border rounded">
                 <h3 className="text-xl mb-4">{t('inheritance.trust.title')}</h3>
                 <p className="text-gray-600 mb-4">{t('inheritance.trust.description')}</p>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('inheritance.trust.peace')}</li>
                   <li>{t('inheritance.trust.environment')}</li>
                   <li>{t('inheritance.trust.wisdom')}</li>
@@ -37,7 +42,7 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
               <div className="p-6 border rounded">
                 <h3 className="text-xl mb-4">{t('inheritance.rights.title')}</h3>
                 <p className="text-gray-600 mb-4">{t('inheritance.rights.description')}</p>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('inheritance.rights.stability')}</li>
                   <li>{t('inheritance.rights.nature')}</li>
                   <li>{t('inheritance.rights.opportunities')}</li>
@@ -73,7 +78,7 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-4">{t('cosmic.earth.title')}</h3>
               <p className="text-gray-600 mb-4">{t('cosmic.earth.description')}</p>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('cosmic.earth.climate')}</li>
                 <li>{t('cosmic.earth.biodiversity')}</li>
                 <li>{t('cosmic.earth.resources')}</li>
@@ -83,7 +88,7 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-4">{t('cosmic.space.title')}</h3>
               <p className="text-gray-600 mb-4">{t('cosmic.space.description')}</p>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('cosmic.space.exploration')}</li>
                 <li>{t('cosmic.space.challenges')}</li>
                 <li>{t('cosmic.space.unity')}</li>
@@ -101,11 +106,11 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
               <h3 className="text-xl mb-4">{t('building.education.title')}</h3>
               <p className="text-gray-600 mb-4">{t('building.education.description')}</p>
               <div className="grid md:grid-cols-2 gap-4">
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('building.education.knowledge')}</li>
                   <li>{t('building.education.values')}</li>
                 </ul>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('building.education.skills')}</li>
                   <li>{t('building.education.wisdom')}</li>
                 </ul>
@@ -117,11 +122,11 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
               <h3 className="text-xl mb-4">{t('building.peace.title')}</h3>
               <p className="text-gray-600 mb-4">{t('building.peace.description')}</p>
               <div className="grid md:grid-cols-2 gap-4">
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('building.peace.dialogue')}</li>
                   <li>{t('building.peace.systems')}</li>
                 </ul>
-                <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                <ul className="list-disc ps-5 space-y-2 text-gray-600">
                   <li>{t('building.peace.cooperation')}</li>
                   <li>{t('building.peace.justice')}</li>
                 </ul>
@@ -134,7 +139,7 @@ export default function FuturePage({ params: { locale } }: { params: { locale: s
         <section className="text-center bg-gray-50 p-8 rounded">
           <h2 className="text-2xl mb-4">{t('action.title')}</h2>
           <p className="text-gray-600 mb-6">{t('action.description')}</p>
-          <div className="space-x-4">
+          <div className="flex flex-wrap justify-center gap-4">
             <a
               href="https://discord.gg/yQ76qBguMF"
               target="_blank"

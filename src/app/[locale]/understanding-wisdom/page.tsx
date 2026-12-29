@@ -1,9 +1,14 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function UnderstandingWisdom({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export const generateMetadata = pageMetadata('UnderstandingWisdom.title', 'UnderstandingWisdom.introduction');
+
+export default function UnderstandingWisdom({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('UnderstandingWisdom');
 
   return (
@@ -28,11 +33,11 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
             <div className="p-6 border rounded bg-gray-50">
               <h3 className="text-xl mb-4 font-medium">{t('quotes.ancient.title')}</h3>
               <div className="space-y-4">
-                <blockquote className="pl-4 border-l-2 border-gray-300">
+                <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.ancient.buddhist')}</p>
                   <cite className="text-sm text-gray-500">— The Dhammapada</cite>
                 </blockquote>
-                <blockquote className="pl-4 border-l-2 border-gray-300">
+                <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.ancient.laoTzu')}</p>
                   <cite className="text-sm text-gray-500">— Lao Tzu</cite>
                 </blockquote>
@@ -43,11 +48,11 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
             <div className="p-6 border rounded bg-gray-50">
               <h3 className="text-xl mb-4 font-medium">{t('quotes.modern.title')}</h3>
               <div className="space-y-4">
-                <blockquote className="pl-4 border-l-2 border-gray-300">
+                <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.modern.schweitzer')}</p>
                   <cite className="text-sm text-gray-500">— Albert Schweitzer</cite>
                 </blockquote>
-                <blockquote className="pl-4 border-l-2 border-gray-300">
+                <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.modern.carson')}</p>
                   <cite className="text-sm text-gray-500">— Rachel Carson</cite>
                 </blockquote>
@@ -94,12 +99,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.judaism.title')}</h4>
                     <p className="text-gray-600 mb-4">{t('traditions.abrahamic.judaism.insight')}</p>
                   </div>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.judaism.quote1')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.judaism.quote1')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.judaism.source1')}</cite>
                   </blockquote>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.judaism.quote2')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.judaism.quote2')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.judaism.source2')}</cite>
                   </blockquote>
                 </div>
@@ -110,12 +115,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.christianity.title')}</h4>
                     <p className="text-gray-600 mb-4">{t('traditions.abrahamic.christianity.insight')}</p>
                   </div>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.christianity.quote1')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.christianity.quote1')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.christianity.source1')}</cite>
                   </blockquote>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.christianity.quote2')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.christianity.quote2')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.christianity.source2')}</cite>
                   </blockquote>
                 </div>
@@ -126,12 +131,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
                     <h4 className="font-medium mb-2">{t('traditions.abrahamic.islam.title')}</h4>
                     <p className="text-gray-600 mb-4">{t('traditions.abrahamic.islam.insight')}</p>
                   </div>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.islam.quote1')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.islam.quote1')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.islam.source1')}</cite>
                   </blockquote>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.abrahamic.islam.quote2')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.abrahamic.islam.quote2')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.abrahamic.islam.source2')}</cite>
                   </blockquote>
                 </div>
@@ -149,12 +154,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
                     <h4 className="font-medium mb-2">{t('traditions.eastern.buddhism.title')}</h4>
                     <p className="text-gray-600 mb-4">{t('traditions.eastern.buddhism.insight')}</p>
                   </div>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.buddhism.quote1')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.eastern.buddhism.quote1')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.eastern.buddhism.source1')}</cite>
                   </blockquote>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.buddhism.quote2')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.eastern.buddhism.quote2')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.eastern.buddhism.source2')}</cite>
                   </blockquote>
                 </div>
@@ -165,12 +170,12 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
                     <h4 className="font-medium mb-2">{t('traditions.eastern.hinduism.title')}</h4>
                     <p className="text-gray-600 mb-4">{t('traditions.eastern.hinduism.insight')}</p>
                   </div>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.hinduism.quote1')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.eastern.hinduism.quote1')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.eastern.hinduism.source1')}</cite>
                   </blockquote>
-                  <blockquote className="border-l-2 border-gray-300 pl-4">
-                    <p className="text-gray-600 mb-2">"{t('traditions.eastern.hinduism.quote2')}"</p>
+                  <blockquote className="border-s-2 border-gray-300 ps-4">
+                    <p className="text-gray-600 mb-2">&quot;{t('traditions.eastern.hinduism.quote2')}&quot;</p>
                     <cite className="text-sm text-gray-500">— {t('traditions.eastern.hinduism.source2')}</cite>
                   </blockquote>
                 </div>
@@ -264,7 +269,7 @@ export default function UnderstandingWisdom({ params: { locale } }: { params: { 
         <section className="text-center bg-gray-50 p-8 rounded">
           <h2 className="text-2xl mb-4">{t('action.title')}</h2>
           <p className="text-gray-600 mb-6">{t('action.description')}</p>
-          <div className="space-x-4">
+          <div className="flex flex-wrap justify-center gap-4">
             <Link href={`/${locale}/dialogue`} className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors">
               {t('action.dialogue')}
             </Link>
