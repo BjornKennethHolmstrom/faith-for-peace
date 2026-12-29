@@ -1,102 +1,91 @@
 {
   "Index": {
-    "title": "Tro för fred",
-    "subtitle": "Andliga traditioner och trosuppfattningar i strävan efter global fred",
+    "subtitle": "Vi behöver inte tro på samma saker för att bry oss om varandra. Över gränserna mellan religioner, livsåskådningar och sätt att leva kan vi lära oss att leva med våra olikheter och arbeta tillsammans för fred.",
     "cards": {
       "understandingWisdom": {
         "title": "Förståelse & visdom",
-        "description": "Utforska fred genom läror och insikter från olika religioner och trosuppfattningar",
-        "button": "Läs Mer"
+        "description": "Läror om fred från olika religioner och filosofier, och de svårare frågor de väcker",
+        "button": "Utforska"
       },
       "dialogue": {
         "title": "Dialog",
-        "description": "Delta i samtal och anslut till andra som söker fred",
-        "button": "Delta"
+        "description": "Möt olikheter med nyfikenhet och mod",
+        "button": "Öva dialog"
+      },
+      "resources": {
+        "title": "Resurser",
+        "description": "Praktiska guider om dialog, konflikter, reflektion och fred",
+        "button": "Hitta en guide"
       },
       "action": {
         "title": "Agera",
-        "description": "Hitta sätt att bidra till fred genom din tro eller dina övertygelser",
-        "button": "Kom Igång"
+        "description": "Ta med freden in i dina relationer och din gemenskap",
+        "button": "Kom igång"
       }
     },
     "purpose": {
-      "title": "Vår gemensamma målsättning",
-      "description": "Tillsammans kan vi överbrygga klyftor och skapa varaktig fred genom förståelse och respekt för alla andliga vägar och övertygelser."
-    }
+      "title": "Enhet utan likriktning",
+      "description": "Vi kan hålla fast vid vår egen övertygelse utan att andra måste dela den. Vi kan vara oense om livets största frågor och ändå värna varandras värdighet."
+    },
+    "tagline": "Många vägar. En gemensam värld.",
+    "welcome": "Här är alla välkomna, oavsett tro eller avsaknad av tro."
   },
   "Navigation": {
-    "message": "Förenar religioner och trosuppfattningar för en fredlig värld",
+    "message": "Att leva i fred med våra olikheter",
     "understandingWisdom": "Förståelse & visdom",
     "dialogue": "Dialog",
     "future": "Framtid",
     "resources": "Resurser",
     "takeAction": "Agera",
-    "joinDiscord": "Gå med i Discord"
+    "about": "Om sidan"
   },
   "UnderstandingWisdom": {
-    "title": "Förståelse & Visdom",
-    "introduction": "Genom mänsklighetens historia har andliga och filosofiska traditioner erbjudit djupa insikter om fred, enhet och vår gemensamma mänsklighet. Här utforskar vi dessa tidlösa lärdomar och deras relevans för vår strävan efter fred.",
-    
+    "title": "Förståelse & visdom",
+    "introduction": "Religiösa och filosofiska traditioner har mycket att säga om fred. De säger inte alla samma sak, och ingen tradition talar med en enda röst. Här är några av deras läror, och några av de svårare frågorna.",
     "quotes": {
-      "sagan": "'Kosmos finns inom oss. Vi är gjorda av stjärnstoff. Vi är universums sätt att lära känna sig själv.' — Carl Sagan",
-      "einstein": "'Fred kan inte bevaras med våld; den kan endast uppnås genom förståelse.' — Albert Einstein",
+      "sagan": "”Kosmos finns också inom oss. Vi är gjorda av stjärnstoff. Vi är ett sätt för kosmos att lära känna sig självt.” — Carl Sagan, Cosmos (1980)",
+      "einstein": "”Fred kan inte upprätthållas med våld. Den kan bara nås genom förståelse.” — Albert Einstein, tal i New York (1930)",
       "ancient": {
-        "title": "Forntida Visdom",
+        "title": "Forntida visdom",
         "buddhist": "Bättre än tusen tomma ord är ett ord som bringar fred.",
-        "laoTzu": "Om det ska bli fred i världen måste det vara fred i nationerna. Om det ska bli fred i nationerna måste det vara fred i städerna..."
+        "laoTzu": "Vapen är olycksbringande redskap, inte den ädles redskap. Den ädle använder dem bara när inget annat val finns, och sätter stillheten högst.",
+        "buddhistSource": "Dhammapada 100",
+        "laoTzuSource": "Tao Te Ching 31"
       },
       "modern": {
-        "title": "Moderna Insikter",
+        "title": "Moderna insikter",
         "schweitzer": "Etik är inget annat än vördnad för livet.",
-        "carson": "De som betraktar jordens skönhet finner styrka som varar livet ut."
-      }
-    },
-
-    "science": {
-      "title": "Vetenskapliga Perspektiv",
-      "description": "Modern vetenskap avslöjar djupa kopplingar mellan forntida visdom och vår förståelse av verkligheten, mänskligheten och medvetandet.",
-      "neuroscience": {
-        "title": "Fredens Neurovetenskap",
-        "description": "Forskning visar hur meditation och medkänsla bokstavligen omformar våra hjärnor och ökar vår förmåga till empati och fredligt beteende."
+        "carson": "De som betraktar jordens skönhet finner styrka som varar livet ut.",
+        "schweitzerSource": "Albert Schweitzer, Kultur och etik",
+        "carsonSource": "Rachel Carson, The Sense of Wonder"
       },
-      "physics": {
-        "title": "Kvantförbindelser",
-        "description": "Kvantfysiken visar oss ett djupt sammankopplat universum, där separation är en illusion och allt existerar i ett nätverk av relationer."
-      },
-      "ecology": {
-        "title": "Ekologisk Visdom",
-        "description": "Miljövetenskapen visar hur fred med naturen är oskiljaktig från fred mellan folk, eftersom vi delar en levande jord."
-      }
+      "note": "Översättningar av gamla texter skiljer sig åt. Slå gärna upp källan och läs orden i sitt sammanhang."
     },
     "unity": {
-      "title": "Enhet i Mångfald",
-      "description": "Medan varje tradition erbjuder unika perspektiv och praktiker, delar de anmärkningsvärda likheter i sina djupaste insikter om fred, medkänsla och mänsklig potential.",
+      "title": "Enhet i mångfald",
+      "description": "Ibland möts traditionerna i vad de säger om fred och medkänsla. De skiljer sig också åt, ibland på djupet, i synen på Gud, jaget, världen och vad ett gott liv är. Vi kan lära oss av båda delarna.",
       "commonGround": {
-        "title": "Vår Gemensamma Grund",
-        "description": "Varje stor tradition erkänner människolivets inneboende värdighet, vikten av medkänsla och möjligheten till personlig och kollektiv förändring."
+        "title": "Där många möts",
+        "description": "Många traditioner hedrar människolivets värdighet, värdesätter medkänsla och tror att människor och samhällen kan förändras. Hur de förklarar och lever detta varierar."
       },
       "uniquePerspectives": {
-        "title": "Unika Vägar till Fred",
-        "description": "Mångfalden av tillvägagångssätt för fred berikar vår förståelse och erbjuder flera vägar till att läka konflikter och främja harmoni."
+        "title": "Där de skiljer sig åt",
+        "description": "Skillnaderna är inte misstag som ska slätas över. De kan visa oss frågor som vår egen tradition inte har ställt."
       }
     },
-
     "traditions": {
-      "title": "Världens Traditioners Visdom",
-      
+      "title": "Röster från olika traditioner",
       "abrahamic": {
         "title": "Abrahamitiska traditioner",
-        "description": "Judendomen, kristendomen och islam delar djupa rötter och gemensamma värderingar, där var och en erbjuder unika insikter om fred och mänsklig värdighet.",
-        
+        "description": "Judendomen, kristendomen och islam har djupa gemensamma rötter, och skiljer sig också åt på viktiga sätt.",
         "judaism": {
           "title": "Judendom",
-          "insight": "Lär ut tikkun olam—ansvaret att hela och reparera världen genom rättvisa, medkänsla och rättfärdigt handlande.",
+          "insight": "Många judar talar i dag om tikkun olam, att laga världen genom rättvisa, medkänsla och goda gärningar.",
           "quote1": "Sök freden och följ den.",
-          "source1": "Psalm 34:14",
-          "quote2": "Vem är vis? Den som ser det som håller på att födas.",
-          "source2": "Talmud"
+          "source1": "Psaltaren 34:15",
+          "quote2": "Hör till Arons lärjungar: älska freden och sök freden, älska människorna och för dem närmare Toran.",
+          "source2": "Hillel, Mishna, Avot 1:12"
         },
-        
         "christianity": {
           "title": "Kristendom",
           "insight": "Betonar universell kärlek, förlåtelse och hjärtats förvandling som vägar till varaktig fred.",
@@ -105,73 +94,66 @@
           "quote2": "Älska era fiender och be för dem som förföljer er.",
           "source2": "Matteus 5:44"
         },
-        
         "islam": {
           "title": "Islam",
           "insight": "Erbjuder djupa lärdomar om inre fred (salaam), social rättvisa och den mänskliga familjens enhet.",
           "quote1": "Den Barmhärtiges tjänare är de som vandrar ödmjukt på jorden, och när de okunniga tilltalar dem säger de ord av fred.",
           "source1": "Koranen 25:63",
-          "quote2": "Skapa fred mellan er, för fred är sannerligen gott.",
-          "source2": "Profeten Muhammad"
+          "quote2": "Människor! Vi har skapat er av en man och en kvinna, och gjort er till folk och stammar för att ni ska lära känna varandra.",
+          "source2": "Koranen 49:13"
         }
       },
-      
       "eastern": {
         "title": "Österländska traditioner",
         "description": "Buddhistiska, hinduistiska och taoistiska traditioner erbjuder djupa insikter om sinnets natur, verkligheten och harmoniskt leverne.",
-        
         "buddhism": {
           "title": "Buddhism",
           "insight": "Visar hur förståelse för verklighetens sammankopplade natur och odlande av medkänsla leder till fred.",
-          "quote1": "Hat upphör aldrig genom hat, utan endast genom kärlek helas det. Detta är den urgamla och eviga lagen.",
-          "source1": "Dhammapada",
-          "quote2": "Fred kommer inifrån. Sök den inte utanför.",
-          "source2": "tillskrivet Buddha"
+          "quote1": "Hat upphör aldrig genom hat. Det upphör bara när hatet släpps. Detta är en urgammal lag.",
+          "source1": "Dhammapada 5",
+          "quote2": "Seger föder hat, för den besegrade lever i smärta. Den fridfulle lever lycklig och har lämnat både seger och nederlag bakom sig.",
+          "source2": "Dhammapada 201"
         },
-        
         "hinduism": {
           "title": "Hinduism",
           "insight": "Lär ut ahimsa (icke-våld) och erkännandet av gudomlig närvaro i alla varelser.",
-          "quote1": "Det finns ingen högre religion än Sanning. Det finns ingen dharma högre än Ahimsa (icke-våld).",
-          "source1": "Mahatma Gandhi",
-          "quote2": "Världen är min familj.",
-          "source2": "Upanishaderna (Vasudhaiva Kutumbakam)"
+          "quote1": "Icke-våld är den högsta dharman.",
+          "source1": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)",
+          "quote2": "Hela världen är en enda familj.",
+          "source2": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
         },
-        
         "taoism": {
           "title": "Taoism",
           "insight": "Visar hur anpassning till naturlig harmoni och balans bringar fred till individer och samhällen."
         }
       },
-
       "indigenous": {
-        "title": "Ursprungsfolkens Visdom",
-        "description": "Ursprungsfolkens traditioner världen över erbjuder djupa lärdomar om att leva i harmoni med varandra och den naturliga världen.",
+        "title": "Urfolks traditioner",
+        "description": "Det finns tusentals urfolk, vart och ett med sina egna traditioner. De utgör inte en enda världsbild, men många delar en stark känsla av ansvar för mark, gemenskap och förfäder.",
         "connection": {
-          "title": "Heliga Förbindelser",
-          "insight": "Betonar allt livs sammankoppling och vikten av att upprätthålla harmoni med den naturliga världen och förfädernas visdom."
+          "title": "Levande relationer",
+          "insight": "I många av dessa traditioner är mark, djur och förfäder släktingar att ta hand om, snarare än resurser att använda."
         }
       },
-
       "modern": {
-        "title": "Moderna Perspektiv",
+        "title": "Moderna perspektiv",
         "description": "Samtida filosofiska och vetenskapliga insikter kompletterar traditionell visdom med ny förståelse.",
         "humanism": {
-          "title": "Sekulär Humanism",
+          "title": "Sekulär humanism",
           "insight": "Bekräftar mänsklig värdighet, förnuft och etiskt beteende som grunder för fred utan att kräva övernaturliga övertygelser."
         },
         "science": {
-          "title": "Vetenskapliga Insikter",
-          "insight": "Avslöjar våra djupa biologiska kopplingar och den naturliga grunden för samarbete och empati."
+          "title": "Vetenskapliga insikter",
+          "insight": "Forskning tyder på att samarbete och empati har djupa rötter i den mänskliga naturen. Det har även rivalitet och aggression."
         }
-      }
+      },
+      "note": "Det här är korta introduktioner, och många traditioner saknas. Människor inom varje tradition förstår den på olika sätt. <report>Berätta för mig om något är fel eller saknas.</report>"
     },
-
     "principles": {
-      "title": "Universella Principer",
+      "title": "Gemensamma etiska strävanden",
       "interconnectedness": {
         "title": "Sammankoppling",
-        "description": "Alla traditioner erkänner att vi existerar i ett nätverk av relationer—med varandra, med naturen och med den större verklighet som omger oss alla."
+        "description": "Många traditioner ser människan som en del av en väv av relationer: med varandra, med naturen och ofta med något större."
       },
       "compassion": {
         "title": "Medkänsla",
@@ -186,37 +168,60 @@
         "description": "Personlig och kollektiv förändring är möjlig genom medveten ansträngning, visdomspraktiker och hängivenhet till högre ideal."
       }
     },
-
     "practices": {
-      "title": "Kontemplativa Praktiker",
+      "title": "Kontemplativa praktiker",
       "description": "Genom traditionerna har kontemplativa praktiker utvecklats för att odla fred, visdom och förståelse. Dessa praktiker förblir kraftfulla verktyg för personlig och kollektiv förvandling.",
       "meditation": {
         "title": "Meditation",
         "description": "Praktiken att stilla sinnet och öppna hjärtat låter oss se vår gemensamma mänsklighet och odla inre fred."
       },
       "prayer": {
-        "title": "Bön & Reflektion",
+        "title": "Bön & reflektion",
         "description": "Vare sig genom traditionella böner eller personlig reflektion, näring av djupare mening främjar visdom och medkänsla."
       },
       "service": {
-        "title": "Osjälvisk Tjänst",
+        "title": "Osjälvisk tjänst",
         "description": "Aktivt engagemang i att hjälpa andra och tjäna samhället är ett praktiskt uttryck för visdom och en väg till fred."
       }
     },
-
     "action": {
-      "title": "Vandra Vägen Tillsammans",
-      "description": "Förståelse och visdom måste leda till handling. Följ med oss i att ge liv åt dessa tidlösa lärdomar i fredens tjänst.",
-      "dialogue": "Delta i Dialogen",
-      "join": "Ta Till Handling"
+      "title": "Vandra vägen tillsammans",
+      "description": "Visdom blir verklig i hur vi behandlar varandra.",
+      "dialogue": "Öva dialog",
+      "join": "Ta till handling"
+    },
+    "divides": {
+      "title": "När tron delar oss",
+      "description": "Tron har gett människor medkänsla, mod och styrka att stå upp mot orättvisor. Den har också varit bunden till makt, rädsla, utestängning och våld. Båda hör till historien.",
+      "items": [
+        {
+          "title": "Tillhörighet",
+          "description": "En gemensam tro kan ge oss ett hem. När blir ”vi” till ”vi, och inte de”?"
+        },
+        {
+          "title": "Rädsla för förlust",
+          "description": "Människor kan vara rädda att deras kultur eller tradition håller på att försvinna. Den rädslan förtjänar att bli hörd. Den kan också användas för att vända människor mot varandra."
+        },
+        {
+          "title": "Makt",
+          "description": "Religiös auktoritet och politisk makt har ofta stöttat varandra. Vem vinner på att en konflikt kallas helig?"
+        },
+        {
+          "title": "Övertygelse och tvång",
+          "description": "Att tro på något av hela sitt hjärta är en sak. Att tvinga på någon annan sin tro är en annan."
+        },
+        {
+          "title": "Mod inifrån",
+          "description": "I många traditioner har troende själva utmanat våld som utövas i deras tros namn. Ofta får de betala ett högt pris för det."
+        }
+      ]
     }
   },
   "Dialogue": {
     "title": "Dialog",
-    "introduction": "Dialog mellan olika trosuppfattningar och övertygelser är avgörande för fred. Genom respektfulla samtal och djupt lyssnande upptäcker vi vår gemensamma mänsklighet och visdom.",
-    
+    "introduction": "Dialog kräver inte att vi är överens. Den kräver att vi lyssnar tillräckligt väl för att förstå, och att vi är ärliga om vad som skiljer oss åt.",
     "principles": {
-      "title": "Dialogens Principer",
+      "title": "Dialogens principer",
       "core": {
         "title": "Grundprinciper",
         "respect": "Hedra varje persons övertygelser och erfarenheter",
@@ -225,26 +230,30 @@
         "learn": "Sök att lära snarare än att övertyga"
       },
       "guidelines": {
-        "title": "Riktlinjer för Dialog",
+        "title": "Riktlinjer för dialog",
         "speak": "Tala utifrån personlig erfarenhet och förståelse",
         "ask": "Ställ frågor med genuin nyfikenhet",
         "share": "Dela visdom medan du respekterar olikheter",
         "reflect": "Ta tid att reflektera innan du svarar"
+      },
+      "hard": {
+        "title": "När det blir svårt",
+        "items": [
+          "Att förstå någon är inte samma sak som att hålla med",
+          "Att respektera en människa betyder inte att man godtar varje tro eller handling",
+          "Det är rimligt att kritisera en religion eller en idé. Det är inte rimligt att avhumanisera människor",
+          "Ingen måste berätta om sin tro, sina erfarenheter eller sina sår",
+          "Vem som helst får lämna ett samtal utan att förklara varför"
+        ]
       }
     },
-
     "engage": {
-      "title": "Sätt att Engagera Sig",
-      "online": {
-        "title": "Gå Med i Vår Online-gemenskap",
-        "description": "Anslut till andra i vår Discord-gemenskap, där vi utforskar visdom över traditionsgränser och arbetar tillsammans för fred.",
-        "button": "Gå Med i Discord-gemenskapen"
-      },
+      "title": "Sätt att engagera sig",
       "local": {
-        "title": "Lokala Dialogcirklar",
+        "title": "Lokala dialogcirklar",
         "description": "Starta eller gå med i dialoggrupper för olika trosuppfattningar i ditt lokalsamhälle.",
         "starting": {
-          "title": "Starta en Grupp",
+          "title": "Starta en grupp",
           "find": "Hitta intresserade personer i ditt område",
           "invite": "Bjud in personer från olika bakgrunder",
           "space": "Skapa ett välkomnande, tryggt utrymme för dialog"
@@ -257,101 +266,101 @@
         }
       },
       "personal": {
-        "title": "Personliga Kontakter",
+        "title": "Personliga kontakter",
         "description": "Bygg djupare förståelse genom personlig dialog.",
         "letters": {
           "title": "Brevutbyte",
           "description": "Överväg att starta ett brev- eller e-postutbyte med någon från en annan trostradition. Detta möjliggör eftertänksamt, djupgående utbyte av perspektiv."
         },
         "virtual": {
-          "title": "Virtuella Möten",
+          "title": "Virtuella möten",
           "description": "Organisera eller delta i virtuella dialogsessioner för att ansluta till andra över geografiska gränser."
         }
-      }
-    },
-
-    "resources": {
-      "title": "Dialogresurser",
-      "topics": {
-        "title": "Diskussionsämnen",
-        "faith": "Trons roll i det moderna livet",
-        "peace": "Bygga fred genom förståelse",
-        "wisdom": "Dela visdom över traditionsgränser",
-        "practices": "Andliga praktiker och deras effekter"
       },
-      "questions": {
-        "title": "Reflektionsfrågor",
-        "meaning": "Vad ger livet mening och syfte?",
-        "practices": "Hur hjälper våra praktiker oss att växa?",
-        "peace": "Vad betyder fred i vår tradition?",
-        "future": "Hur kan vi bygga en fredlig framtid tillsammans?"
+      "find": {
+        "title": "Hitta en interreligiös grupp",
+        "description": "De här organisationerna för samman människor med olika tro och övertygelser (på engelska):",
+        "items": [
+          "<uri>United Religions Initiative</uri>: ett världsomspännande nätverk av lokala interreligiösa grupper",
+          "<rfp>Religions for Peace</rfp>: samlar religiösa ledare för att arbeta för fred",
+          "<pwr>Parliament of the World's Religions</pwr>: möten och lärande mellan traditioner"
+        ]
       }
     },
-
+    "resources": {
+      "questions": {
+        "title": "Frågor för dialog",
+        "description": "Använd dem i en liten grupp, eller fundera på dem själv. Hoppa över frågor som du inte vill svara på.",
+        "items": [
+          "Vad betyder fred för dig personligen?",
+          "Vad är du rädd att förlora om din gemenskap förändras?",
+          "Vad har din tradition, eller din uppväxt, lärt dig om människor utanför den?",
+          "När har mötet med en annan människa förändrat vad du trodde?",
+          "Vilka av våra olikheter kommer kanske aldrig att lösas?",
+          "Vad kan vi göra tillsammans ändå?"
+        ]
+      }
+    },
     "cta": {
-      "title": "Börja Dialogen",
-      "description": "Varje samtal är ett steg mot större förståelse och fred. Följ med oss i detta viktiga arbete.",
-      "button": "Gå Med i Vår Gemenskap"
+      "title": "Börja dialogen",
+      "description": "Du behöver ingen särskild plats eller plattform. Ett ärligt samtal är en bra början.",
+      "button": "Öppna dialogguiden"
     }
   },
   "Future": {
-    "title": "Vår Framtid",
+    "title": "Vår framtid",
     "introduction": "Mänsklighetens framtid vilar i våra händer. Genom fred och visdom kan vi skapa en värld värdig våra barn och frigöra mänsklighetens enorma potential.",
-
     "inheritance": {
-      "title": "Våra Barns Arv",
+      "title": "Våra barns arv",
       "description": "Varje generation ärver världen från sina förfäder och lånar den från sina barn. Våra val idag formar den värld de kommer att leva i imorgon.",
       "trust": {
-        "title": "Heligt Förtroende",
+        "title": "Heligt förtroende",
         "description": "Vi är väktare av jorden och dess framtid, anförtrodda att bevara och vårda livet för kommande generationer.",
         "peace": "En värld fri från krigets börda",
         "environment": "En frisk och blomstrande planet",
         "wisdom": "Mänsklighetens samlade visdom"
       },
       "rights": {
-        "title": "Deras Rättigheter",
+        "title": "Deras rättigheter",
         "description": "Framtida generationer har grundläggande rättigheter som vi måste skydda genom våra handlingar idag.",
         "stability": "Rätten till fred och stabilitet",
         "nature": "Rätten att uppleva naturens skönhet",
         "opportunities": "Rätten att förverkliga sin potential"
       }
     },
-
     "indigenous": {
-      "title": "De Sju Generationernas Visdom",
-      "description": "Ursprungsbefolkningar lär oss att överväga hur våra beslut påverkar sju generationer framåt - ungefär 150 år in i framtiden.",
+      "title": "Sju generationer",
+      "description": "Haudenosaunee, ett förbund av nationer i Nordamerika, har en princip om att väga in hur beslut påverkar den sjunde generationen framåt. Andra urfolk har sina egna sätt att tänka om ansvar över tid.",
       "generations": {
-        "title": "Långsiktigt Tänkande",
+        "title": "Långsiktigt tänkande",
         "description": "Genom att ta hänsyn till den avlägsna framtiden i våra nuvarande val, odlar vi visdom och ansvar som överskrider omedelbara bekymmer."
       },
       "harmony": {
-        "title": "Leva i Harmoni",
-        "description": "Ursprungsbefolkningars visdom visar oss hur vi kan leva i balans med naturen och varandra, för att säkerställa en hållbar framtid för allt liv."
+        "title": "Omsorg om marken",
+        "description": "Många urfolk har tagit hand om sina marker under mycket lång tid, och många kämpar fortfarande för rätten att göra det. Att lyssna på dem är också en fråga om rättvisa."
       }
     },
-
     "cosmic": {
-      "title": "Jorden och Bortom",
+      "title": "Jorden och bortom",
       "earth": {
-        "title": "Planetärt Förvaltarskap",
+        "title": "Planetärt förvaltarskap",
         "description": "Vårt främsta ansvar är att ta hand om jorden, vårt enda hem och grunden för vår framtid.",
         "climate": "Hantera klimatförändringarna och miljöutmaningarna",
         "biodiversity": "Skydda och återställa jordens biologiska mångfald",
         "resources": "Hantera resurser hållbart för framtida generationer"
       },
       "space": {
-        "title": "Kosmisk Potential",
+        "title": "Kosmisk potential",
         "description": "När vi blickar mot stjärnorna måste vi komma ihåg att fred på jorden är avgörande för att förverkliga vår kosmiska potential.",
         "exploration": "Fredlig utforskning av rymden och nya gränser",
         "challenges": "Förbereda oss för okända kosmiska utmaningar",
         "unity": "Utvecklas som en enad mänsklig art"
       }
     },
-
     "building": {
-      "title": "Bygga Morgondagen",
+      "title": "Bygga morgondagen",
       "education": {
-        "title": "Utbildning och Visdom",
+        "title": "Utbildning och visdom",
         "description": "Förbereda framtida generationer med kunskap, värderingar och färdigheter för att bygga en fredlig värld.",
         "knowledge": "Dela kunskap mellan kulturer",
         "values": "Lära ut fred och förståelse",
@@ -359,7 +368,7 @@
         "wisdom": "Föra vidare förfäders visdom"
       },
       "peace": {
-        "title": "Hållbar Fred",
+        "title": "Hållbar fred",
         "description": "Att skapa varaktig fred kräver att vi bygger starka grunder idag.",
         "dialogue": "Främja pågående dialog",
         "systems": "Bygga fredsstödjande system",
@@ -367,118 +376,46 @@
         "justice": "Säkerställa rättvisa och jämlikhet"
       }
     },
-
     "action": {
-      "title": "Forma Framtiden",
-      "description": "Följ med oss i att bygga en fredlig, hållbar framtid för alla kommande generationer.",
-      "join": "Gå Med i Vår Gemenskap",
-      "act": "Agera Nu"
-    }
-  },
-  "TakeAction": {
-    "title": "Ta Till Handling",
-    "introduction": "Varje resa mot fred börjar med individuella steg. Här är praktiska sätt att bidra till fred genom andlig praktik, samhällsengagemang och global handling.",
-    
-    "personal": {
-      "title": "Personlig Praktik",
-      "daily": {
-        "title": "Dagliga Handlingar",
-        "description": "Enkla men kraftfulla praktiker för att odla fred i ditt dagliga liv:",
-        "meditation": "Avsätt tid för meditation eller kontemplativ praktik",
-        "prayer": "Engagera dig i bön eller intentionssättande för fred",
-        "study": "Studera visdomsläror från olika traditioner",
-        "kindness": "Praktisera spontana kärleksgärningar och medkänsla"
-      },
-      "development": {
-        "title": "Personlig Utveckling",
-        "description": "Fördjupa din förståelse och förmåga till fredsbyggande:",
-        "learning": "Lär dig om olika trostraditioner och perspektiv",
-        "reflection": "För dagbok om din fredsresa och insikter",
-        "dialogue": "Öva på djupt lyssnande och fredlig kommunikation",
-        "practice": "Utveckla färdigheter i konfliktlösning"
-      }
+      "title": "Forma framtiden",
+      "description": "Det vi gör i dag blir den värld som någon annan ärver.",
+      "act": "Agera nu"
     },
-
-    "community": {
-      "title": "Samhällsengagemang",
-      "local": {
-        "title": "Lokal Handling",
-        "description": "Sätt att främja fred och förståelse i ditt lokalsamhälle:",
-        "interfaith": "Gå med i eller organisera dialoggrupper mellan trosuppfattningar",
-        "service": "Volontärarbeta för samhällstjänstprojekt",
-        "education": "Stöd fredsutbildningsinitiativ",
-        "support": "Hjälp till att organisera meditations- eller bönecirklar"
-      },
-      "online": {
-        "title": "Online-engagemang",
-        "description": "Anslut och bidra till fredsbyggande i det digitala rummet:",
-        "discussion": "Delta i online-diskussioner om fred",
-        "resources": "Dela visdomsläror och resurser",
-        "sharing": "Dela dina erfarenheter och insikter",
-        "support": "Stöd andra på deras fredsresa"
-      }
-    },
-
-    "global": {
-      "title": "Global Påverkan",
-      "initiatives": {
-        "title": "Stöd Fredsinitiativ",
-        "description": "Bidra till större fredsbyggande insatser:",
-        "organizations": "Stöd fredsbyggande organisationer och projekt",
-        "advocacy": "Förespråka fredliga lösningar på konflikter",
-        "awareness": "Öka medvetenheten om fredsinitiativ"
-      },
-      "education": {
-        "title": "Utbildning och Delning",
-        "description": "Hjälp till att sprida förståelse och visdom:",
-        "teaching": "Dela fredsläror med andra",
-        "writing": "Skriv om fred och andlighet",
-        "media": "Skapa eller dela fredsfrämjande innehåll"
-      }
-    },
-
-    "join": {
-      "title": "Gå Med i Vår Gemenskap",
-      "description": "Anslut till andra som arbetar för fred genom tro och förståelse. Tillsammans kan vi göra skillnad.",
-      "dialogue": "Delta i Dialogen",
-      "discord": "Gå Med i Discord-gemenskapen"
-    }
+    "question": "Vad skulle vi lämna efter oss om vi såg oss själva som förfäder?"
   },
   "Resources": {
     "title": "Resurser",
     "introduction": "Praktiska guider och visdom för att stödja din resa mot fred genom förståelse och dialog.",
-    
     "sections": {
       "dialogueGuide": {
         "title": "Guide för fredsdialog",
         "description": "Lär dig principerna och metoderna för meningsfull dialog mellan tro och övertygelser.",
-        "button": "Börja Lära"
+        "button": "Börja lära"
       },
       "conflictResolution": {
         "title": "Konfliktlösning",
         "description": "Verktyg och tekniker för att lösa konflikter och skapa förståelse.",
-        "button": "Utforska Metoder"
+        "button": "Utforska metoder"
       },
       "meditationReflection": {
-        "title": "Meditation & Reflektion",
+        "title": "Meditation & reflektion",
         "description": "Metoder för att odla inre fred och djupare förståelse.",
-        "button": "Börja Praktisera"
+        "button": "Börja praktisera"
       },
       "peaceStudies": {
         "title": "Fredsstudier",
         "description": "Lär dig av historiska och samtida fredsinitiativ.",
-        "button": "Studera Fred"
+        "button": "Studera fred"
       },
       "peaceTeachings": {
         "title": "Fredsläror",
         "description": "Utforska hur olika traditioner förstår och lär ut fred.",
-        "button": "Upptäck Visdom"
+        "button": "Upptäck visdom"
       }
     },
     "guide": {
       "title": "Guide för fredsdialog",
       "introduction": "Effektiva dialoger mellan olika trosuppfattningar och övertygelser kräver skicklighet, tålamod och förståelse. Denna guide erbjuder praktiska steg och visdom för meningsfulla samtal.",
-      
       "basics": {
         "title": "Dialogens grunder",
         "description": "Grundläggande principer för meningsfull dialog",
@@ -502,7 +439,6 @@
           }
         }
       },
-
       "skills": {
         "title": "Viktiga färdigheter",
         "description": "Praktiska färdigheter för effektiv dialog",
@@ -536,7 +472,6 @@
           }
         }
       },
-
       "challenges": {
         "title": "Vanliga utmaningar",
         "description": "Förstå och hantera vanliga utmaningar i dialog",
@@ -555,7 +490,6 @@
           }
         }
       },
-
       "practice": {
         "title": "Sätta det i praktik",
         "description": "Sätt att använda dialogfärdigheter",
@@ -578,7 +512,6 @@
     "conflictResolution": {
       "title": "Konfliktlösning",
       "introduction": "Lär dig praktiska metoder för att lösa konflikter genom förståelse, kommunikation och samarbete i problemlösning.",
-      
       "understanding": {
         "title": "Förstå konflikt",
         "description": "Innan vi kan lösa konflikter måste vi förstå deras natur och dynamik.",
@@ -590,7 +523,7 @@
           },
           "perspectives": {
             "title": "Olika perspektiv",
-            "description": "Varje part i en konflikt har sitt eget giltiga perspektiv baserat på sina erfarenheter och sin förståelse."
+            "description": "Människor upplever samma konflikt på olika sätt. Att lyssna på alla sidor betyder inte att alla handlingar är lika rätt."
           },
           "emotions": {
             "title": "Känslornas roll",
@@ -602,7 +535,6 @@
           }
         }
       },
-
       "approaches": {
         "title": "Metoder för lösning",
         "description": "Olika metoder för att hantera och lösa konflikter.",
@@ -639,7 +571,6 @@
           }
         }
       },
-
       "skills": {
         "title": "Viktiga färdigheter",
         "description": "Nyckelfärdigheter för att lösa konflikter effektivt.",
@@ -676,7 +607,6 @@
           }
         }
       },
-
       "practice": {
         "title": "Sätta det i praktik",
         "description": "Riktlinjer för att tillämpa färdigheter i konflikthantering i verkliga situationer.",
@@ -712,12 +642,15 @@
             ]
           }
         }
+      },
+      "safety": {
+        "title": "När metoderna inte passar",
+        "text": "De här metoderna passar konflikter där parterna är någorlunda jämbördiga och vill hitta en lösning. De är inte avsedda för övergrepp, hot eller våld. Då kommer säkerheten först, och medling kan göra saken värre. Sök hjälp hos människor som är utbildade för det, till exempel en lokal stödlinje."
       }
     },
     "meditationReflection": {
-      "title": "Meditation & Reflektion",
+      "title": "Meditation & reflektion",
       "introduction": "Upptäck metoder som odlar inre frid och djupare förståelse genom meditation, kontemplation och självreflektion.",
-
       "beginningPractice": {
         "title": "Börja din praktik",
         "description": "Enkla steg för att starta din resa med meditation och reflektion.",
@@ -755,7 +688,6 @@
           }
         }
       },
-
       "practices": {
         "title": "Kärnpraktiker",
         "description": "Olika tillvägagångssätt för meditation och reflektion.",
@@ -778,7 +710,7 @@
               "Börja med självmedkänsla",
               "Utvidga till nära och kära",
               "Inkludera neutrala personer",
-              "Omfatta svåra relationer",
+              "Inkludera personer du har svårt för bara om och när du känner dig redo",
               "Utvidga till alla varelser"
             ]
           },
@@ -794,7 +726,6 @@
           }
         }
       },
-
       "challenges": {
         "title": "Vanliga utmaningar",
         "description": "Förstå och hantera vanliga utmaningar i meditation.",
@@ -831,7 +762,6 @@
           }
         }
       },
-
       "integration": {
         "title": "Daglig integration",
         "description": "Integrera meditation och reflektion i vardagen.",
@@ -867,12 +797,15 @@
             ]
           }
         }
+      },
+      "note": {
+        "title": "I din egen takt",
+        "text": "Alla övningar är frivilliga. Ändra dem, ta en paus eller sluta när du behöver. Meditation kan väcka smärtsamma känslor, särskilt efter trauma. Om det händer, sluta, och överväg att prata med någon du litar på eller någon som arbetar med sådant."
       }
     },
     "peaceStudies": {
       "title": "Fredsstudier",
       "introduction": "Utforska centrala koncept, historiska exempel och moderna metoder för att bygga och upprätthålla fred.",
-
       "foundations": {
         "title": "Grunderna i fred",
         "description": "Förstå de grundläggande koncepten och principerna för fred.",
@@ -895,7 +828,6 @@
           }
         }
       },
-
       "historicalExamples": {
         "title": "Historiska fredsinitiativ",
         "description": "Lär av framgångsrika fredsbyggande insatser genom historien.",
@@ -932,7 +864,6 @@
           }
         }
       },
-
       "contemporary": {
         "title": "Moderna metoder",
         "description": "Nutida metoder och strategier för att bygga fred.",
@@ -969,7 +900,6 @@
           }
         }
       },
-
       "research": {
         "title": "Fredsforskning",
         "description": "Aktuella forskningsområden och resultat inom fredsstudier.",
@@ -1006,7 +936,6 @@
           }
         }
       },
-
       "application": {
         "title": "Praktiska tillämpningar",
         "description": "Använda insikter från fredsstudier i verkliga situationer.",
@@ -1046,11 +975,10 @@
     },
     "peaceTeachings": {
       "title": "Fredsläror",
-      "introduction": "Utforska universella teman och olika traditioners syn på fred, som erbjuder tidlös visdom för att bygga fred i vår värld idag.",
-
+      "introduction": "Utforska tankar om fred som många traditioner delar, och hur olika traditioner närmar sig den.",
       "universalThemes": {
-        "title": "Universella fredsteman",
-        "description": "Centrala läror om fred som går bortom individuella traditioner.",
+        "title": "Teman som många traditioner delar",
+        "description": "Tankar om fred som finns i många traditioner, i olika former.",
         "themes": {
           "title": "Grundläggande läror",
           "universalLove": {
@@ -1066,7 +994,7 @@
           },
           "forgiveness": {
             "title": "Förlåtelse och försoning",
-            "description": "Den transformerande kraften i förlåtelse och vägen till försoning.",
+            "description": "Vad förlåtelse kan betyda, och varför ingen kan kräva den.",
             "insights": [
               "Läkning genom förlåtelse",
               "Steg mot försoning",
@@ -1110,7 +1038,6 @@
           }
         }
       },
-
       "commonElements": {
         "title": "Gemensamma element",
         "description": "Centrala aspekter av fred som återfinns i olika traditioner.",
@@ -1148,7 +1075,6 @@
           }
         }
       },
-
       "traditions": {
         "title": "Visdomstraditioner",
         "description": "Fredsläror från stora andliga och filosofiska traditioner.",
@@ -1200,7 +1126,6 @@
           }
         }
       },
-
       "application": {
         "title": "Samtida tillämpning",
         "description": "Tillämpa traditionella läror på moderna utmaningar.",
@@ -1286,6 +1211,73 @@
         }
       }
     }
+  },
+  "Footer": {
+    "source": "Källkod",
+    "sister": "Systersida: peace"
+  },
+  "TakeAction": {
+    "title": "Agera",
+    "introduction": "Fred växer också i bön och eftertanke, i vänskap och i en gemenskaps liv. Välj det som passar dig.",
+    "safety": "Din säkerhet kommer först. På en del platser kan det vara farligt att mötas över trosgränser eller att tala öppet. Välj bara det som är tryggt för dig.",
+    "sections": [
+      {
+        "title": "På egen hand",
+        "items": [
+          "Avsätt tid för bön, meditation eller stilla eftertanke",
+          "Läs en text från en annan tradition än din egen",
+          "Lägg märke till de fördomar du bär på, och ifrågasätt dem utan skam"
+        ]
+      },
+      {
+        "title": "Med människorna omkring dig",
+        "items": [
+          "Lyssna på någon utan att planera ditt svar",
+          "Reparera en relation, om det är tryggt och ni båda vill",
+          "Säg ifrån när någon hånas eller hotas för vad de tror eller inte tror på"
+        ]
+      },
+      {
+        "title": "I din egen gemenskap",
+        "items": [
+          "Bjud in människor med en annan tro eller livsåskådning till en måltid eller högtid",
+          "Ifrågasätt språk som får andra att framstå som mindre mänskliga, även när det kommer från din egen sida",
+          "Ge plats åt dem som tvivlar, lämnar eller tror annorlunda"
+        ]
+      },
+      {
+        "title": "Mellan gemenskaper",
+        "items": [
+          "Arbeta sida vid sida med något praktiskt, som mat, bostäder eller närmiljön",
+          "Stå upp för en gemenskap vars gudstjänstlokal har attackerats eller hotats",
+          "Starta en dialogcirkel med människor från olika bakgrunder"
+        ]
+      }
+    ],
+    "world": {
+      "title": "I den större världen",
+      "text": "Om du vill hjälpa människor i väpnade konflikter, se <peace>sidan Take Action på vår systersida peace</peace> (på engelska)."
+    },
+    "dialogue": "Öva dialog"
+  },
+  "About": {
+    "title": "Om sidan",
+    "intro": "Jag heter Björn Kenneth Holmström och har gjort den här sidan. Den är en systersida till <peace>peace</peace>, som handlar om hur krig kan ta slut. Den här sidan frågar hur vi kan leva tillsammans när vi förstår livet på olika sätt.",
+    "description": "Vem som har gjort sidan, hur den är gjord och hur du får kontakt.",
+    "ai": {
+      "title": "Gjord med AI",
+      "p1": "En stor del av texten är skriven med hjälp av AI, och även översättningarna är gjorda med AI. De kan innehålla fel, och en del kan låta annorlunda på ditt språk än jag har menat.",
+      "p2": "Om något är fel, sårande eller dåligt översatt, berätta gärna för mig."
+    },
+    "limits": {
+      "title": "Vad sidan är, och inte är",
+      "p1": "Det här är en plats för eftertanke. Den talar inte för någon religion eller tradition, och den är ingen vetenskaplig källa.",
+      "p2": "Om du tillhör en tradition som beskrivs här och inte känner igen den, är din rättelse mycket välkommen."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "text": "Du kan nå mig via projektets sida på GitHub:",
+      "link": "Skriv till mig på GitHub"
+    }
   }
 }
-

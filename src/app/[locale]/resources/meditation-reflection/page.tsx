@@ -22,6 +22,11 @@ export default function MeditationReflectionPage({ params }: { params: Promise<{
           </p>
         </section>
 
+        <section className="mb-16 p-6 bg-gray-50 rounded">
+          <h2 className="text-xl mb-3">{t('note.title')}</h2>
+          <p className="text-gray-600">{t('note.text')}</p>
+        </section>
+
         {/* Beginning Practice */}
         <section className="mb-16">
           <h2 className="text-2xl mb-6">{t('beginningPractice.title')}</h2>

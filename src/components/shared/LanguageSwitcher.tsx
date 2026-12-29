@@ -2,7 +2,7 @@
 
 import { useLocale } from 'next-intl';
 import { usePathname, useRouter } from 'next/navigation';
-import { locales } from '@/config/i18n';
+import { localeNames, locales } from '@/config/i18n';
 
 export default function LanguageSwitcher() {
   const locale = useLocale();
@@ -21,7 +21,7 @@ export default function LanguageSwitcher() {
     >
       {locales.map((l) => (
         <option key={l} value={l}>
-          {l.toUpperCase()}
+          {localeNames[l]}
         </option>
       ))}
     </select>

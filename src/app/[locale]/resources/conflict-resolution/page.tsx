@@ -22,6 +22,11 @@ export default function ConflictResolutionPage({ params }: { params: Promise<{ l
           </p>
         </section>
 
+        <section className="mb-16 p-6 bg-gray-50 rounded">
+          <h2 className="text-xl mb-3">{t('safety.title')}</h2>
+          <p className="text-gray-600">{t('safety.text')}</p>
+        </section>
+
         {/* Understanding Conflict */}
         <section className="mb-16">
           <h2 className="text-2xl mb-6">{t('understanding.title')}</h2>

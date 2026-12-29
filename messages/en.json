@@ -1,95 +1,90 @@
 {
   "Index": {
-    "title": "Faith for Peace",
-    "subtitle": "Uniting spiritual traditions and beliefs in the pursuit of global peace",
+    "subtitle": "We don't have to believe the same things to care for one another. Across faiths, philosophies and ways of life, we can learn to live with our differences and work together for peace.",
     "cards": {
       "understandingWisdom": {
         "title": "Understanding & Wisdom",
-        "description": "Explore peace teachings and insights from different faiths and beliefs",
-        "button": "Learn More"
+        "description": "Teachings about peace from different faiths and philosophies, and the harder questions they raise",
+        "button": "Explore"
       },
       "dialogue": {
         "title": "Dialogue",
-        "description": "Join the conversation and connect with others seeking peace",
-        "button": "Join In"
+        "description": "Meet differences with curiosity and courage",
+        "button": "Practice Dialogue"
+      },
+      "resources": {
+        "title": "Resources",
+        "description": "Practical guides to dialogue, conflict, reflection and peace",
+        "button": "Find a Guide"
       },
       "action": {
         "title": "Take Action",
-        "description": "Find ways to contribute to peace through your faith or beliefs",
+        "description": "Bring peace into your relationships and your community",
         "button": "Get Started"
       }
     },
     "purpose": {
-      "title": "Our Shared Purpose",
-      "description": "Together, we can bridge divides and build lasting peace through understanding and respect for all spiritual paths and beliefs."
-    }
+      "title": "Unity Without Sameness",
+      "description": "We can hold our own beliefs deeply without needing others to share them. We can disagree about life's greatest questions and still protect each other's dignity."
+    },
+    "tagline": "Many paths. A shared world.",
+    "welcome": "People of all faiths and none are welcome here."
   },
   "Navigation": {
-    "message": "Uniting faiths and beliefs for a peaceful world",
+    "message": "Living peacefully across differences",
     "understandingWisdom": "Understanding & Wisdom",
     "dialogue": "Dialogue",
     "future": "Future",
     "resources": "Resources",
     "takeAction": "Take Action",
-    "joinDiscord": "Join Discord"
+    "about": "About"
   },
   "UnderstandingWisdom": {
     "title": "Understanding & Wisdom",
-    "introduction": "Throughout human history, spiritual and philosophical traditions have offered profound insights into peace, unity, and our shared humanity. Here we explore these timeless teachings and their relevance to our pursuit of peace.",
+    "introduction": "Religious and philosophical traditions have much to say about peace. They do not all say the same thing, and no tradition speaks with a single voice. Here are some of their teachings, and some of the harder questions.",
     "quotes": {
-      "sagan": "'The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself.' — Carl Sagan",
-      "einstein": "'Peace cannot be kept by force; it can only be achieved by understanding.' — Albert Einstein",
+      "sagan": "“The cosmos is also within us. We're made of star-stuff. We are a way for the cosmos to know itself.” — Carl Sagan, Cosmos (1980)",
+      "einstein": "“Peace cannot be kept by force. It can only be achieved by understanding.” — Albert Einstein, speech in New York (1930)",
       "ancient": {
         "title": "Ancient Wisdom",
         "buddhist": "Better than a thousand hollow words is one word that brings peace.",
-        "laoTzu": "If there is to be peace in the world, there must be peace in the nations. If there is to be peace in the nations, there must be peace in the cities..."
+        "laoTzu": "Weapons are instruments of ill omen, not the instruments of the noble. They use them only when they have no choice, and value calm above all.",
+        "buddhistSource": "Dhammapada 100",
+        "laoTzuSource": "Tao Te Ching 31"
       },
       "modern": {
         "title": "Modern Insights",
         "schweitzer": "Ethics is nothing else than reverence for life.",
-        "carson": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts."
-      }
-    },
-    "science": {
-      "title": "Scientific Perspectives",
-      "description": "Modern science reveals profound connections between ancient wisdom and our understanding of reality, humanity, and consciousness.",
-      "neuroscience": {
-        "title": "Neuroscience of Peace",
-        "description": "Research reveals how meditation and compassion practices literally reshape our brains, enhancing our capacity for empathy and peaceful behavior."
+        "carson": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.",
+        "schweitzerSource": "Albert Schweitzer, Civilization and Ethics",
+        "carsonSource": "Rachel Carson, The Sense of Wonder"
       },
-      "physics": {
-        "title": "Quantum Connections",
-        "description": "Quantum physics shows us a deeply interconnected universe, where separation is an illusion and everything exists in a web of relationships."
-      },
-      "ecology": {
-        "title": "Ecological Wisdom",
-        "description": "Environmental science demonstrates how peace with nature is inseparable from peace between peoples, as we share one living Earth."
-      }
+      "note": "Translations of old texts differ. Look up the source to read the words in their context."
     },
     "unity": {
       "title": "Unity in Diversity",
-      "description": "While each tradition offers unique perspectives and practices, they share remarkable commonalities in their deepest insights about peace, compassion, and human potential.",
+      "description": "Traditions sometimes meet in what they say about peace and compassion. They also differ, sometimes deeply, about God, the self, the world and what a good life is. We can learn from both.",
       "commonGround": {
-        "title": "Our Shared Foundation",
-        "description": "Every major tradition recognizes the inherent dignity of human life, the importance of compassion, and the possibility of personal and collective transformation."
+        "title": "Where Many Meet",
+        "description": "Many traditions honor the dignity of human life, value compassion and believe that people and communities can change. How they explain and live this varies."
       },
       "uniquePerspectives": {
-        "title": "Unique Paths to Peace",
-        "description": "The diversity of approaches to peace enriches our understanding, offering multiple pathways to healing conflict and fostering harmony."
+        "title": "Where They Differ",
+        "description": "The differences are not mistakes to be smoothed away. They can show us questions that our own tradition has not asked."
       }
     },
     "traditions": {
-      "title": "Wisdom of the World's Traditions",
+      "title": "Voices from Different Traditions",
       "abrahamic": {
         "title": "Abrahamic Traditions",
-        "description": "Judaism, Christianity, and Islam share deep roots and common values, each offering unique insights into peace and human dignity.",
+        "description": "Judaism, Christianity and Islam share deep roots, and also differ in important ways.",
         "judaism": {
           "title": "Judaism",
-          "insight": "Teaches tikkun olam—the responsibility to heal and repair the world through justice, compassion, and righteous action.",
+          "insight": "Many Jews today speak of tikkun olam, repairing the world through justice, compassion and good deeds.",
           "quote1": "Seek peace and pursue it.",
-          "source1": "Psalm 34:14",
-          "quote2": "Who is wise? One who sees what is being born.",
-          "source2": "Talmud"
+          "source1": "Psalm 34:14 (34:15 in Hebrew Bibles)",
+          "quote2": "Be among the disciples of Aaron, loving peace and pursuing peace, loving people and bringing them close to the Torah.",
+          "source2": "Hillel, Mishnah, Avot 1:12"
         },
         "christianity": {
           "title": "Christianity",
@@ -104,8 +99,8 @@
           "insight": "Offers profound teachings on inner peace (salaam), social justice, and the unity of human family.",
           "quote1": "The servants of the Most Merciful are those who walk upon the earth in humility, and when the ignorant address them, they say words of peace.",
           "source1": "Quran 25:63",
-          "quote2": "Make peace between yourselves, for indeed peace is good.",
-          "source2": "Prophet Muhammad"
+          "quote2": "O mankind, We have created you from a male and a female, and made you into peoples and tribes so that you may know one another.",
+          "source2": "Quran 49:13"
         }
       },
       "eastern": {
@@ -114,30 +109,30 @@
         "buddhism": {
           "title": "Buddhism",
           "insight": "Reveals how understanding the interconnected nature of reality and cultivating compassion leads to peace.",
-          "quote1": "Hatred never ceases by hatred, but by love alone is healed. This is the ancient and eternal law.",
-          "source1": "The Dhammapada",
-          "quote2": "Peace comes from within. Do not seek it without.",
-          "source2": "attributed to Buddha"
+          "quote1": "Hatred never ends through hatred. It ends only through the absence of hatred. This is an ancient law.",
+          "source1": "Dhammapada 5",
+          "quote2": "Victory breeds hatred, for the defeated live in pain. The peaceful live happily, having given up both victory and defeat.",
+          "source2": "Dhammapada 201"
         },
         "hinduism": {
           "title": "Hinduism",
           "insight": "Teaches ahimsa (non-violence) and the recognition of divine presence in all beings.",
-          "quote1": "There is no higher religion than Truth. There is no dharma higher than Ahimsa (non-violence).",
-          "source1": "Mahatma Gandhi",
-          "quote2": "The world is my family.",
-          "source2": "Upanishads (Vasudhaiva Kutumbakam)"
+          "quote1": "Non-violence is the highest dharma.",
+          "source1": "Mahabharata, Anushasana Parva (Ahimsa paramo dharma)",
+          "quote2": "The whole world is one family.",
+          "source2": "Maha Upanishad 6.71–73 (Vasudhaiva kutumbakam)"
         },
         "taoism": {
           "title": "Taoism",
           "insight": "Shows how aligning with natural harmony and balance brings peace to individuals and communities."
         }
-      },    
+      },
       "indigenous": {
-        "title": "Indigenous Wisdom",
-        "description": "Indigenous traditions worldwide offer profound teachings about living in harmony with each other and the natural world.",
+        "title": "Indigenous Traditions",
+        "description": "There are thousands of Indigenous peoples, each with its own traditions. They are not one worldview, but many share a strong sense of responsibility for land, community and ancestors.",
         "connection": {
-          "title": "Sacred Connections",
-          "insight": "Emphasizes the interconnectedness of all life and the importance of maintaining harmony with the natural world and ancestral wisdom."
+          "title": "Living Relationships",
+          "insight": "In many of these traditions, land, animals and ancestors are relatives to care for rather than resources to use."
         }
       },
       "modern": {
@@ -149,15 +144,16 @@
         },
         "science": {
           "title": "Scientific Insights",
-          "insight": "Reveals our deep biological connections and the natural basis for cooperation and empathy."
+          "insight": "Research suggests that cooperation and empathy have deep roots in human nature. So do rivalry and aggression."
         }
-      }
+      },
+      "note": "These are short introductions, and many traditions are missing. People within each tradition understand it in different ways. <report>Tell me if something is wrong or missing.</report>"
     },
     "principles": {
-      "title": "Universal Principles",
+      "title": "Shared Ethical Aspirations",
       "interconnectedness": {
         "title": "Interconnectedness",
-        "description": "All traditions recognize that we exist in a web of relationships—with each other, with nature, and with the greater reality that contains us all."
+        "description": "Many traditions see human beings as part of a web of relationships: with each other, with nature and often with something greater."
       },
       "compassion": {
         "title": "Compassion",
@@ -190,79 +186,40 @@
     },
     "action": {
       "title": "Walking the Path Together",
-      "description": "Understanding and wisdom must lead to action. Join us in bringing these timeless teachings to life in service of peace.",
-      "dialogue": "Join the Dialogue",
+      "description": "Wisdom becomes real in how we treat each other.",
+      "dialogue": "Practice Dialogue",
       "join": "Take Action"
-    }
-  },
-  "TakeAction": {
-    "title": "Take Action",
-    "introduction": "Every journey toward peace begins with individual steps. Here are practical ways to contribute to peace through spiritual practice, community engagement, and global action.",
-    "personal": {
-      "title": "Personal Practice",
-      "daily": {
-        "title": "Daily Actions",
-        "description": "Simple yet powerful practices to cultivate peace in your daily life:",
-        "meditation": "Set aside time for meditation or contemplative practice",
-        "prayer": "Engage in prayer or intention-setting for peace",
-        "study": "Study wisdom teachings from various traditions",
-        "kindness": "Practice random acts of kindness and compassion"
-      },
-      "development": {
-        "title": "Personal Growth",
-        "description": "Deepen your understanding and capacity for peace-building:",
-        "learning": "Learn about different faith traditions and perspectives",
-        "reflection": "Journal about your peace journey and insights",
-        "dialogue": "Practice deep listening and peaceful communication",
-        "practice": "Develop conflict resolution skills"
-      }
     },
-    "community": {
-      "title": "Community Engagement",
-      "local": {
-        "title": "Local Action",
-        "description": "Ways to promote peace and understanding in your local community:",
-        "interfaith": "Join or organize interfaith dialogue groups",
-        "service": "Volunteer for community service projects",
-        "education": "Support peace education initiatives",
-        "support": "Help organize meditation or prayer circles"
-      },
-      "online": {
-        "title": "Online Engagement",
-        "description": "Connect and contribute to peace-building in the digital space:",
-        "discussion": "Participate in online peace discussions",
-        "resources": "Share wisdom teachings and resources",
-        "sharing": "Share your experiences and insights",
-        "support": "Support others on their peace journey"
-      }
-    },
-    "global": {
-      "title": "Global Impact",
-      "initiatives": {
-        "title": "Support Peace Initiatives",
-        "description": "Contribute to larger peace-building efforts:",
-        "organizations": "Support peace-building organizations and projects",
-        "advocacy": "Advocate for peaceful solutions to conflicts",
-        "awareness": "Raise awareness about peace initiatives"
-      },
-      "education": {
-        "title": "Education and Sharing",
-        "description": "Help spread understanding and wisdom:",
-        "teaching": "Share peace teachings with others",
-        "writing": "Write about peace and spirituality",
-        "media": "Create or share peace-promoting content"
-      }
-    },
-    "join": {
-      "title": "Join Our Community",
-      "description": "Connect with others who are working toward peace through faith and understanding. Together, we can make a difference.",
-      "dialogue": "Join the Dialogue",
-      "discord": "Join Discord Community"
+    "divides": {
+      "title": "When Faith Divides Us",
+      "description": "Faith has given people compassion, courage and the strength to stand up to injustice. It has also been tied to power, fear, exclusion and violence. Both are part of the story.",
+      "items": [
+        {
+          "title": "Belonging",
+          "description": "A shared faith can give us a home. When does “we” turn into “we, and not them”?"
+        },
+        {
+          "title": "Fear of Loss",
+          "description": "People may fear that their culture or tradition is disappearing. That fear deserves to be heard. It can also be used to turn people against each other."
+        },
+        {
+          "title": "Power",
+          "description": "Religious authority and political power have often supported each other. Who gains when a conflict is called holy?"
+        },
+        {
+          "title": "Conviction and Coercion",
+          "description": "To hold a belief with all your heart is one thing. To force it on someone else is another."
+        },
+        {
+          "title": "Courage from Within",
+          "description": "In many traditions, believers themselves have challenged violence done in the name of their faith. They often pay a high price for it."
+        }
+      ]
     }
   },
   "Dialogue": {
     "title": "Dialogue",
-    "introduction": "Dialogue across faiths and beliefs is essential for peace. Through respectful conversation and deep listening, we discover our shared humanity and wisdom.",
+    "introduction": "Dialogue does not ask us to agree. It asks us to listen well enough to understand, and to be honest about where we differ.",
     "principles": {
       "title": "Principles of Dialogue",
       "core": {
@@ -278,15 +235,20 @@
         "ask": "Ask questions with genuine curiosity",
         "share": "Share wisdom while respecting differences",
         "reflect": "Take time to reflect before responding"
+      },
+      "hard": {
+        "title": "When It Gets Difficult",
+        "items": [
+          "Understanding someone is not the same as agreeing with them",
+          "Respecting a person does not mean accepting every belief or action",
+          "Criticizing a religion or an idea is fair. Dehumanizing people is not",
+          "No one has to share their beliefs, experiences or wounds",
+          "Anyone may leave a conversation without explaining why"
+        ]
       }
     },
     "engage": {
       "title": "Ways to Engage",
-      "online": {
-        "title": "Join Our Online Community",
-        "description": "Connect with others in our Discord community, where we explore wisdom across traditions and work together for peace.",
-        "button": "Join Discord Community"
-      },
       "local": {
         "title": "Local Dialogue Circles",
         "description": "Start or join interfaith dialogue groups in your local community.",
@@ -314,29 +276,35 @@
           "title": "Virtual Meetings",
           "description": "Organize or join virtual dialogue sessions to connect with others across geographical boundaries."
         }
+      },
+      "find": {
+        "title": "Find an Interfaith Group",
+        "description": "These organizations connect people across faiths and beliefs:",
+        "items": [
+          "<uri>United Religions Initiative</uri>: a worldwide network of local interfaith groups",
+          "<rfp>Religions for Peace</rfp>: brings religious leaders together to work for peace",
+          "<pwr>Parliament of the World's Religions</pwr>: gatherings and learning across traditions"
+        ]
       }
     },
     "resources": {
-      "title": "Dialogue Resources",
-      "topics": {
-        "title": "Discussion Topics",
-        "faith": "The role of faith in modern life",
-        "peace": "Building peace through understanding",
-        "wisdom": "Sharing wisdom across traditions",
-        "practices": "Spiritual practices and their effects"
-      },
       "questions": {
-        "title": "Reflection Questions",
-        "meaning": "What gives life meaning and purpose?",
-        "practices": "How do our practices help us grow?",
-        "peace": "What does peace mean in our tradition?",
-        "future": "How can we build a peaceful future together?"
+        "title": "Questions for Dialogue",
+        "description": "Use these in a small group, or think about them on your own. Skip any question you don't want to answer.",
+        "items": [
+          "What does peace mean to you personally?",
+          "What do you fear losing if your community changes?",
+          "What has your tradition, or your upbringing, taught you about people outside it?",
+          "When has meeting another person changed what you believed?",
+          "Which of our differences may never be resolved?",
+          "What could we do together anyway?"
+        ]
       }
     },
     "cta": {
       "title": "Begin the Dialogue",
-      "description": "Every conversation is a step toward greater understanding and peace. Join us in this important work.",
-      "button": "Join Our Community"
+      "description": "You don't need a special place or platform. One honest conversation is a good start.",
+      "button": "Open the Dialogue Guide"
     }
   },
   "Future": {
@@ -361,15 +329,15 @@
       }
     },
     "indigenous": {
-      "title": "Wisdom of the Seven Generations",
-      "description": "Indigenous cultures teach us to consider the impact of our decisions on seven generations into the future - roughly 150 years ahead.",
+      "title": "Seven Generations",
+      "description": "The Haudenosaunee, a confederacy of nations in North America, have a principle of weighing how decisions will affect the seventh generation to come. Other Indigenous peoples have their own ways of thinking about responsibility over time.",
       "generations": {
         "title": "Long-term Thinking",
         "description": "By considering the distant future in our present choices, we cultivate wisdom and responsibility that transcends immediate concerns."
       },
       "harmony": {
-        "title": "Living in Harmony",
-        "description": "Indigenous wisdom shows us how to live in balance with nature and each other, ensuring a sustainable future for all life."
+        "title": "Care for the Land",
+        "description": "Many Indigenous communities have cared for their lands for a very long time, and many are still fighting for the right to do so. Listening to them is also a question of justice."
       }
     },
     "cosmic": {
@@ -410,15 +378,14 @@
     },
     "action": {
       "title": "Shape the Future",
-      "description": "Join us in building a peaceful, sustainable future for all generations to come.",
-      "join": "Join Our Community",
+      "description": "What we do today becomes the world that someone else inherits.",
       "act": "Take Action Now"
-    }
+    },
+    "question": "What would we leave behind if we saw ourselves as ancestors?"
   },
   "Resources": {
     "title": "Resources",
     "introduction": "Practical guides and wisdom to support your journey in building peace through understanding and dialogue.",
-    
     "sections": {
       "dialogueGuide": {
         "title": "Peace Dialogue Guide",
@@ -446,11 +413,9 @@
         "button": "Discover Wisdom"
       }
     },
-
     "guide": {
       "title": "Peace Dialogue Guide",
       "introduction": "Effective dialogue across faiths and beliefs requires skill, patience, and understanding. This guide offers practical steps and wisdom for meaningful conversations.",
-      
       "basics": {
         "title": "Dialogue Basics",
         "description": "Core principles for meaningful dialogue",
@@ -474,7 +439,6 @@
           }
         }
       },
-
       "skills": {
         "title": "Essential Skills",
         "description": "Practical skills for effective dialogue",
@@ -508,7 +472,6 @@
           }
         }
       },
-
       "challenges": {
         "title": "Common Challenges",
         "description": "Understanding and addressing common dialogue challenges",
@@ -527,7 +490,6 @@
           }
         }
       },
-
       "practice": {
         "title": "Putting It Into Practice",
         "description": "Ways to implement dialogue skills",
@@ -550,7 +512,6 @@
     "conflictResolution": {
       "title": "Conflict Resolution",
       "introduction": "Learn practical approaches to resolving conflicts through understanding, communication, and collaborative problem-solving.",
-      
       "understanding": {
         "title": "Understanding Conflict",
         "description": "Before we can resolve conflicts, we must understand their nature and dynamics.",
@@ -562,7 +523,7 @@
           },
           "perspectives": {
             "title": "Different Perspectives",
-            "description": "Each party in a conflict has their own valid perspective based on their experiences and understanding."
+            "description": "People experience the same conflict differently. Listening to every side does not mean that all actions are equally right."
           },
           "emotions": {
             "title": "Role of Emotions",
@@ -574,7 +535,6 @@
           }
         }
       },
-
       "approaches": {
         "title": "Resolution Approaches",
         "description": "Different methods for addressing and resolving conflicts.",
@@ -611,7 +571,6 @@
           }
         }
       },
-
       "skills": {
         "title": "Essential Skills",
         "description": "Key skills for resolving conflicts effectively.",
@@ -648,7 +607,6 @@
           }
         }
       },
-
       "practice": {
         "title": "Putting It Into Practice",
         "description": "Guidelines for applying conflict resolution skills in real situations.",
@@ -684,12 +642,15 @@
             ]
           }
         }
+      },
+      "safety": {
+        "title": "When Not to Use These Methods",
+        "text": "These methods suit conflicts where people are fairly equal and want to find a solution. They are not meant for abuse, threats or violence. There, safety comes first, and mediation can make things worse. Seek help from people who are trained for it, such as a local support line."
       }
     },
     "meditationReflection": {
       "title": "Meditation & Reflection",
       "introduction": "Discover practices that cultivate inner peace and deeper understanding through meditation, contemplation, and self-reflection.",
-
       "beginningPractice": {
         "title": "Beginning Your Practice",
         "description": "Simple steps to start your meditation and reflection journey.",
@@ -727,7 +688,6 @@
           }
         }
       },
-
       "practices": {
         "title": "Core Practices",
         "description": "Different approaches to meditation and reflection.",
@@ -750,7 +710,7 @@
               "Begin with self-compassion",
               "Extend to loved ones",
               "Include neutral people",
-              "Embrace difficult relationships",
+              "Include people you find difficult only if and when you feel ready",
               "Extend to all beings"
             ]
           },
@@ -766,7 +726,6 @@
           }
         }
       },
-
       "challenges": {
         "title": "Common Challenges",
         "description": "Understanding and working with typical meditation challenges.",
@@ -803,7 +762,6 @@
           }
         }
       },
-
       "integration": {
         "title": "Daily Integration",
         "description": "Bringing meditation and reflection into daily life.",
@@ -839,12 +797,15 @@
             ]
           }
         }
+      },
+      "note": {
+        "title": "At Your Own Pace",
+        "text": "All of these practices are optional. Change them, take a break or stop whenever you need to. Meditation can bring up painful feelings, especially after trauma. If that happens, stop, and consider talking with someone you trust or a professional."
       }
     },
     "peaceStudies": {
       "title": "Peace Studies",
       "introduction": "Explore key concepts, historical examples, and contemporary approaches to building and maintaining peace.",
-
       "foundations": {
         "title": "Foundations of Peace",
         "description": "Understanding the core concepts and principles of peace.",
@@ -867,7 +828,6 @@
           }
         }
       },
-
       "historicalExamples": {
         "title": "Historical Peace Initiatives",
         "description": "Learning from successful peace-building efforts throughout history.",
@@ -904,7 +864,6 @@
           }
         }
       },
-
       "contemporary": {
         "title": "Contemporary Approaches",
         "description": "Modern methods and strategies for building peace.",
@@ -941,7 +900,6 @@
           }
         }
       },
-
       "research": {
         "title": "Peace Research",
         "description": "Current research directions and findings in peace studies.",
@@ -978,7 +936,6 @@
           }
         }
       },
-
       "application": {
         "title": "Practical Applications",
         "description": "Applying peace studies insights in real-world situations.",
@@ -1018,11 +975,10 @@
     },
     "peaceTeachings": {
       "title": "Peace Teachings",
-      "introduction": "Explore universal themes and specific traditions' approaches to peace, offering timeless wisdom for building peace in our world today.",
-
+      "introduction": "Explore ideas about peace that many traditions share, and how different traditions approach it.",
       "universalThemes": {
-        "title": "Universal Peace Themes",
-        "description": "Core teachings about peace that transcend individual traditions.",
+        "title": "Themes That Many Traditions Share",
+        "description": "Ideas about peace that appear in many traditions, in different forms.",
         "themes": {
           "title": "Foundational Teachings",
           "universalLove": {
@@ -1038,7 +994,7 @@
           },
           "forgiveness": {
             "title": "Forgiveness & Reconciliation",
-            "description": "The transformative power of forgiveness and the path to reconciliation.",
+            "description": "What forgiveness can mean, and why no one can demand it.",
             "insights": [
               "Healing through forgiveness",
               "Steps toward reconciliation",
@@ -1082,7 +1038,6 @@
           }
         }
       },
-
       "commonElements": {
         "title": "Common Elements",
         "description": "Core aspects of peace found across traditions.",
@@ -1120,7 +1075,6 @@
           }
         }
       },
-
       "traditions": {
         "title": "Wisdom Traditions",
         "description": "Peace teachings from major spiritual and philosophical traditions.",
@@ -1172,7 +1126,6 @@
           }
         }
       },
-
       "application": {
         "title": "Contemporary Application",
         "description": "Applying traditional teachings to modern challenges.",
@@ -1257,6 +1210,74 @@
           }
         }
       }
+    }
+  },
+  "Footer": {
+    "source": "Source code",
+    "sister": "Sister site: peace"
+  },
+  "TakeAction": {
+    "title": "Take Action",
+    "introduction": "Peace also grows in prayer and reflection, in friendships and in the life of a community. Choose what fits you.",
+    "safety": "Your safety comes first. In some places, meeting across faiths or speaking openly can be dangerous. Choose only what is safe for you.",
+    "sections": [
+      {
+        "title": "On Your Own",
+        "items": [
+          "Set aside time for prayer, meditation or quiet reflection",
+          "Read a text from a tradition that is not your own",
+          "Notice the prejudices you carry, and question them without shame"
+        ]
+      },
+      {
+        "title": "With the People Around You",
+        "items": [
+          "Listen to someone without planning your reply",
+          "Repair a relationship, if it is safe and you both want to",
+          "Speak up when someone is mocked or threatened for what they believe or don't believe"
+        ]
+      },
+      {
+        "title": "Within Your Community",
+        "items": [
+          "Invite people of another faith or worldview to a meal or a celebration",
+          "Question language that makes others seem less than human, also when it comes from your own side",
+          "Make room for those who doubt, leave or believe differently"
+        ]
+      },
+      {
+        "title": "Across Communities",
+        "items": [
+          "Work side by side on something practical, such as food, housing or the local environment",
+          "Stand with a community whose place of worship has been attacked or threatened",
+          "Start a dialogue circle with people from different backgrounds"
+        ]
+      }
+    ],
+    "world": {
+      "title": "In the Wider World",
+      "text": "To help people in armed conflicts, see <peace>the Take Action page on our sister site, peace</peace>."
+    },
+    "dialogue": "Practice Dialogue"
+  },
+  "About": {
+    "title": "About This Site",
+    "intro": "My name is Björn Kenneth Holmström, and I made this site. It is a sister site to <peace>peace</peace>, which looks at how wars can end. This site asks how we can live together when we understand life in different ways.",
+    "description": "Who made this site, how it was made, and how to get in touch.",
+    "ai": {
+      "title": "Made with AI",
+      "p1": "Much of the text was written with the help of AI, and the translations were made with AI too. They may contain mistakes, and some things may sound different in your language than I meant them to.",
+      "p2": "If something is wrong, hurtful or badly translated, please tell me."
+    },
+    "limits": {
+      "title": "What This Site Is, and Isn't",
+      "p1": "This is a place for reflection. It does not speak for any religion or tradition, and it is not a scholarly source.",
+      "p2": "If you belong to a tradition described here and don't recognize it, your correction is very welcome."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "You can reach me through the project's page on GitHub:",
+      "link": "Write to me on GitHub"
     }
   }
 }

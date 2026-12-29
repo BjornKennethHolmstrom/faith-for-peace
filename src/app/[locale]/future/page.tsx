@@ -20,6 +20,7 @@ export default function FuturePage({ params }: { params: Promise<{ locale: strin
           <p className="text-xl text-gray-600">
             {t('introduction')}
           </p>
+          <p className="mt-8 text-xl italic">{t('question')}</p>
         </section>
 
         {/* Children's Inheritance Section */}
@@ -140,14 +141,6 @@ export default function FuturePage({ params }: { params: Promise<{ locale: strin
           <h2 className="text-2xl mb-4">{t('action.title')}</h2>
           <p className="text-gray-600 mb-6">{t('action.description')}</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a
-              href="https://discord.gg/yQ76qBguMF"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
-            >
-              {t('action.join')}
-            </a>
             <Link
               href={`/${locale}/take-action`}
               className="inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"

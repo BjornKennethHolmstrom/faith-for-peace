@@ -1,6 +1,13 @@
 export const locales = ['en', 'sv', 'he', 'ar'] as const;
-// Upcoming languages: , 'uk', 'ru', 'zh', 'es', 'fr', 'de', 'he']
+// Upcoming languages: 'uk', 'ru', 'zh', 'es', 'fr', 'de'
 export type Locale = (typeof locales)[number];
+
+export const localeNames: Record<Locale, string> = {
+  en: 'English',
+  sv: 'Svenska',
+  he: 'עברית',
+  ar: 'العربية',
+};
 
 export const defaultLocale = 'en' as const;
 

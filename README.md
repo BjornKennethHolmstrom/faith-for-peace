@@ -1,6 +1,6 @@
 # Faith for Peace
 
-A platform to unite faiths for peace worldwide.
+A website about living peacefully across differences in faith and worldview. Sister site to [peace](https://github.com/BjornKennethHolmstrom/peace).
 
 ## Project Overview
 
@@ -21,6 +21,7 @@ This project will:
   - Peace Studies
   - Peace Teachings
 - **Take Action**: Ways to contribute to peace through faith and beliefs
+- **About**: Who made the site, how it was made, and contact
 
 ## Technical Details
 
@@ -38,8 +39,8 @@ This project will:
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/peace.git
-cd peace
+git clone https://github.com/BjornKennethHolmstrom/faith-for-peace.git
+cd faith-for-peace
 ```
 
 2. Install dependencies
@@ -56,17 +57,13 @@ npm run dev
 
 ### Internationalization
 
-The project supports multiple languages including:
+The site is available in:
 - English (en)
 - Swedish (sv)
-- Ukrainian (uk)
-- Russian (ru)
-- Chinese (zh)
-- Arabic (ar)
-- Spanish (es)
-- French (fr)
-- German (de)
 - Hebrew (he)
+- Arabic (ar)
+
+Planned: Ukrainian (uk), Russian (ru), Chinese (zh), Spanish (es), French (fr) and German (de)
 
 ### Contributing
 
@@ -81,13 +78,12 @@ We welcome contributions! Please read our contributing guidelines before submitt
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
 
 ## Contact
 
 You can reach the project creator through:
 - Email: bjorn.kenneth.holmstrom@gmail.com
-- [Discord Community](https://discord.gg/yQ76qBguMF) - Join our discussions.
 - GitHub Issues - For technical matters and bug reports
 
 ## Acknowledgments

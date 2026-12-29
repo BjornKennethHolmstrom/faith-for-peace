@@ -35,7 +35,7 @@ Translations are crucial for reaching a global audience. Here's how to help with
 1. **Setup Development Environment**
    ```bash
    git clone https://github.com/BjornKennethHolmstrom/faith-for-peace.git
-   cd peace
+   cd faith-for-peace
    npm install
    ```
 
@@ -51,7 +51,6 @@ Translations are crucial for reaching a global audience. Here's how to help with
 
 4. **Test Your Changes**
    ```bash
-   npm run test
    npm run lint
    ```
 
@@ -130,7 +129,6 @@ Translations are crucial for reaching a global audience. Here's how to help with
 
 - Check existing documentation
 - Review closed issues for similar problems
-- Ask in Discord community
 - Create new issue if needed
 
 ## Recognition

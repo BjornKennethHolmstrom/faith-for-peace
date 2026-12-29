@@ -1,6 +1,6 @@
 export const metadata = {
   title: 'Faith for Peace',
-  description: 'Uniting spiritual traditions and beliefs in the pursuit of global peace',
+  description: 'Living peacefully across differences',
 }
 
 // <html> and <body> are rendered in [locale]/layout.tsx, so that lang and dir match the language

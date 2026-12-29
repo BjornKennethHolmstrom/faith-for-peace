@@ -2,6 +2,23 @@
 
 All notable changes to the Faith for Peace project will be documented in this file.
 
+## [0.3.0] - 2026-12-29
+
+### Added
+- About page
+- "When Faith Divides Us" section, sources for quotations, and questions for dialogue
+- Safety notes in the conflict resolution and meditation guides
+- Links to established interfaith organizations and to the sister site, peace
+
+### Changed
+- New home page opening, and a Take Action page centered on relationships and communities
+- Quotations that could not be traced to a source were replaced
+- Translated footer, and language names in their own scripts
+- Upgraded to Next.js 16
+
+### Removed
+- Discord links
+
 ## [0.2.0] - 2025-01-10
 
 ### Added

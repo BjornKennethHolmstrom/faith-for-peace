@@ -2,6 +2,8 @@ import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import { textLink } from '@/components/shared/TextLink';
+import { links } from '@/config/links';
 import { pageMetadata } from '@/lib/metadata';
 
 export const generateMetadata = pageMetadata('UnderstandingWisdom.title', 'UnderstandingWisdom.introduction');
@@ -10,6 +12,7 @@ export default function UnderstandingWisdom({ params }: { params: Promise<{ loca
   const { locale } = use(params);
   setRequestLocale(locale);
   const t = useTranslations('UnderstandingWisdom');
+  const divides: { title: string; description: string }[] = t.raw('divides.items');
 
   return (
     <div className="min-h-screen py-12 px-4">
@@ -35,11 +38,11 @@ export default function UnderstandingWisdom({ params }: { params: Promise<{ loca
               <div className="space-y-4">
                 <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.ancient.buddhist')}</p>
-                  <cite className="text-sm text-gray-500">— The Dhammapada</cite>
+                  <cite className="text-sm text-gray-500">— {t('quotes.ancient.buddhistSource')}</cite>
                 </blockquote>
                 <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.ancient.laoTzu')}</p>
-                  <cite className="text-sm text-gray-500">— Lao Tzu</cite>
+                  <cite className="text-sm text-gray-500">— {t('quotes.ancient.laoTzuSource')}</cite>
                 </blockquote>
               </div>
             </div>
@@ -50,15 +53,16 @@ export default function UnderstandingWisdom({ params }: { params: Promise<{ loca
               <div className="space-y-4">
                 <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.modern.schweitzer')}</p>
-                  <cite className="text-sm text-gray-500">— Albert Schweitzer</cite>
+                  <cite className="text-sm text-gray-500">— {t('quotes.modern.schweitzerSource')}</cite>
                 </blockquote>
                 <blockquote className="ps-4 border-s-2 border-gray-300">
                   <p className="text-gray-600 mb-2">{t('quotes.modern.carson')}</p>
-                  <cite className="text-sm text-gray-500">— Rachel Carson</cite>
+                  <cite className="text-sm text-gray-500">— {t('quotes.modern.carsonSource')}</cite>
                 </blockquote>
               </div>
             </div>
           </div>
+          <p className="mt-4 text-sm text-gray-600">{t('quotes.note')}</p>
         </section>
 
         {/* Unity in Diversity Section */}
@@ -83,10 +87,27 @@ export default function UnderstandingWisdom({ params }: { params: Promise<{ loca
           </div>
         </section>
 
+        {/* When Faith Divides Us Section */}
+        <section className="mb-16">
+          <h2 className="text-2xl mb-6">{t('divides.title')}</h2>
+          <p className="text-gray-600 mb-6">{t('divides.description')}</p>
+          <dl className="space-y-6">
+            {divides.map((item) => (
+              <div key={item.title} className="ps-4 border-s-2 border-gray-300">
+                <dt className="text-xl mb-1">{item.title}</dt>
+                <dd className="text-gray-600">{item.description}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
         {/* Wisdom Traditions */}
         <section className="mb-16">
           <h2 className="text-2xl mb-6">{t('traditions.title')}</h2>
-          
+          <p className="text-gray-600 mb-8">
+            {t.rich('traditions.note', { report: textLink(links.contact) })}
+          </p>
+
           <div className="space-y-8">
             {/* Abrahamic Traditions */}
             <div>
@@ -220,7 +241,7 @@ export default function UnderstandingWisdom({ params }: { params: Promise<{ loca
           </div>
         </section>
 
-        {/* Universal Principles Section */}
+        {/* Shared Ethical Aspirations Section */}
         <section className="mb-16">
           <h2 className="text-2xl mb-6">{t('principles.title')}</h2>
           <div className="grid md:grid-cols-2 gap-6">
